@@ -70,8 +70,15 @@
       "tag": "CHỢ ĐẦU MỐI · 28/11",
       "headline": "Monthong Việt và Thái cùng tăng giá tham khảo tại Gia Hưng",
       "summary": "Ngày 28/11, mẫu giá bán buôn Monthong Việt tại Gia Hưng tăng 2,20 NDT/kg lên 50,00 NDT/kg. Monthong Thái tăng 3,90 NDT/kg lên 77,80 NDT/kg.",
-      "priceHeading": "Giá tham khảo",
+      "priceHeading": "Giá tại chợ",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "28/11/2026",
+          "volume": "60 cont: Việt Nam 56, Thái Lan 4. Ri6 Việt có 15 cont mới; Thái Lan có 1 cont mới.",
+          "price": "Thực bán Monthong Việt A3/10 kg hàng đẹp 400–430 NDT/thùng. Ri6 Việt A3/8,5 kg phần lớn chào 230–240, bán 210–220; một số chào 250–260, bán 230–240. Monthong Thái A6/19,5 kg chào 950 NDT/thùng.",
+          "sales": "Bán khá hơn ngày trước, giá giữ. Đã bán 30–40% lúc ghi nhận, dự kiến 50–60% trong ngày."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "28/11/2026",
@@ -90,7 +97,7 @@
       "takeaway": "Giá thu mua có thể được hỗ trợ nếu giá thực bán cùng hạng tăng và hàng cũ vơi. Nếu sức bán chậm và tồn tăng, các kho có thể giảm nhịp mua.",
       "editorNote": "Hai mẫu giá chưa rõ phân hạng nên chưa thể so chênh lệch cùng phẩm cấp.",
       "videoStatus": "Chỉ mục 28/11 khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được, chưa xác minh clip mới hoặc tài khoản Douyin chính chủ 小宝哥/刘宝峰.",
-      "limits": "Giá quan sát 28/11, thu thập 28/11. Ấn bản ngày 28/11 giữ mẫu giá 27/11. Thiếu số mới về kiểm dịch, thời gian thông quan và cước.",
+      "limits": "Giá quan sát 28/11, thu thập 28/11. Ấn bản ngày 28/11 giữ mẫu giá 27/11. Thiếu số mới về kiểm dịch, thời gian thông quan và cước. Ghi nhận Quảng Châu ngày 28/11 do người dùng cung cấp, chưa có đối chiếu độc lập hoặc giờ quan sát.",
       "sources": [
         {
           "label": "Mẫu Gia Hưng 28/11",
