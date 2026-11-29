@@ -1,7 +1,71 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:57:51+07:00",
+  "updatedAt": "2026-11-29T20:03:31+07:00",
   "stories": [
+    {
+      "id": "2026-11-29-evening",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T20:03:31+07:00",
+      "label": "Tối",
+      "tag": "CHỢ ĐẦU MỐI · 29/11",
+      "headline": "Monthong Việt và Thái giữ giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 29/11 tại Gia Hưng giữ mức 50,00 NDT/kg với Monthong Việt và 77,80 NDT/kg với Monthong Thái. Quảng Châu chưa có số chốt sức bán cuối ngày.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "29/11/2026",
+          "volume": "Chưa rõ hàng mới và hàng cũ.",
+          "price": "Monthong Việt 50,00 và Monthong Thái 77,80 NDT/kg, chưa rõ phân hạng.",
+          "sales": "Chưa có giá chào, giá thực bán hoặc tỷ lệ bán mới."
+        },
+        {
+          "market": "Quảng Châu và Cao Bi Điếm",
+          "asOf": "Tối 29/11/2026",
+          "volume": "Chưa rõ lượng hàng cũ cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận sức bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và tồn cuối phiên giảm, kho có thể duy trì nhịp mua. Nếu hàng cũ dồn sang phiên sau, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Hai mẫu chưa rõ phân hạng nên chưa thể so giá cùng phẩm cấp.",
+      "videoStatus": "Chỉ mục 29/11 khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng ngày 29/11, thu thập ngày 29/11; ấn bản ngày 29/11 dẫn giá ngày 28/11. Thiếu số mới về kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Mẫu Gia Hưng 29/11",
+          "url": "https://www.xiaoju365.net/"
+        },
+        {
+          "label": "Ấn bản 29/11",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-11-29.html"
+        },
+        {
+          "label": "Chuỗi giá Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://hebei.ifeng.com/c/81cqEuPGcO8"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Kết quả Douyin nhắc tên ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7687227809186413481"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-afternoon",
       "date": "2026-11-29",
