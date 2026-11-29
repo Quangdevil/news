@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:55:23+07:00",
+  "updatedAt": "2026-11-29T13:57:51+07:00",
   "stories": [
+    {
+      "id": "2026-11-29-afternoon",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T13:57:51+07:00",
+      "label": "Chiều",
+      "tag": "CHỢ ĐẦU MỐI · 29/11",
+      "headline": "Ri6 nhích giá tại Quảng Châu dù sức bán chậm lại",
+      "summary": "Ngày 29/11, Quảng Châu ghi nhận 47 container, giảm 13 so với ngày 28/11, với 44 container Việt Nam và 3 container Thái Lan. Monthong cơ bản giữ giá, một số lô Ri6 nhích 10–20 NDT/thùng.",
+      "priceHeading": "Giá tại chợ",
+      "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "29/11/2026",
+          "volume": "Ri6 Việt 13 container mới, Thái Lan 2 container mới.",
+          "price": "Ri6 Việt A3/8,5 kg phần lớn chào khoảng 240, thực bán 220–230 NDT/thùng; một số lô bán khoảng 250. Monthong Việt A3/10 kg hàng đẹp thực bán 400–430 NDT/thùng.",
+          "sales": "Đã bán 30–40% lúc ghi nhận, dự kiến 50% trong ngày."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "27/11/2026",
+          "volume": "—",
+          "price": "37,22 NDT/kg tham khảo, mẫu gộp hàng Việt và Thái đóng thùng, chưa rõ giống và hạng.",
+          "sales": "—"
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và giá thực bán Ri6 giữ, kho có thể duy trì nhịp mua. Sức bán chậm kéo dài có thể hạn chế đà tăng.",
+      "videoStatus": "Chỉ mục 29/11 khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh clip mới và tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Mẫu Giang Nam ngày 27/11 thu thập 29/11. Chưa xác nhận số mới về cửa khẩu, chất lượng lô hoặc tồn Cao Bi Điếm.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://hebei.ifeng.com/c/81cqEuPGcO8"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Kết quả Douyin nhắc tên ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7687227809186413481"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-morning",
       "date": "2026-11-29",
