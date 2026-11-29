@@ -25,11 +25,18 @@
           "volume": "—",
           "price": "37,22 NDT/kg tham khảo, mẫu gộp hàng Việt và Thái đóng thùng, chưa rõ giống và hạng.",
           "sales": "—"
+        },
+        {
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "29/11/2026",
+          "volume": "Ri6 có mức riêng cho lô trên 3 tấn.",
+          "price": "Giá chào thu mua A/B: Ri6 70.000/55.000 đồng/kg; lô trên 3 tấn 71.000/56.000 đồng/kg. Monthong 117.000/97.000 đồng/kg.",
+          "sales": "Thanh toán tiền tươi."
         }
       ],
       "takeaway": "Nếu hàng cũ vơi và giá thực bán Ri6 giữ, kho có thể duy trì nhịp mua. Sức bán chậm kéo dài có thể hạn chế đà tăng.",
       "videoStatus": "Chỉ mục 29/11 khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh clip mới và tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Mẫu Giang Nam ngày 27/11 thu thập 29/11. Chưa xác nhận số mới về cửa khẩu, chất lượng lô hoặc tồn Cao Bi Điếm.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Mẫu Giang Nam ngày 27/11 thu thập 29/11. Chưa xác nhận số mới về cửa khẩu, chất lượng lô hoặc tồn Cao Bi Điếm. Giá chào thu mua bổ sung do người dùng cung cấp, chưa nêu địa phương cụ thể.",
       "sources": [
         {
           "label": "Chuỗi giá Giang Nam",
