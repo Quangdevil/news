@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T19:56:32+07:00",
+  "updatedAt": "2026-11-29T07:55:23+07:00",
   "stories": [
+    {
+      "id": "2026-11-29-morning",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T07:55:23+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 29/11",
+      "headline": "Sầu riêng Việt qua cửa khẩu tăng 22 container trong mẫu ngày 27/11",
+      "summary": "Mẫu thông quan đường bộ vào Trung Quốc ngày 27/11 ghi 163 container Việt Nam và 6 container Thái Lan, tổng tăng 17 container so với ngày trước. Sáng 29/11, giá thu mua tham khảo Monthong loại A tại Lâm Đồng lên 91.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Lâm Đồng và ĐBSCL",
+          "asOf": "29/11/2026",
+          "volume": "—",
+          "price": "Monthong Việt loại A: Lâm Đồng 91.000, ĐBSCL 120.000 đồng/kg.",
+          "sales": "Giá thu mua tham khảo."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Sáng 29/11/2026",
+          "volume": "Chưa rõ hàng mới và hàng cũ.",
+          "price": "Chưa có giá thực bán mới xác nhận.",
+          "sales": "Chưa rõ sức bán."
+        }
+      ],
+      "takeaway": "Nếu hàng Việt về chợ nhanh hơn sức bán, tồn có thể tăng và kho giảm nhịp mua. Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, giá thu mua có thể ổn định.",
+      "editorNote": "Số container qua cửa khẩu chưa phản ánh lượng hàng về từng chợ.",
+      "videoStatus": "Chỉ mục 29/11 khớp 水果猎人-----金童 / shuiguoliere41, bộ đếm 3619 so với 3615 trước đó. Hồ sơ gốc không đọc được danh sách, chưa xác minh clip mới hay tài khoản Douyin chính chủ 小宝哥/刘宝峰.",
+      "limits": "Thông quan quan sát 27/11, báo cáo 28/11, thu thập 29/11; mẫu phụ ghi 171 container Việt, giữ riêng. Chưa có dữ liệu mới đủ rõ về kiểm dịch, chất lượng, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Mẫu thông quan 27/11",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-11-28&view=all"
+        },
+        {
+          "label": "Giá thu mua 29/11",
+          "url": "https://thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-29-11-tang-o-lam-dong-a343675.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://hebei.ifeng.com/c/81cqEuPGcO8"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Kết quả Douyin nhắc tên ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7687227809186413481"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-evening",
       "date": "2026-11-28",
