@@ -25,12 +25,19 @@
           "volume": "Chưa có số mới về hàng mới và hàng cũ.",
           "price": "Chưa có giá thực bán mới được xác nhận.",
           "sales": "Chưa rõ sức bán cuối phiên."
+        },
+        {
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "30/11/2026",
+          "volume": "—",
+          "price": "Giá chào thu mua: Monthong A 120.000 đồng/kg (1,8 kg/trái), B 100.000 đồng/kg (1,7 kg/trái); Ri6 A 71.000 đồng/kg (1,8 kg/trái), B 56.000 đồng/kg (1,6 kg/trái).",
+          "sales": "—"
         }
       ],
       "takeaway": "Nếu hàng về nhanh hơn sức bán và tồn tăng, kho Việt Nam có thể mua chậm lại. Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, giá thu mua có thể ổn định.",
       "editorNote": "Số container qua cửa khẩu chỉ phản ánh phạm vi theo dõi đường bộ.",
       "videoStatus": "Chỉ mục thu thập 30/11 khớp 水果猎人-----金童 / shuiguoliere41. Hồ sơ gốc không trả danh sách đọc được; chưa xác minh clip mới hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Quan sát thông quan 28/11, báo cáo 29/11, thu thập 30/11. Mẫu khác ghi 176 container Việt, giữ riêng. Thiếu số kiểm dịch, thời gian chờ và cước.",
+      "limits": "Quan sát thông quan 28/11, báo cáo 29/11, thu thập 30/11. Mẫu khác ghi 176 container Việt, giữ riêng. Thiếu số kiểm dịch, thời gian chờ và cước. Giá chào bổ sung do người dùng cung cấp, chưa nêu địa phương.",
       "sources": [
         {
           "label": "Mẫu đường bộ 28/11",
