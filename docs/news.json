@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T20:03:31+07:00",
+  "updatedAt": "2026-11-30T07:56:07+07:00",
   "stories": [
+    {
+      "id": "2026-11-30-morning",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T07:56:07+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 30/11",
+      "headline": "Sầu riêng Việt qua cửa khẩu tăng 11 container trong mẫu ngày 28/11",
+      "summary": "Mẫu đường bộ vào Trung Quốc ngày 28/11 ghi nhận 174 container sầu riêng Việt Nam và 7 container Thái Lan, tổng tăng 12 container so với ngày trước. Tại Đồng bằng sông Cửu Long, giá thu mua tham khảo Ri6 loại A sáng 30/11 ở mức 70.000–75.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Điểm thu mua ĐBSCL",
+          "asOf": "30/11/2026",
+          "volume": "—",
+          "price": "Ri6 Việt loại A 70.000–75.000 đồng/kg, loại B 55.000–59.000 đồng/kg.",
+          "sales": "Giá thu mua tham khảo."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Sáng 30/11/2026",
+          "volume": "Chưa có số mới về hàng mới và hàng cũ.",
+          "price": "Chưa có giá thực bán mới được xác nhận.",
+          "sales": "Chưa rõ sức bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng về nhanh hơn sức bán và tồn tăng, kho Việt Nam có thể mua chậm lại. Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, giá thu mua có thể ổn định.",
+      "editorNote": "Số container qua cửa khẩu chỉ phản ánh phạm vi theo dõi đường bộ.",
+      "videoStatus": "Chỉ mục thu thập 30/11 khớp 水果猎人-----金童 / shuiguoliere41. Hồ sơ gốc không trả danh sách đọc được; chưa xác minh clip mới hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Quan sát thông quan 28/11, báo cáo 29/11, thu thập 30/11. Mẫu khác ghi 176 container Việt, giữ riêng. Thiếu số kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Mẫu đường bộ 28/11",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-11-29"
+        },
+        {
+          "label": "Giá thu mua 30/11",
+          "url": "https://thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-30-11-gia-sau-black-thorn-tang-manh-a343771.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Kết quả Douyin nhắc tên ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7687227809186413481"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-evening",
       "date": "2026-11-29",
