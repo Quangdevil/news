@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:56:07+07:00",
+  "updatedAt": "2026-11-30T14:06:49+07:00",
   "stories": [
+    {
+      "id": "2026-11-30-afternoon",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:06:49+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 30/11",
+      "headline": "Giá thu mua sầu riêng Tây Nam Bộ đi ngang trong mẫu hàng lựa và hàng xô",
+      "summary": "Ngày 30/11, giá thu mua tham khảo Ri6 và Monthong hàng lựa, hàng xô tại Tây Nam Bộ giữ mức ghi nhận ngày 27/11. Chưa có số chốt sức bán và tồn cuối phiên tại các chợ theo dõi ở Trung Quốc.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Điểm thu mua Tây Nam Bộ",
+          "asOf": "30/11/2026",
+          "volume": "—",
+          "price": "Ri6 đẹp lựa 63.000–65.000, xô 48.000–50.000 đồng/kg. Monthong đẹp lựa 94.000–95.000, xô 75.000–77.000 đồng/kg.",
+          "sales": "Cả bốn nhóm giữ giá so với 27/11."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "Chiều 30/11/2026",
+          "volume": "Chưa có số mới về hàng mới và hàng cũ.",
+          "price": "Chưa có giá chào và thực bán cuối phiên.",
+          "sales": "Chưa rõ nhịp hồi."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Chiều 30/11/2026",
+          "volume": "—",
+          "price": "—",
+          "sales": "Chưa có dữ liệu phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ giảm và giá thực bán giữ qua vài phiên, giá thu mua có thể ổn định. Nếu tồn tăng hoặc kho giảm nhịp nhận hàng, giá có thể chịu áp lực.",
+      "editorNote": "Giá đẹp lựa và hàng xô thuộc quy cách khác với bảng giá loại A/B.",
+      "videoStatus": "Kiểm tra 30/11: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Video tháng 5 chỉ là mốc đối chiếu, chưa xác minh video mới. Chưa xác minh tài khoản Douyin của 小宝哥/刘宝峰.",
+      "limits": "Giá thu mua quan sát và bài đăng ngày 30/11, công cụ thu thập ngày 30/11. Bản tin đường bộ ngày 30/11 vẫn dẫn ngày quan sát 28/11. Chưa có dữ liệu cuối phiên, cước hay thời gian thông quan mới.",
+      "sources": [
+        {
+          "label": "Giá thu mua theo vùng ngày 30/11",
+          "url": "https://vietnambiz.vn/gia-sau-rieng-hom-nay-3011-tiep-tuc-di-ngang-khai-thac-co-hoi-phat-trien-tu-cay-sau-rieng-20261130102857758.htm"
+        },
+        {
+          "label": "Ấn bản 30/11 và ngày quan sát",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Xác minh thương hộ Cao Bi Điếm",
+          "url": "https://food.china.com.cn/2026-08/05/content_118634466.shtml"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Video lưu trữ để đối chiếu tên hiển thị",
+          "url": "https://www.douyin.com/video/7639079025347939619"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-morning",
       "date": "2026-11-30",
