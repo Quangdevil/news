@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T14:06:49+07:00",
+  "updatedAt": "2026-11-30T19:56:07+07:00",
   "stories": [
+    {
+      "id": "2026-11-30-evening",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T19:56:07+07:00",
+      "label": "Tối",
+      "tag": "CHỢ ĐẦU MỐI · 30/11",
+      "headline": "Giá tham khảo Monthong Việt và Thái đi ngang tại Gia Hưng",
+      "summary": "Mẫu giá bán buôn ngày 30/11 tại Gia Hưng giữ mức 50,00 NDT/kg với Monthong Việt và 77,80 NDT/kg với Monthong Thái. Giang Nam và Cao Bi Điếm chưa có số chốt cuối phiên về sức bán và tồn kho.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "30/11/2026",
+          "volume": "Chưa rõ lượng hàng mới và hàng cũ.",
+          "price": "Monthong Việt 50,00 và Monthong Thái 77,80 NDT/kg, chưa rõ phẩm cấp.",
+          "sales": "Giá tham khảo đi ngang so với 29/11, chưa có giá thực bán."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Tối 30/11/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá chào và giá thực bán cuối phiên.",
+          "sales": "Chưa rõ sức bán và nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu tồn cuối phiên giảm và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì nhịp thu mua. Hàng về nhanh hơn sức bán có thể gây áp lực lên giá thu mua.",
+      "editorNote": "Giá Gia Hưng là mức tính tham khảo và chưa rõ phẩm cấp của hai mẫu.",
+      "videoStatus": "Kiểm tra 30/11: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được, chưa xác minh video mới. Chưa xác minh tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Quan sát Gia Hưng và thu thập ngày 30/11; ấn bản cùng ngày vẫn hiển thị mẫu 29/11. Số đường bộ mới nhất vẫn là ngày 28/11. Thiếu cập nhật kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Mẫu Gia Hưng ngày 30/11",
+          "url": "https://www.xiaoju365.net/"
+        },
+        {
+          "label": "Ấn bản đối chiếu ngày mẫu",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ thương hộ Cao Bi Điếm",
+          "url": "https://www.beijing.gov.cn/ywdt/zwzt/jjjyth/zxxxi/202009/t20200904_1997149.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-afternoon",
       "date": "2026-11-30",
