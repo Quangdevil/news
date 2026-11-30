@@ -10,8 +10,15 @@
       "tag": "THỊ TRƯỜNG · 30/11",
       "headline": "Sầu riêng Việt qua cửa khẩu tăng 11 container trong mẫu ngày 28/11",
       "summary": "Mẫu đường bộ vào Trung Quốc ngày 28/11 ghi nhận 174 container sầu riêng Việt Nam và 7 container Thái Lan, tổng tăng 12 container so với ngày trước. Tại Đồng bằng sông Cửu Long, giá thu mua tham khảo Ri6 loại A sáng 30/11 ở mức 70.000–75.000 đồng/kg.",
-      "priceHeading": "Giá tham khảo",
+      "priceHeading": "Giá tại chợ và giá thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "30/11/2026",
+          "volume": "Ri6 Việt có 22 container mới; 1 container Thái Lan là hàng mới.",
+          "price": "Monthong Việt Tiền Giang A3/9 kg hàng đẹp thực bán 420–430 NDT/thùng. Ri6 Việt A3/8–8,5 kg chào khoảng 240, thực bán 220–230 NDT/thùng. Monthong Thái A6/19 kg chào 900, A4/14 kg chào 700 NDT/thùng.",
+          "sales": "Đã bán khoảng 30%, dự kiến 40–50% trong ngày. Hàng Thái bán chậm."
+        },
         {
           "market": "Điểm thu mua ĐBSCL",
           "asOf": "30/11/2026",
@@ -37,7 +44,7 @@
       "takeaway": "Nếu hàng về nhanh hơn sức bán và tồn tăng, kho Việt Nam có thể mua chậm lại. Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, giá thu mua có thể ổn định.",
       "editorNote": "Số container qua cửa khẩu chỉ phản ánh phạm vi theo dõi đường bộ.",
       "videoStatus": "Chỉ mục thu thập 30/11 khớp 水果猎人-----金童 / shuiguoliere41. Hồ sơ gốc không trả danh sách đọc được; chưa xác minh clip mới hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Quan sát thông quan 28/11, báo cáo 29/11, thu thập 30/11. Mẫu khác ghi 176 container Việt, giữ riêng. Thiếu số kiểm dịch, thời gian chờ và cước. Giá chào bổ sung do người dùng cung cấp, chưa nêu địa phương.",
+      "limits": "Quan sát thông quan 28/11, báo cáo 29/11, thu thập 30/11. Mẫu khác ghi 176 container Việt, giữ riêng. Thiếu số kiểm dịch, thời gian chờ và cước. Giá chào bổ sung do người dùng cung cấp, chưa nêu địa phương. Ghi nhận Quảng Châu ngày 30/11 do người dùng cung cấp và xác nhận ngày quan sát.",
       "sources": [
         {
           "label": "Mẫu đường bộ 28/11",
@@ -135,16 +142,16 @@
       "publishedAt": "2026-11-29T13:57:51+07:00",
       "label": "Chiều",
       "tag": "CHỢ ĐẦU MỐI · 29/11",
-      "headline": "Sức bán sầu riêng tại Quảng Châu chậm, giá hàng Việt cơ bản giữ",
-      "summary": "Ghi nhận ngày 29/11 tại Quảng Châu có 51 container, gồm 50 của Việt Nam và 1 của Thái Lan. Chợ vắng đầu buổi, khá hơn sau 8 giờ nhưng mới bán khoảng 30% lúc ghi nhận.",
-      "priceHeading": "Giá tại chợ và giá thu mua",
+      "headline": "Ri6 nhích giá tại Quảng Châu dù sức bán chậm lại",
+      "summary": "Ngày 29/11, Quảng Châu ghi nhận 47 container, giảm 13 so với ngày 28/11, với 44 container Việt Nam và 3 container Thái Lan. Monthong cơ bản giữ giá, một số lô Ri6 nhích 10–20 NDT/thùng.",
+      "priceHeading": "Giá tại chợ",
       "rows": [
         {
           "market": "Quảng Châu",
           "asOf": "29/11/2026",
-          "volume": "Ri6 Việt có 22 container mới; 1 container Thái Lan là hàng mới.",
-          "price": "Monthong Việt Tiền Giang A3/9 kg hàng đẹp thực bán 420–430 NDT/thùng. Ri6 Việt A3/8–8,5 kg chào khoảng 240, thực bán 220–230 NDT/thùng. Monthong Thái A6/19 kg chào 900, A4/14 kg chào 700 NDT/thùng.",
-          "sales": "Đã bán khoảng 30%, dự kiến 40–50% trong ngày. Hàng Thái bán chậm."
+          "volume": "Ri6 Việt 13 container mới, Thái Lan 2 container mới.",
+          "price": "Ri6 Việt A3/8,5 kg phần lớn chào khoảng 240, thực bán 220–230 NDT/thùng; một số lô bán khoảng 250. Monthong Việt A3/10 kg hàng đẹp thực bán 400–430 NDT/thùng.",
+          "sales": "Đã bán 30–40% lúc ghi nhận, dự kiến 50% trong ngày."
         },
         {
           "market": "Giang Nam",
@@ -161,9 +168,9 @@
           "sales": "Thanh toán tiền tươi."
         }
       ],
-      "takeaway": "Theo dõi sức bán cuối ngày và lượng Ri6 chuyển sang phiên sau để đánh giá khả năng giữ giá.",
+      "takeaway": "Nếu hàng cũ vơi và giá thực bán Ri6 giữ, kho có thể duy trì nhịp mua. Sức bán chậm kéo dài có thể hạn chế đà tăng.",
       "videoStatus": "Chỉ mục 29/11 khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh clip mới và tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Mẫu Giang Nam ngày 27/11 thu thập 29/11. Chưa xác nhận số mới về cửa khẩu, chất lượng lô hoặc tồn Cao Bi Điếm. Giá chào thu mua bổ sung do người dùng cung cấp, chưa nêu địa phương cụ thể. Ghi nhận bổ sung cùng ngày nêu 51 container, khác ghi nhận trước là 47; chưa rõ hai mốc giờ hoặc phạm vi đếm, giữ riêng và không cộng.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Mẫu Giang Nam ngày 27/11 thu thập 29/11. Chưa xác nhận số mới về cửa khẩu, chất lượng lô hoặc tồn Cao Bi Điếm. Giá chào thu mua bổ sung do người dùng cung cấp, chưa nêu địa phương cụ thể.",
       "sources": [
         {
           "label": "Chuỗi giá Giang Nam",
