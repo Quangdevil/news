@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T14:04:04+07:00",
+  "updatedAt": "2026-12-01T20:03:19+07:00",
   "stories": [
+    {
+      "id": "2026-12-01-evening",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T20:03:19+07:00",
+      "label": "Tối",
+      "tag": "CHỢ ĐẦU MỐI · 01/12",
+      "headline": "Giá tham khảo sầu riêng Gia Hưng giữ ổn định",
+      "summary": "Mẫu giá bán buôn ngày 01/12 tại Gia Hưng giữ nguyên so với 30/11 ở Monthong Việt Nam, Monthong Thái Lan và Ri6 Việt Nam. Quảng Châu chưa có số chốt cuối ngày về lượng bán và tồn kho.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "01/12/2026",
+          "volume": "Chưa rõ lượng hàng mới và hàng cũ.",
+          "price": "Monthong Việt Nam 50,00, Monthong Thái Lan 77,80 và Ri6 Việt Nam 37,50 NDT/kg.",
+          "sales": "Chưa có giá chào, giá thực bán hoặc tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Tối 01/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá chào và giá thực bán bổ sung.",
+          "sales": "Chưa xác định nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ giảm và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì nhịp thu mua. Nếu hàng mới về nhanh hơn sức bán, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Mức giá tại Gia Hưng là giá tính tham khảo và chưa có phân hạng.",
+      "videoStatus": "Hồ sơ gốc Douyin được thu thập ngày 01/12 nhưng không trả danh sách đọc được. Feigua đối chiếu 水果猎人-----金童 / shuiguoliere41. Chưa xác minh clip mới hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng và ngày thu thập 01/12; ấn bản 01/12 hiển thị mẫu 30/11. Chưa có số thông quan, kiểm dịch hoặc cước mới.",
+      "sources": [
+        {
+          "label": "Mẫu Gia Hưng 01/12",
+          "url": "https://www.xiaoju365.net/"
+        },
+        {
+          "label": "Video lưu trữ của chợ Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7683389777203042953"
+        },
+        {
+          "label": "Báo cáo đường bộ 29/11 và kiểm dịch",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-11-30"
+        },
+        {
+          "label": "Mẫu Giang Nam 30/11",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-01.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-afternoon",
       "date": "2026-12-01",
