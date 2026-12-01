@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T19:56:07+07:00",
+  "updatedAt": "2026-12-01T08:04:02+07:00",
   "stories": [
+    {
+      "id": "2026-12-01-morning",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:04:02+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 01/12",
+      "headline": "Sầu riêng Việt qua cửa khẩu đường bộ giảm trong mẫu ngày 29/11",
+      "summary": "Mẫu thông quan ngày 29/11 ghi nhận 161 container Việt Nam, giảm 13 container so với ngày trước, còn Thái Lan tăng từ 7 lên 8. Tại Giang Nam, giá bán buôn tham khảo sầu riêng Việt ngày 30/11 ở mức 36,11 NDT/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "30/11/2026",
+          "volume": "Chưa rõ lượng hàng mới và hàng cũ.",
+          "price": "Sầu riêng Việt 36,11 NDT/kg, chưa rõ giống và phẩm cấp.",
+          "sales": "Chưa có giá chào, giá thực bán và tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Sáng 01/12/2026",
+          "volume": "—",
+          "price": "—",
+          "sales": "Chưa có số mới về sức bán và tồn kho."
+        }
+      ],
+      "takeaway": "Nếu hàng về chợ giảm và hàng cũ bán nhanh hơn, giá thu mua có thể giữ. Nếu sức bán chậm kéo dài, kho có thể giảm nhịp mua.",
+      "editorNote": "Số thông quan phản ánh lượng qua cửa khẩu trong phạm vi theo dõi, còn lượng hàng về chợ cần số liệu riêng.",
+      "videoStatus": "Hồ sơ gốc được thu thập 01/12 nhưng không có danh sách đọc được. Feigua khớp 水果猎人-----金童 và shuiguoliere41. Chưa xác minh clip mới hoặc tài khoản chính chủ của 小宝哥/刘宝峰.",
+      "limits": "Mẫu đường bộ 29/11, báo cáo 30/11, truy xuất 01/12; chuỗi Việt Nam thứ hai ghi 150 container. Mẫu chợ 30/11, ấn bản và truy xuất 01/12. Chưa có cước mới.",
+      "sources": [
+        {
+          "label": "Báo cáo đường bộ 29/11 và kiểm dịch",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-11-30"
+        },
+        {
+          "label": "Mẫu Giang Nam 30/11",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-01.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-evening",
       "date": "2026-11-30",
