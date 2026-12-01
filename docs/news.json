@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:57:54+07:00",
+  "updatedAt": "2026-12-01T14:04:04+07:00",
   "stories": [
+    {
+      "id": "2026-12-01-afternoon",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T14:04:04+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 01/12",
+      "headline": "Giá thu mua sầu riêng hàng xô tại vườn phân hóa theo vùng",
+      "summary": "Ngày 01/12, mẫu giá tham khảo tại vườn ghi nhận Ri6 hàng xô tại miền Tây cao hơn Tây Nguyên, còn Monthong hàng xô ghi nhận chiều ngược lại. Các chợ đầu mối theo dõi tại Trung Quốc chưa có số chốt mới về tồn kho và sức bán.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua tại vườn",
+          "asOf": "01/12/2026",
+          "volume": "—",
+          "price": "Hàng xô miền Tây: Ri6 42.000–45.000, Monthong 60.000–65.000 đồng/kg. Tây Nguyên: Ri6 30.000–33.000, Monthong 65.000–70.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Chiều 01/12/2026",
+          "volume": "Chưa có số mới về hàng mới, hàng cũ và tồn kho.",
+          "price": "Chưa có giá chào và giá thực bán bổ sung.",
+          "sales": "Chưa rõ nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng đẹp tiếp tục bán nhanh và tồn giảm, giá thu mua hàng tuyển có thể giữ. Nếu hàng cũ dồn sang phiên sau, kho có thể mua dè dặt.",
+      "editorNote": "Giá hàng xô tại vườn và giá thu mua theo loại A/B áp dụng cho các quy cách khác nhau.",
+      "videoStatus": "Kiểm tra 01/12, hồ sơ Douyin gốc không trả danh sách đọc được; Feigua khớp 水果猎人-----金童 / shuiguoliere41. Chưa xác minh clip mới hay hồ sơ Douyin chính chủ của 小宝哥/刘宝峰.",
+      "limits": "Bảng hàng xô ghi ngày 01/12, thu thập cùng ngày, chưa có xác nhận giao dịch độc lập. Chưa có số mới về thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Bảng giá tại vườn ngày 01/12",
+          "url": "https://tanixa.com/gia-sau-rieng-hom-nay/"
+        },
+        {
+          "label": "Báo cáo đường bộ 29/11 và kiểm dịch",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-11-30"
+        },
+        {
+          "label": "Mẫu Giang Nam 30/11",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-01.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-morning",
       "date": "2026-12-01",
