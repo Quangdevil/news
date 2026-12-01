@@ -10,7 +10,7 @@
       "tag": "THỊ TRƯỜNG · 01/12",
       "headline": "Quảng Châu ghi nhận 58 container, Ri6 hàng đẹp bán nhanh",
       "summary": "Ngày 01/12, Quảng Châu ghi nhận 58 container sầu riêng, gồm 57 của Việt Nam và 1 của Thái Lan. Giá nhìn chung giữ, Ri6 hàng đẹp bán nhanh trong khi container Monthong Thái hàng cũ gần như chưa bán được.",
-      "priceHeading": "Giá tại chợ",
+      "priceHeading": "Giá tại chợ và giá thu mua",
       "rows": [
         {
           "market": "Quảng Châu",
@@ -32,11 +32,18 @@
           "volume": "—",
           "price": "—",
           "sales": "Chưa có số mới về sức bán và tồn kho."
+        },
+        {
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "01/12/2026",
+          "volume": "—",
+          "price": "Giá thu mua tham khảo: Monthong loại A 125.000–130.000, B 105.000–110.000 đồng/kg. Ri6 loại A 72.000–75.000, B 57.000–60.000 đồng/kg.",
+          "sales": "—"
         }
       ],
       "takeaway": "Ri6 hàng đẹp bán nhanh hơn mặt bằng chung, còn sức bán cả chợ cần chờ số chốt cuối ngày.",
       "videoStatus": "Hồ sơ gốc được thu thập 01/12 nhưng không có danh sách đọc được. Feigua khớp 水果猎人-----金童 và shuiguoliere41. Chưa xác minh clip mới hoặc tài khoản chính chủ của 小宝哥/刘宝峰.",
-      "limits": "Ghi nhận Quảng Châu 01/12 do người dùng cung cấp. Số thông quan trong nguồn đối chiếu thuộc ngày 29/11.",
+      "limits": "Ghi nhận Quảng Châu 01/12 do người dùng cung cấp. Số thông quan trong nguồn đối chiếu thuộc ngày 29/11. Giá thu mua ngày 01/12 do người dùng cung cấp, chưa nêu địa phương cụ thể. Giá B tính theo chênh lệch với loại A.",
       "sources": [
         {
           "label": "Báo cáo đường bộ 29/11 và kiểm dịch",
