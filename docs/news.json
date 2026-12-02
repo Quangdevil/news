@@ -10,7 +10,7 @@
       "tag": "THỊ TRƯỜNG · 02/12",
       "headline": "Quảng Châu ghi nhận 57 container sầu riêng, sức bán còn yếu",
       "summary": "Ngày 02/12, Quảng Châu ghi nhận 57 container sầu riêng, gồm 53 của Việt Nam và 4 của Thái Lan. Lượng khách nhích lên khi cherry đường biển mở bán, nhưng sức bán sầu riêng vẫn yếu.",
-      "priceHeading": "Giá tại chợ",
+      "priceHeading": "Giá tại chợ và giá thu mua",
       "rows": [
         {
           "market": "Quảng Châu",
@@ -32,12 +32,19 @@
           "volume": "—",
           "price": "—",
           "sales": "Chưa có số mới về tồn và sức bán."
+        },
+        {
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "02/12/2026",
+          "volume": "Chào thu toàn bộ lô.",
+          "price": "Giá chào thu mua: Monthong A 124.000, B 104.000 đồng/kg (cỡ 1,6–1,8 kg/trái). Ri6 A 71.000, B 56.000 đồng/kg (cỡ 1,6–1,8 kg/trái).",
+          "sales": "Thanh toán tiền mặt theo báo giá."
         }
       ],
       "takeaway": "Giá Monthong Việt nhìn chung giữ, còn sức bán yếu khiến mức dự kiến cả ngày cần được đối chiếu với số chốt.",
       "editorNote": "Lượng qua cửa khẩu và lượng hàng về chợ được ghi nhận riêng.",
       "videoStatus": "Hồ sơ gốc thu thập 02/12 không có danh sách đọc được; chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc hồ sơ chính chủ 小宝哥/刘宝峰.",
-      "limits": "Mẫu đường bộ 30/11, mẫu chợ 01/12, ấn bản và thu thập 02/12. Chưa có số mới về kiểm dịch và cước. Số liệu Quảng Châu ngày 02/12 do người dùng cung cấp.",
+      "limits": "Mẫu đường bộ 30/11, mẫu chợ 01/12, ấn bản và thu thập 02/12. Chưa có số mới về kiểm dịch và cước. Số liệu Quảng Châu ngày 02/12 do người dùng cung cấp. Giá thu mua 02/12 do người dùng cung cấp, chưa nêu địa phương cụ thể.",
       "sources": [
         {
           "label": "Mẫu Giang Nam và đường bộ",
