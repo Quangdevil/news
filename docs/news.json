@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T20:03:19+07:00",
+  "updatedAt": "2026-12-02T08:04:06+07:00",
   "stories": [
+    {
+      "id": "2026-12-02-morning",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T08:04:06+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 02/12",
+      "headline": "Giá tham khảo sầu riêng Việt tại Giang Nam giảm nhẹ",
+      "summary": "Ngày 01/12, giá bán buôn tham khảo sầu riêng Việt tại Giang Nam giảm 0,14 NDT/kg so với 30/11. Mẫu đường bộ ngày 30/11 ghi nhận 170 container, gồm 162 của Việt Nam và 8 của Thái Lan, tăng một container so với ngày trước.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "01/12/2026",
+          "volume": "Chưa có số chốt hàng mới và hàng cũ.",
+          "price": "Sầu riêng Việt 35,97 NDT/kg, chưa rõ giống và phẩm cấp.",
+          "sales": "Chưa có giá chào, giá thực bán hay tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Sáng 02/12/2026",
+          "volume": "—",
+          "price": "—",
+          "sales": "Chưa có số mới về tồn và sức bán."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và hàng cũ vơi, giá thu mua có thể ổn định. Nếu sức bán chậm và tồn tăng, kho có thể giảm nhịp mua.",
+      "editorNote": "Lượng qua cửa khẩu và lượng hàng về chợ được ghi nhận riêng.",
+      "videoStatus": "Hồ sơ gốc thu thập 02/12 không có danh sách đọc được; chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc hồ sơ chính chủ 小宝哥/刘宝峰.",
+      "limits": "Mẫu đường bộ 30/11, mẫu chợ 01/12, ấn bản và thu thập 02/12. Chưa có số mới về kiểm dịch và cước.",
+      "sources": [
+        {
+          "label": "Mẫu Giang Nam và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-02.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-evening",
       "date": "2026-12-01",
