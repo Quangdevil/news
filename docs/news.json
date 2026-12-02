@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T08:04:06+07:00",
+  "updatedAt": "2026-12-02T14:04:53+07:00",
   "stories": [
+    {
+      "id": "2026-12-02-afternoon",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:04:53+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 02/12",
+      "headline": "Sầu riêng Việt qua đường bộ tăng trong mẫu ngày 01/12",
+      "summary": "Mẫu thông quan đường bộ ngày 01/12 ghi nhận 187 container Việt Nam và 5 của Thái Lan, tăng tổng cộng 22 container so với 30/11. Tại Cao Bi Điếm, ghi nhận cùng ngày cho thấy tổng lượng tại chợ là 75 container.",
+      "priceHeading": "Giá tại chợ",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "01/12/2026",
+          "volume": "75 container tại chợ, chưa có tách hàng mới và cũ.",
+          "price": "Chưa có giá chào và giá thực bán xác nhận.",
+          "sales": "Chưa rõ tỷ lệ bán."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "01/12/2026",
+          "volume": "Tồn đang bán tăng từ 81 lên 91 container.",
+          "price": "—",
+          "sales": "Chưa rõ nhịp tiêu thụ."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "Chiều 02/12/2026",
+          "volume": "Chưa có số tồn chốt phiên.",
+          "price": "Chưa có giá bổ sung.",
+          "sales": "Chưa xác nhận nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu lượng qua biên giới tăng chuyển thành lượng mở bán cao hơn trong lúc tồn cũ còn nhiều, kho Việt Nam có thể mua dè dặt. Nếu hàng cũ vơi và giá thực bán giữ, áp lực có thể giảm.",
+      "editorNote": "Một chuỗi khác ghi 171 container Việt Nam ngày 01/12 với phạm vi và giờ chốt chưa xác nhận tương đương.",
+      "videoStatus": "02/12: hồ sơ gốc Douyin không trả danh sách đọc được; Feigua khớp 水果猎人-----金童 / shuiguoliere41. Chưa xác minh clip mới hoặc tài khoản chính chủ 小宝哥/刘宝峰. Số Cao Bi Điếm là thống kê cấp chợ.",
+      "limits": "Số cửa khẩu quan sát 01/12, công bố và thu thập 02/12. Số chợ quan sát và công bố 01/12, thu thập 02/12. Chưa có thời gian chờ, kiểm dịch, cước mới.",
+      "sources": [
+        {
+          "label": "Đường bộ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-02"
+        },
+        {
+          "label": "Thống kê chợ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-01&view=all"
+        },
+        {
+          "label": "Mẫu Giang Nam và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-02.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-morning",
       "date": "2026-12-02",
