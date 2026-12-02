@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T14:04:53+07:00",
+  "updatedAt": "2026-12-02T20:03:32+07:00",
   "stories": [
+    {
+      "id": "2026-12-02-evening",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T20:03:32+07:00",
+      "label": "Tối",
+      "tag": "CHỢ ĐẦU MỐI · 02/12",
+      "headline": "Giá tham khảo sầu riêng Vô Tích đi ngang",
+      "summary": "Mẫu giá bán buôn sầu riêng ngày 02/12 tại Vô Tích giữ mức 28,83 NDT/kg so với 01/12. Giang Nam và Cao Bi Điếm chưa có số chốt sức bán và tồn cuối phiên.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tích Trừng, Vô Tích",
+          "asOf": "02/12/2026",
+          "volume": "Chưa có số hàng mới và hàng cũ.",
+          "price": "28,83 NDT/kg, chưa rõ giống, xuất xứ và phẩm cấp.",
+          "sales": "Chưa có giá chào, giá thực bán và tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Tối 02/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác định nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ giảm và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì nhịp thu mua. Nếu tồn cũ tăng và phải hạ giá để bán, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Mẫu Vô Tích là mức tính tham khảo nên chưa đủ cơ sở so giá giữa các xuất xứ.",
+      "videoStatus": "Hồ sơ Douyin được thu thập ngày 02/12, không có danh sách đọc được. Feigua khớp 水果猎人-----金童 / shuiguoliere41. Chưa xác minh clip mới và hồ sơ chính chủ 小宝哥/刘宝峰.",
+      "limits": "Mẫu giá và ngày thu thập 02/12. Chưa xác minh thống kê thông quan mới hơn ngày 01/12, thời gian chờ, kiểm dịch hoặc cước mới.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Vô Tích 02/12",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đường bộ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-02"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-afternoon",
       "date": "2026-12-02",
