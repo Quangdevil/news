@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:58:00+07:00",
+  "updatedAt": "2026-12-03T14:04:39+07:00",
   "stories": [
+    {
+      "id": "2026-12-03-afternoon",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T14:04:39+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 03/12",
+      "headline": "Giá thực bán Ri6 phổ biến lùi ở cận trên tại Quảng Châu",
+      "summary": "Ri6 Việt quy cách 8–8,5 kg tại Quảng Châu ngày 03/12 phổ biến thực bán 210–220 NDT/thùng, so với 210–230 NDT/thùng ngày 02/12. Chợ chưa có số chốt sức bán cuối ngày.",
+      "priceHeading": "Giá tại chợ và giá thu mua",
+      "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "03/12/2026",
+          "volume": "54 container đang ghi nhận, giảm 3 so với 02/12. Ri6 Việt có 13 container mới, bằng ngày trước.",
+          "price": "Ri6 Việt 8–8,5 kg chào 230–240 NDT/thùng, giữ so với 02/12. Monthong Tiền Giang A3/9 kg hàng đẹp thực bán 420–430 NDT/thùng, giữ giá.",
+          "sales": "Chưa có số bán chốt cuối ngày."
+        },
+        {
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "03/12/2026",
+          "volume": "Chào thu toàn bộ số lượng.",
+          "price": "Giá chào thu mua: Monthong A 124.000, B 104.000 đồng/kg. Ri6 A 72.000, B 57.000 đồng/kg.",
+          "sales": "Thanh toán tiền mặt theo báo giá."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán tiếp tục lùi trong khi giá chào giữ và tồn cũ tăng, kho có thể mua dè dặt. Nếu hàng đẹp giữ giá và tồn vơi, áp lực lên giá thu mua có thể giảm.",
+      "videoStatus": "03/12: hồ sơ gốc không trả danh sách đọc được. Chưa xác minh video mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Đối chiếu hai ghi nhận Quảng Châu ngày 02–03/12 do người dùng cung cấp. Chưa có số mới về Cao Bi Điếm, kiểm dịch và cước. Mẫu qua biên giới gần nhất thuộc 01/12.",
+      "sources": [
+        {
+          "label": "Giá tham khảo tại Giang Nam ngày 02/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Bảng giá ĐBSCL ngày 02/12",
+          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-ngay-2-12-2026-6651.html"
+        },
+        {
+          "label": "Đường bộ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-02"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Mẫu tham khảo Ri6 ĐBSCL, cập nhật 17:17 ngày 02/12",
+          "url": "https://giasaurieng.vn/gia-sau-rieng-ri6/"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-morning",
       "date": "2026-12-03",
