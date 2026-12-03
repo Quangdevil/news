@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T20:03:32+07:00",
+  "updatedAt": "2026-12-03T07:58:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-03-morning",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T07:58:00+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 03/12",
+      "headline": "Giá tham khảo sầu riêng Việt và Thái tại Giang Nam giữ mức 37,22 NDT/kg",
+      "summary": "Mẫu giá bán buôn gộp sầu riêng Việt Nam và Thái Lan tại Giang Nam ngày 02/12 giữ mức 37,22 NDT/kg so với mẫu cùng nhóm ngày 27/11. Tại Đồng bằng sông Cửu Long, dải giá tham khảo Monthong loại B nhích lên trong bảng ngày 02/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "02/12/2026",
+          "volume": "Chưa có số chốt hàng mới và hàng cũ.",
+          "price": "37,22 NDT/kg, mẫu gộp Việt Nam và Thái Lan, chưa rõ giống và phẩm cấp.",
+          "sales": "Chưa có giá chào, giá thực bán và tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Sáng 03/12/2026",
+          "volume": "—",
+          "price": "—",
+          "sales": "Chưa có số mới về tồn và sức bán."
+        },
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "02/12/2026",
+          "volume": "—",
+          "price": "Monthong A 120.000–130.000, B 100.000–110.000 đồng/kg. Ri6 A 70.000–76.000, B 55.000–61.000 đồng/kg.",
+          "sales": "Cận trên Ri6 A tăng 1.000, B tăng 2.000 đồng/kg."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, kho có thể duy trì nhịp mua. Nếu tồn tăng hoặc phải giảm giá để bán, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Mẫu giá gộp tại Giang Nam và mẫu riêng sầu riêng Việt Nam thuộc hai chuỗi khác nhau.",
+      "videoStatus": "03/12: hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Mẫu Giang Nam ngày 02/12, ấn bản và thu thập ngày 03/12. Bảng ĐBSCL đề ngày 02/12. Chưa xác minh được số thông quan mới hơn 01/12, kiểm dịch hay cước mới.",
+      "sources": [
+        {
+          "label": "Giá tham khảo tại Giang Nam ngày 02/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Bảng giá ĐBSCL ngày 02/12",
+          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-ngay-2-12-2026-6651.html"
+        },
+        {
+          "label": "Đường bộ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-02"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-evening",
       "date": "2026-12-02",
