@@ -34,17 +34,17 @@
           "sales": "Chưa có số mới về tồn và sức bán."
         },
         {
-          "market": "Thu mua ĐBSCL",
-          "asOf": "02/12/2026",
-          "volume": "—",
-          "price": "Monthong A 120.000–130.000, B 100.000–110.000 đồng/kg. Ri6 A 70.000–76.000, B 55.000–61.000 đồng/kg.",
-          "sales": "Cận trên Ri6 A tăng 1.000, B tăng 2.000 đồng/kg."
+          "market": "Điểm thu mua Việt Nam",
+          "asOf": "03/12/2026",
+          "volume": "Chào thu toàn bộ số lượng.",
+          "price": "Giá chào thu mua: Monthong A 124.000, B 104.000 đồng/kg. Ri6 A 72.000, B 57.000 đồng/kg.",
+          "sales": "Thanh toán tiền mặt theo báo giá."
         }
       ],
       "takeaway": "Hàng Việt loại đẹp dễ bán hơn. Cần theo dõi liệu sức bán cả chợ có đạt mức dự kiến khi hàng Thái cũ vẫn bán chậm.",
       "editorNote": "Mẫu giá gộp tại Giang Nam và mẫu riêng sầu riêng Việt Nam thuộc hai chuỗi khác nhau.",
       "videoStatus": "03/12: hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Mẫu Giang Nam ngày 02/12, ấn bản và thu thập ngày 03/12. Bảng ĐBSCL đề ngày 02/12. Chưa xác minh được số thông quan mới hơn 01/12, kiểm dịch hay cước mới. Ghi nhận Quảng Châu ngày 03/12 do người dùng cung cấp.",
+      "limits": "Mẫu Giang Nam ngày 02/12, ấn bản và thu thập ngày 03/12. Bảng ĐBSCL đề ngày 02/12. Chưa xác minh được số thông quan mới hơn 01/12, kiểm dịch hay cước mới. Ghi nhận Quảng Châu ngày 03/12 do người dùng cung cấp. Giá chào thu mua ngày 03/12 do người dùng cung cấp, chưa nêu địa phương cụ thể.",
       "sources": [
         {
           "label": "Giá tham khảo tại Giang Nam ngày 02/12",
