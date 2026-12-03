@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:04:39+07:00",
+  "updatedAt": "2026-12-03T20:04:15+07:00",
   "stories": [
+    {
+      "id": "2026-12-03-evening",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T20:04:15+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 03/12",
+      "headline": "Sầu riêng Việt qua đường bộ giảm 12 container trong mẫu ngày 02/12",
+      "summary": "Mẫu thông quan đường bộ ngày 02/12 ghi nhận 182 container, giảm 10 so với 01/12. Hàng Việt giảm từ 187 xuống 175 container, còn hàng Thái tăng từ 5 lên 7.",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "Tối 03/12/2026",
+          "volume": "Chưa có số chốt lượng hàng mới và tồn cũ.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Tối 03/12/2026",
+          "volume": "Chưa có số mới về hàng mở bán và tồn cuối phiên.",
+          "price": "Chưa có giá chào và giá thực bán mới.",
+          "sales": "Chưa rõ nhịp tiêu thụ."
+        }
+      ],
+      "takeaway": "Nếu lượng mở bán giảm và hàng cũ vơi, giá thu mua ở Việt Nam có thể giữ. Nếu sức bán yếu kéo dài và các sạp tiếp tục hạ giá để bán, kho có thể giảm nhịp mua.",
+      "editorNote": "Một chuỗi khác ghi 177 container Việt Nam ngày 02/12, với phạm vi và giờ chốt chưa xác nhận tương đương.",
+      "videoStatus": "03/12: hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Dữ liệu đường bộ quan sát 02/12, công bố và thu thập 03/12. Chưa có số mới về kiểm dịch, thời gian chờ hay cước.",
+      "sources": [
+        {
+          "label": "Mẫu qua cửa khẩu ngày 02/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-03&view=all"
+        },
+        {
+          "label": "Đường bộ ngày 01/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-02"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://news.cjn.cn/hbpd_19912/zw_19919/202306/t4575793.htm"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-afternoon",
       "date": "2026-12-03",
