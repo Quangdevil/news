@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-03T07:58:00+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 03/12",
-      "headline": "Giá tham khảo sầu riêng Việt và Thái tại Giang Nam giữ mức 37,22 NDT/kg",
-      "summary": "Mẫu giá bán buôn gộp sầu riêng Việt Nam và Thái Lan tại Giang Nam ngày 02/12 giữ mức 37,22 NDT/kg so với mẫu cùng nhóm ngày 27/11. Tại Đồng bằng sông Cửu Long, dải giá tham khảo Monthong loại B nhích lên trong bảng ngày 02/12.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu ghi nhận 54 container, Monthong Thái hạ giá chào",
+      "summary": "Ngày 03/12, Quảng Châu ghi nhận 54 container sầu riêng, gồm 50 của Việt Nam và 4 của Thái Lan. Monthong Việt hàng đẹp bán khá, trong khi 4 container hàng cũ của Thái Lan vẫn bán chậm dù giá chào giảm khoảng 50 NDT/thùng.",
+      "priceHeading": "Giá tại chợ và giá thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "03/12/2026",
+          "volume": "Việt Nam 50 container, gồm 13 container Ri6 mới. Thái Lan 4 container Monthong hàng cũ.",
+          "price": "Monthong Tiền Giang A3/9 kg hàng đẹp thực bán 420–430 NDT/thùng. Ri6 8–8,5 kg chào 230–240, phổ biến bán 210–220 NDT/thùng. Ri6 B3 chào 180–200, bán 170–200 NDT/thùng.",
+          "sales": "Đã bán khoảng 30% lúc ghi nhận. Dự kiến cả ngày 50–60%."
+        },
         {
           "market": "Giang Nam",
           "asOf": "02/12/2026",
@@ -34,10 +41,10 @@
           "sales": "Cận trên Ri6 A tăng 1.000, B tăng 2.000 đồng/kg."
         }
       ],
-      "takeaway": "Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, kho có thể duy trì nhịp mua. Nếu tồn tăng hoặc phải giảm giá để bán, giá thu mua có thể chịu áp lực.",
+      "takeaway": "Hàng Việt loại đẹp dễ bán hơn. Cần theo dõi liệu sức bán cả chợ có đạt mức dự kiến khi hàng Thái cũ vẫn bán chậm.",
       "editorNote": "Mẫu giá gộp tại Giang Nam và mẫu riêng sầu riêng Việt Nam thuộc hai chuỗi khác nhau.",
       "videoStatus": "03/12: hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
-      "limits": "Mẫu Giang Nam ngày 02/12, ấn bản và thu thập ngày 03/12. Bảng ĐBSCL đề ngày 02/12. Chưa xác minh được số thông quan mới hơn 01/12, kiểm dịch hay cước mới.",
+      "limits": "Mẫu Giang Nam ngày 02/12, ấn bản và thu thập ngày 03/12. Bảng ĐBSCL đề ngày 02/12. Chưa xác minh được số thông quan mới hơn 01/12, kiểm dịch hay cước mới. Ghi nhận Quảng Châu ngày 03/12 do người dùng cung cấp.",
       "sources": [
         {
           "label": "Giá tham khảo tại Giang Nam ngày 02/12",
