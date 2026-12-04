@@ -118,10 +118,17 @@
       "publishedAt": "2026-12-04T08:03:17+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 04/12",
-      "headline": "Cao Bi Điếm ghi nhận 79 container, giá Monthong ĐBSCL tăng",
-      "summary": "Bảng ngày 03/12 ghi nhận 79 container tại Cao Bi Điếm và 109 tại Gia Hưng. Giá thu mua tham khảo Monthong loại A và B ở Đồng bằng sông Cửu Long tăng 4.000–5.000 đồng/kg so với bảng ngày 02/12.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu ghi nhận 47 container, Ri6 dễ bán hơn Monthong",
+      "summary": "Ngày 04/12, Quảng Châu ghi nhận 47 container, gồm 43 của Việt Nam và 4 của Thái Lan. Ri6 Việt dễ bán hơn, còn Monthong Việt hạ giá và tiêu thụ chậm.",
+      "priceHeading": "Giá tại chợ và giá thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "04/12/2026",
+          "volume": "47 container, Việt Nam 43 và Thái Lan 4. Ri6 Việt có 5 container mới, Monthong Thái mở 1 container mới.",
+          "price": "Ri6 Việt 8–8,5 kg chào 250–260, thực bán 240–250 NDT/thùng. Monthong Tiền Giang A3/9 kg chào 400–410, giá bán ước 380–400 NDT/thùng.",
+          "sales": "Đã bán khoảng 30% lúc ghi nhận, dự kiến cả ngày 50–60%."
+        },
         {
           "market": "Cao Bi Điếm",
           "asOf": "03/12/2026",
@@ -138,24 +145,19 @@
         },
         {
           "market": "Thu mua ĐBSCL",
-          "asOf": "03/12/2026",
+          "asOf": "04/12/2026",
           "volume": "—",
-          "price": "Monthong A 124.000–135.000, B 104.000–115.000 đồng/kg. Ri6 A 74.000–75.000, B 59.000–60.000 đồng/kg.",
+          "price": "Giá tham khảo. Monthong Việt A 130.000–145.000, B 120.000–125.000 đồng/kg. Ri6 Việt A 73.000–75.000, B 59.000–60.000 đồng/kg.",
           "sales": "—"
         }
       ],
-      "takeaway": "Nếu số hàng cũ tại chợ giảm và giá thực bán giữ, kho có thể duy trì nhịp mua. Nếu lượng mở bán tăng nhanh hơn sức tiêu thụ, giá chào thu mua có thể chịu áp lực.",
-      "editorNote": "Tổng container tại chợ chưa cho biết lượng hàng mới về hoặc tồn cuối phiên.",
+      "takeaway": "Ri6 dễ bán hơn Monthong trong phiên ghi nhận, còn tỷ lệ tiêu thụ cả ngày cần chờ số chốt.",
       "videoStatus": "Hồ sơ Douyin thu thập ngày 04/12 không hiển thị danh sách đọc được. Chưa xác minh clip mới của 水果猎人-----金童 / shuiguoliere41 hoặc hồ sơ chính chủ 小宝哥/刘宝峰.",
-      "limits": "Bảng chợ và bảng giá mang ngày 03/12, công cụ thu thập ngày 04/12. Báo cáo chợ xác nhận tổng Quảng Châu 54 container. Chưa có số sau 02/12 về đường bộ hoặc số mới về kiểm dịch và cước.",
+      "limits": "Bảng chợ và bảng giá mang ngày 03/12, công cụ thu thập ngày 04/12. Báo cáo chợ xác nhận tổng Quảng Châu 54 container. Chưa có số sau 02/12 về đường bộ hoặc số mới về kiểm dịch và cước. Ghi nhận Quảng Châu 04/12 do người dùng cung cấp.",
       "sources": [
         {
           "label": "Bảng tổng container tại chợ 03/12",
           "url": "https://www.xiaoju365.net/durian-daily.php"
-        },
-        {
-          "label": "Bảng giá ĐBSCL 03/12",
-          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-ngay-3-12-2026-6653.html"
         },
         {
           "label": "Đối chiếu thương hộ Cao Bi Điếm",
@@ -168,6 +170,10 @@
         {
           "label": "Đối chiếu ID và tên",
           "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Bảng giá ĐBSCL ngày 04/12",
+          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-ngay-4-12-2026-6656.html"
         }
       ]
     },
