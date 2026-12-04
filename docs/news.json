@@ -1,7 +1,69 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T08:03:17+07:00",
+  "updatedAt": "2026-12-04T14:05:25+07:00",
   "stories": [
+    {
+      "id": "2026-12-04-afternoon",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:05:25+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 04/12",
+      "headline": "Monthong ĐBSCL tăng trong bảng tham khảo, giá sầu riêng Việt tại Giang Nam giảm nhẹ",
+      "summary": "Bảng ngày 04/12 nâng giá thu mua tham khảo Monthong loại A ở Đồng bằng sông Cửu Long lên 130.000–145.000 đồng/kg. Tại Giang Nam, giá bán buôn tham khảo sầu riêng Việt ngày 03/12 giảm 0,14 NDT/kg so với mẫu ngày 01/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "04/12/2026",
+          "volume": "—",
+          "price": "Monthong Việt A 130.000–145.000, B 120.000–125.000 đồng/kg. Ri6 Việt A 73.000–75.000, B 59.000–60.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "03/12/2026",
+          "volume": "Chưa có số tách hàng mới và cũ.",
+          "price": "Sầu riêng Việt 35,83 NDT/kg, chưa rõ giống và hạng.",
+          "sales": "Chưa có giá thực bán và sức bán mới."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Chiều 04/12/2026",
+          "volume": "Chưa có số mới.",
+          "price": "—",
+          "sales": "Chưa rõ nhịp tiêu thụ."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và Monthong cùng hạng giữ giá thực bán, kho có thể duy trì giá thu mua. Nếu tồn dồn và giá thực bán lùi, đà tăng tại vùng thu mua có thể chậm lại.",
+      "videoStatus": "04/12: hồ sơ gốc không có danh sách đọc được; chưa xác minh video mới của 水果猎人-----金童 / shuiguoliere41 hoặc tài khoản chính chủ 小宝哥/刘宝峰.",
+      "limits": "Bảng ĐBSCL đề ngày 04/12, thu thập ngày 04/12; bảng khác mang tiêu đề 04/12 nhưng cập nhật 17:17 ngày 03/12. Mẫu Giang Nam 03/12, công bố và thu thập 04/12. Số đường bộ gần nhất thuộc 02/12.",
+      "sources": [
+        {
+          "label": "Bảng giá ĐBSCL ngày 04/12",
+          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-ngay-4-12-2026-6656.html"
+        },
+        {
+          "label": "Giá tham khảo Giang Nam ngày 03/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-04.html"
+        },
+        {
+          "label": "Đối chiếu giờ cập nhật bảng ĐBSCL",
+          "url": "https://giasaurieng.vn/gia-sau-rieng-dbscl/"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.beijing.gov.cn/ywdt/zwzt/jjjyth/zxxxi/202009/t20200904_1997149.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-morning",
       "date": "2026-12-04",
