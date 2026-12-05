@@ -1,7 +1,54 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:56:46+07:00",
+  "updatedAt": "2026-12-05T19:56:14+07:00",
   "stories": [
+    {
+      "id": "2026-12-05-evening",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T19:56:14+07:00",
+      "label": "Tối",
+      "tag": "CHỢ ĐẦU MỐI · 05/12",
+      "headline": "Quảng Châu chưa chốt sức bán cuối ngày",
+      "summary": "Tối 05/12, Quảng Châu và Cao Bi Điếm vẫn thiếu số tồn cuối phiên và tỷ lệ bán cả ngày. Chưa có giá thực bán bổ sung để xác định nhịp hồi của Monthong.",
+      "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "Tối 05/12/2026",
+          "volume": "Chưa có số mới tách hàng mới và tồn cũ.",
+          "price": "Chưa có giá chào hoặc giá thực bán bổ sung.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Tối 05/12/2026",
+          "volume": "Chưa có số mới tách hàng mới và tồn cũ.",
+          "price": "Chưa có giá chào hoặc giá thực bán bổ sung.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và giá bán cùng hạng giữ qua phiên kế tiếp, kho Việt Nam có thể duy trì nhịp mua. Nếu lượng mở bán tăng trong khi tồn cũ còn nhiều, kho có thể giảm nhịp gom.",
+      "editorNote": "Tỷ lệ bán dự kiến trong ngày tại Quảng Châu chưa có số thực tế cuối phiên để đối chiếu.",
+      "videoStatus": "Kiểm tra 05/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin không có danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin của 小宝哥/刘宝峰.",
+      "limits": "Ấn bản và ngày thu thập 05/12; kỳ đường bộ gần nhất vẫn là 02/12. Chưa có số mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Ấn bản thị trường ngày 05/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-05.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-afternoon",
       "date": "2026-12-05",
