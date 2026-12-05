@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T19:56:23+07:00",
+  "updatedAt": "2026-12-05T08:05:36+07:00",
   "stories": [
+    {
+      "id": "2026-12-05-morning",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T08:05:36+07:00",
+      "label": "Sáng",
+      "tag": "CHỢ ĐẦU MỐI · 05/12",
+      "headline": "Giá tham khảo sầu riêng Việt giảm nhẹ tại Giang Nam",
+      "summary": "Mẫu bán buôn ngày 04/12 tại Giang Nam ghi nhận sầu riêng Việt quanh 35,4 NDT/kg, thấp hơn mức 35,83 NDT/kg của mẫu 03/12. Sáng 05/12, chưa có số chốt sức bán và tồn cuối phiên để đánh giá nhịp hồi.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "04/12/2026",
+          "volume": "Chưa có số mới tách hàng mới và hàng cũ.",
+          "price": "Sầu riêng Việt khoảng 35,4 NDT/kg, chưa rõ giống và hạng.",
+          "sales": "Chưa có giá thực bán cùng quy cách hoặc số chốt cả phiên."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "Sáng 05/12/2026",
+          "volume": "Chưa có số mở bán hoặc tồn cuối phiên mới.",
+          "price": "—",
+          "sales": "Chưa xác định nhịp tiêu thụ."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ vơi và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì giá thu mua. Nếu hàng dồn và giá thực bán tiếp tục lùi, kho có thể giảm nhịp mua.",
+      "editorNote": "Mẫu bán buôn chưa tách giống và hạng nên chưa thể dùng để so giá Monthong với Ri6.",
+      "videoStatus": "Kiểm tra 05/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin không có danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin của 小宝哥/刘宝峰.",
+      "limits": "Mẫu Giang Nam ngày 04/12, thu thập 05/12; bảng tổng hợp và chuỗi giá hiển thị lần lượt 35,42 và 35,41 NDT/kg. Chưa có dữ liệu mới về cước, chờ cửa khẩu và kiểm dịch.",
+      "sources": [
+        {
+          "label": "Chuỗi giá bán buôn Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Bản tổng hợp thị trường",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-evening",
       "date": "2026-12-04",
