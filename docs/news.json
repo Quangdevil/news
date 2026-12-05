@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:29:03+07:00",
+  "updatedAt": "2026-12-05T13:56:46+07:00",
   "stories": [
+    {
+      "id": "2026-12-05-afternoon",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T13:56:46+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 05/12",
+      "headline": "Giá thu mua tham khảo Monthong loại B ở ĐBSCL giảm",
+      "summary": "Bảng giá ngày 05/12 ghi nhận Monthong loại B ở Đồng bằng sông Cửu Long ở mức 110.000 đồng/kg, thấp hơn 10.000–15.000 đồng/kg so với mức trước trong cùng bảng. Ri6 loại A ở mức 74.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "05/12/2026",
+          "volume": "—",
+          "price": "Monthong A 130.000–144.000, B 110.000 đồng/kg. Ri6 A 74.000, B 59.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Quảng Châu và Cao Bi Điếm",
+          "asOf": "Chiều 05/12/2026",
+          "volume": "Chưa có số chốt tồn cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán Monthong cùng hạng tiếp tục yếu và hàng cũ dồn, giá thu mua loại B có thể còn chịu áp lực. Nếu hàng cũ vơi nhanh, giá có thể ổn định.",
+      "editorNote": "Mức thu mua phản ánh mẫu tại một số điểm, chưa đại diện cho toàn vùng.",
+      "videoStatus": "Kiểm tra 05/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin không có danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin của 小宝哥/刘宝峰.",
+      "limits": "Bảng giá đề ngày 05/12, công cụ thu thập 05/12. Chưa có dữ liệu mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Bảng giá 05/12",
+          "url": "https://banggianongsan.com/bang-gia-sau-rieng/"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-morning",
       "date": "2026-12-05",
