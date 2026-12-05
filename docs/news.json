@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:05:36+07:00",
+  "updatedAt": "2026-12-05T08:29:03+07:00",
   "stories": [
     {
       "id": "2026-12-05-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-05T08:05:36+07:00",
       "label": "Sáng",
       "tag": "CHỢ ĐẦU MỐI · 05/12",
-      "headline": "Giá tham khảo sầu riêng Việt giảm nhẹ tại Giang Nam",
-      "summary": "Mẫu bán buôn ngày 04/12 tại Giang Nam ghi nhận sầu riêng Việt quanh 35,4 NDT/kg, thấp hơn mức 35,83 NDT/kg của mẫu 03/12. Sáng 05/12, chưa có số chốt sức bán và tồn cuối phiên để đánh giá nhịp hồi.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Ri6 Việt bán nhanh tại Quảng Châu, Monthong Thái bán chậm",
+      "summary": "Quảng Châu ghi nhận 50 container ngày 05/12, gồm 44 của Việt Nam và 6 của Thái Lan. Ri6 Việt gần hết lúc 8 giờ, còn Monthong Việt giữ giá nhưng hàng thường bán chậm.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "05/12/2026",
+          "volume": "Ri6 Việt 9 cont mới, Monthong Thái mở 3 cont mới.",
+          "price": "Ri6 Việt 8–8,5 kg chào khoảng 260, thực bán 240–250 NDT/thùng. Monthong Tiền Giang A3/9 kg chào 400–420, ước bán 380–400 NDT/thùng.",
+          "sales": "Đã bán chung 40–50%, dự kiến cả ngày 60–70%. Monthong Thái bán chậm."
+        },
         {
           "market": "Giang Nam",
           "asOf": "04/12/2026",
@@ -27,10 +34,10 @@
           "sales": "Chưa xác định nhịp tiêu thụ."
         }
       ],
-      "takeaway": "Nếu tồn cũ vơi và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì giá thu mua. Nếu hàng dồn và giá thực bán tiếp tục lùi, kho có thể giảm nhịp mua.",
+      "takeaway": "Ri6 bán nhanh dù lượng mở mới tăng, còn Monthong bán phân hóa theo chất lượng. Tỷ lệ bán dự kiến cả ngày còn chờ số chốt.",
       "editorNote": "Mẫu bán buôn chưa tách giống và hạng nên chưa thể dùng để so giá Monthong với Ri6.",
       "videoStatus": "Kiểm tra 05/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin không có danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin của 小宝哥/刘宝峰.",
-      "limits": "Mẫu Giang Nam ngày 04/12, thu thập 05/12; bảng tổng hợp và chuỗi giá hiển thị lần lượt 35,42 và 35,41 NDT/kg. Chưa có dữ liệu mới về cước, chờ cửa khẩu và kiểm dịch.",
+      "limits": "Mẫu Giang Nam ngày 04/12, thu thập 05/12; bảng tổng hợp và chuỗi giá hiển thị lần lượt 35,42 và 35,41 NDT/kg. Chưa có dữ liệu mới về cước, chờ cửa khẩu và kiểm dịch. Ghi nhận chợ Quảng Châu 05/12 do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Chuỗi giá bán buôn Giang Nam",
