@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:56:14+07:00",
+  "updatedAt": "2026-12-06T08:02:33+07:00",
   "stories": [
+    {
+      "id": "2026-12-06-morning",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T08:02:33+07:00",
+      "label": "Sáng",
+      "tag": "CHỢ ĐẦU MỐI · 06/12",
+      "headline": "Giá tham khảo Monthong Việt và Thái cùng giảm tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 05/12 tại Gia Hưng giảm khoảng 10% với Monthong Việt Nam và Thái Lan. Tại Giang Nam, mẫu sầu riêng nhập khẩu gộp hai xuất xứ tăng nhẹ so với mẫu 02/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "05/12/2026",
+          "volume": "Chưa rõ lượng hàng mới và tồn cũ.",
+          "price": "Monthong Việt 45,00 và Monthong Thái 70,10 NDT/kg. Ri6 Việt 32,90 NDT/kg. Chưa rõ phân hạng.",
+          "sales": "Chưa có số thực bán và sức bán."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "05/12/2026",
+          "volume": "Chưa có số mở bán mới.",
+          "price": "Sầu riêng nhập khẩu gộp Việt Nam và Thái Lan 37,78 NDT/kg, chưa rõ giống và hạng.",
+          "sales": "Chưa xác định nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán Monthong cùng hạng cũng giảm và tồn cũ tăng, kho Việt Nam có thể giảm nhịp gom. Giá thực bán giữ và tồn vơi sẽ giúp giá thu mua ổn định hơn.",
+      "editorNote": "Mẫu gộp tại Giang Nam chưa tách xuất xứ nên không so trực tiếp với mẫu riêng hàng Việt.",
+      "videoStatus": "06/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc Douyin không trả danh sách đọc được, chưa xác minh clip mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Giá quan sát 05/12, ấn bản và thu thập 06/12. Kỳ đường bộ vẫn dừng 02/12; chưa có số chốt Cao Bi Điếm, giá thu mua A/B ngày 06/12, kiểm dịch, thời gian chờ hoặc cước mới.",
+      "sources": [
+        {
+          "label": "Mẫu bán buôn ngày 05/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-06.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-evening",
       "date": "2026-12-05",
