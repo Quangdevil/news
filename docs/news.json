@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:03:24+07:00",
+  "updatedAt": "2026-12-07T13:56:03+07:00",
   "stories": [
+    {
+      "id": "2026-12-07-afternoon",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T13:56:03+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 07/12",
+      "headline": "Giá thu mua tham khảo Monthong A và B giữ mức tại ĐBSCL",
+      "summary": "Bảng ngày 07/12 ghi nhận Monthong A ở mức 130.000–140.000 đồng/kg và loại B ở mức 108.000–120.000 đồng/kg, bằng mẫu trước. Ri6 A ở mức 77.000 đồng/kg và B ở mức 62.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "07/12/2026",
+          "volume": "—",
+          "price": "Monthong Việt A 130.000–140.000, B 108.000–120.000 đồng/kg. Ri6 Việt A 77.000, B 62.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Chiều 07/12/2026",
+          "volume": "Chưa có số mới tách hàng mở bán và tồn cũ.",
+          "price": "Chưa xác nhận giá thực bán cùng quy cách.",
+          "sales": "Chưa có số chốt sức bán."
+        }
+      ],
+      "takeaway": "Mẫu thu mua Monthong giữ mức, còn sức bán tại chợ đầu mối chưa rõ. Nếu tồn cũ tăng và giá thực bán cùng hạng lùi, kho có thể giảm nhịp gom.",
+      "videoStatus": "07/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Bảng giá ngày 07/12, công cụ thu thập cùng ngày. Chưa có dữ liệu mới về kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Bảng giá Sở Công Thương Đắk Lắk",
+          "url": "https://socongthuong.daklak.gov.vn/vi/news/thong-tin-gia-ca-thi-truong/bang-gia-nong-san-7-12-2026-6657.html"
+        },
+        {
+          "label": "Chuỗi Monthong Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/monthong.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-morning",
       "date": "2026-12-07",
