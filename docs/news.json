@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:15:56+07:00",
+  "updatedAt": "2026-12-08T09:16:37+07:00",
   "stories": [
     {
       "id": "2026-12-08-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-08T07:55:22+07:00",
       "label": "Sáng",
       "tag": "CHỢ ĐẦU MỐI · 08/12",
-      "headline": "Giá tham khảo Monthong Việt và Thái giữ mức tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 07/12 tại Gia Hưng ghi nhận Monthong Việt Nam và Thái Lan cùng giữ mức của mẫu ngày 06/12, sau hai lần giảm liên tiếp. Chưa có số thực bán và tồn cuối phiên để xác định thị trường đã hồi hay chưa.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Hàng cũ còn nhiều, sầu riêng bán chậm tại Quảng Châu",
+      "summary": "Quảng Châu ghi nhận 63 container ngày 08/12, gồm 59 của Việt Nam và 4 của Thái Lan. Hàng cũ còn nhiều, tỷ lệ bán lúc ghi nhận khoảng 20%.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "08/12/2026",
+          "volume": "Hàng cũ còn nhiều, chưa có số tách tồn cũ. Monthong Thái mở 1 container mới.",
+          "price": "Monthong Việt A3/9 kg chào 400–420, ước bán 380–400 NDT/thùng, có lô có thể thấp hơn. Ri6 Việt 8,5 kg chào 250–260, thực bán 230–240 NDT/thùng. Monthong Thái A6/19 kg lô mới chào 950 NDT/thùng.",
+          "sales": "Đã bán khoảng 20%, dự kiến cả ngày 30–40%."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "07/12/2026",
@@ -27,9 +34,9 @@
           "sales": "Chưa rõ nhịp hồi."
         }
       ],
-      "takeaway": "Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì nhịp mua. Nếu hàng mới dồn và sức bán yếu, kho có thể chậm gom.",
+      "takeaway": "Monthong Việt khó bán, còn Ri6 bán chậm hơn phiên trước dù giá chào giữ. Tỷ lệ bán dự kiến cả ngày còn chờ số chốt.",
       "videoStatus": "08/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu Gia Hưng ngày 07/12, công bố và thu thập 08/12. Giang Nam có 33,06 trong ấn bản 08/12 và 33,05 trong chuỗi trước, cùng là mẫu 07/12. Kỳ đường bộ dừng 02/12; chưa có giá thu mua A/B ngày 08/12 được xác minh.",
+      "limits": "Mẫu Gia Hưng ngày 07/12, công bố và thu thập 08/12. Giang Nam có 33,06 trong ấn bản 08/12 và 33,05 trong chuỗi trước, cùng là mẫu 07/12. Kỳ đường bộ dừng 02/12; chưa có giá thu mua A/B ngày 08/12 được xác minh. Ghi nhận Quảng Châu ngày 08/12 do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Ấn bản 08/12",
