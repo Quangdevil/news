@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:16:37+07:00",
+  "updatedAt": "2026-12-08T09:54:13+07:00",
   "stories": [
     {
       "id": "2026-12-08-morning",
@@ -32,11 +32,18 @@
           "volume": "Chưa có số lượng mở bán mới hoặc tồn cũ.",
           "price": "Chưa xác nhận giá thực bán bổ sung.",
           "sales": "Chưa rõ nhịp hồi."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "08/12/2026",
+          "volume": "—",
+          "price": "Giá thu mua tham khảo: Ri6 A 78.000, B 63.000 đồng/kg. Monthong A 129.000, B 109.000 đồng/kg.",
+          "sales": "—"
         }
       ],
       "takeaway": "Monthong Việt khó bán, còn Ri6 bán chậm hơn phiên trước dù giá chào giữ. Tỷ lệ bán dự kiến cả ngày còn chờ số chốt.",
       "videoStatus": "08/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu Gia Hưng ngày 07/12, công bố và thu thập 08/12. Giang Nam có 33,06 trong ấn bản 08/12 và 33,05 trong chuỗi trước, cùng là mẫu 07/12. Kỳ đường bộ dừng 02/12; chưa có giá thu mua A/B ngày 08/12 được xác minh. Ghi nhận Quảng Châu ngày 08/12 do người dùng cung cấp, chưa đối chiếu độc lập.",
+      "limits": "Mẫu Gia Hưng ngày 07/12, công bố và thu thập 08/12. Giang Nam có 33,06 trong ấn bản 08/12 và 33,05 trong chuỗi trước, cùng là mẫu 07/12. Kỳ đường bộ dừng 02/12; chưa có giá thu mua A/B ngày 08/12 được xác minh. Ghi nhận Quảng Châu ngày 08/12 do người dùng cung cấp, chưa đối chiếu độc lập. Giá thu mua A/B Việt Nam do người dùng cung cấp, chưa nêu địa điểm cụ thể.",
       "sources": [
         {
           "label": "Ấn bản 08/12",
