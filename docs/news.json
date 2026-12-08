@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T19:56:22+07:00",
+  "updatedAt": "2026-12-08T07:55:22+07:00",
   "stories": [
+    {
+      "id": "2026-12-08-morning",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T07:55:22+07:00",
+      "label": "Sáng",
+      "tag": "CHỢ ĐẦU MỐI · 08/12",
+      "headline": "Giá tham khảo Monthong Việt và Thái giữ mức tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 07/12 tại Gia Hưng ghi nhận Monthong Việt Nam và Thái Lan cùng giữ mức của mẫu ngày 06/12, sau hai lần giảm liên tiếp. Chưa có số thực bán và tồn cuối phiên để xác định thị trường đã hồi hay chưa.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "07/12/2026",
+          "volume": "Chưa rõ lượng mở bán mới và tồn cũ.",
+          "price": "Monthong Việt 40,00 NDT/kg, Monthong Thái 62,40 NDT/kg. Chưa rõ phẩm cấp.",
+          "sales": "Chưa có giá thực bán và tỷ lệ tiêu thụ."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Sáng 08/12/2026",
+          "volume": "Chưa có số lượng mở bán mới hoặc tồn cũ.",
+          "price": "Chưa xác nhận giá thực bán bổ sung.",
+          "sales": "Chưa rõ nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và giá thực bán cùng hạng giữ, kho Việt Nam có thể duy trì nhịp mua. Nếu hàng mới dồn và sức bán yếu, kho có thể chậm gom.",
+      "videoStatus": "08/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng ngày 07/12, công bố và thu thập 08/12. Giang Nam có 33,06 trong ấn bản 08/12 và 33,05 trong chuỗi trước, cùng là mẫu 07/12. Kỳ đường bộ dừng 02/12; chưa có giá thu mua A/B ngày 08/12 được xác minh.",
+      "sources": [
+        {
+          "label": "Ấn bản 08/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-08.html"
+        },
+        {
+          "label": "Chuỗi bán buôn Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-evening",
       "date": "2026-12-07",
