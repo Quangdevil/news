@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:54:13+07:00",
+  "updatedAt": "2026-12-08T14:04:53+07:00",
   "stories": [
+    {
+      "id": "2026-12-08-afternoon",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:04:53+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 08/12",
+      "headline": "Mẫu giá thu mua Ri6 A và B tại ĐBSCL nhích lên",
+      "summary": "Bảng tham khảo ngày 08/12 tại ĐBSCL ghi Ri6 loại A tăng 3.000–6.000 đồng/kg và loại B tăng 3.000–5.000 đồng/kg so với mức trước trong cùng bảng. Chưa có số chốt mới về sức bán ở Quảng Châu.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "08/12/2026",
+          "volume": "—",
+          "price": "Ri6 Việt A 80.000–83.000 đồng/kg, B 65.000–67.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Chiều 08/12/2026",
+          "volume": "Chưa có số chốt hàng mới và tồn cũ.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán Ri6 giữ và tồn cũ vơi, đà tăng thu mua có thể duy trì tại các điểm có nhu cầu gom. Nếu tồn dồn và sức bán chậm, giá thu mua có thể phân hóa theo điểm và phẩm cấp.",
+      "editorNote": "Mẫu thu mua chưa đại diện cho toàn vùng.",
+      "videoStatus": "08/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Bảng mang ngày 08/12, thu thập cùng ngày. Chưa có dữ liệu mới về thông quan, kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Bảng thu mua 08/12",
+          "url": "https://banggianongsan.com/"
+        },
+        {
+          "label": "Ấn bản 08/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-08.html"
+        },
+        {
+          "label": "Chuỗi bán buôn Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-morning",
       "date": "2026-12-08",
