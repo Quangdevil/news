@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T09:13:16+07:00",
+  "updatedAt": "2026-12-08T09:15:56+07:00",
   "stories": [
     {
       "id": "2026-12-08-morning",
@@ -59,10 +59,17 @@
       "publishedAt": "2026-12-07T19:56:22+07:00",
       "label": "Tối",
       "tag": "CHỢ ĐẦU MỐI · 07/12",
-      "headline": "Giá tham khảo sầu riêng nhập khẩu giảm nhẹ tại Giang Nam",
-      "summary": "Mẫu bán buôn sầu riêng nhập khẩu gộp hàng Việt Nam và Thái Lan tại Giang Nam ngày 07/12 ở mức 33,05 NDT/kg, giảm 0,28 NDT/kg so với mẫu 06/12. Tại Gia Hưng, giá tham khảo Ri6 Việt giữ ở 32,90 NDT/kg.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Sầu riêng Việt và Thái bán chậm tại Quảng Châu",
+      "summary": "Ngày 07/12, Quảng Châu ghi nhận đã bán khoảng 20% tại thời điểm quan sát, với dự kiến cả ngày đạt 30–40%. Hai container Monthong Thái mở mới đều khó bán, trong khi Ri6 Việt bán chậm hơn ngày trước.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "07/12/2026",
+          "volume": "Monthong Thái mở 2 container mới. Chưa có số tách hàng Việt mới và tồn cũ.",
+          "price": "Monthong Việt A3/9 kg chào 400–420, ước bán khoảng 380 NDT/thùng. Ri6 Việt 8–8,5 kg chào 240–250, thực bán 230–240 NDT/thùng. Monthong Thái A6/19 kg chào 960, A3/11 kg chào 500 NDT/thùng.",
+          "sales": "Đã bán khoảng 20%, dự kiến cả ngày 30–40%."
+        },
         {
           "market": "Giang Nam",
           "asOf": "07/12/2026",
@@ -86,9 +93,9 @@
         }
       ],
       "takeaway": "Nếu giá thực bán cùng hạng giảm và tồn cũ tăng, kho Việt Nam có thể chậm gom. Nếu tồn vơi và sức bán cải thiện, giá thu mua có thể giữ.",
-      "editorNote": "Mẫu Giang Nam gộp hai xuất xứ nên chưa xác định được giá riêng của hàng Việt hoặc hàng Thái.",
+      "editorNote": "Tổng lượng ghi 62 container, còn số tách theo xuất xứ gồm 58 Việt Nam và 5 Thái Lan, cộng thành 63.",
       "videoStatus": "07/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu giá và ngày thu thập 07/12. Chưa xác minh dữ liệu mới về thông quan, kiểm dịch, thời gian chờ và cước.",
+      "limits": "Mẫu giá và ngày thu thập 07/12. Chưa xác minh dữ liệu mới về thông quan, kiểm dịch, thời gian chờ và cước. Ghi nhận Quảng Châu ngày 07/12 do người dùng cung cấp ngày 08/12, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Chuỗi bán buôn Giang Nam",
