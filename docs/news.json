@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:55:22+07:00",
+  "updatedAt": "2026-12-08T09:13:16+07:00",
   "stories": [
     {
       "id": "2026-12-08-morning",
@@ -217,10 +217,17 @@
       "publishedAt": "2026-12-06T19:59:30+07:00",
       "label": "Tối",
       "tag": "CHỢ ĐẦU MỐI · 06/12",
-      "headline": "Giá tham khảo Ri6 Việt giữ mức 32,90 NDT/kg tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 06/12 tại Gia Hưng ghi nhận Ri6 Việt ở mức 32,90 NDT/kg, bằng mẫu ngày 05/12. Sầu riêng đông lạnh Thái Lan tại cùng chợ giữ mức tham khảo 80,00 NDT/kg so với mẫu ngày 04/12.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Ri6 bán chậm lại tại Quảng Châu, giá thực bán giữ",
+      "summary": "Ngày 06/12, Quảng Châu ghi nhận 54 container, gồm 50 của Việt Nam và 4 của Thái Lan. Ri6 Việt có 12 container mới, sức bán chậm hơn ngày trước dù giá thực bán giữ.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "06/12/2026",
+          "volume": "Ri6 Việt có 12 container mới, Monthong Thái mở 1 container mới.",
+          "price": "Ri6 Việt 8,5–9 kg chào khoảng 270, thực bán 250–260 NDT/thùng. Monthong Việt A3/9 kg chào 400–420, ước bán khoảng 380 NDT/thùng. Monthong Thái A6/19 kg chào 1.000 NDT/thùng.",
+          "sales": "Đã bán 30–40% lúc ghi nhận, dự kiến cả ngày đạt 50%."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "06/12/2026",
@@ -229,16 +236,16 @@
           "sales": "Chưa có giá thực bán và sức bán."
         },
         {
-          "market": "Giang Nam và Cao Bi Điếm",
+          "market": "Cao Bi Điếm",
           "asOf": "Tối 06/12/2026",
           "volume": "Chưa có số chốt tồn cũ.",
           "price": "Chưa có giá thực bán bổ sung.",
           "sales": "Chưa rõ nhịp hồi."
         }
       ],
-      "takeaway": "Nếu Ri6 giữ được giá thực bán cùng hạng và hàng cũ vơi, kho Việt Nam có thể giữ nhịp gom. Nếu tồn tăng, kho có thể mua chậm hơn.",
+      "takeaway": "Ri6 giữ giá thực bán dù sức bán chậm lại. Monthong Việt giảm nhẹ, còn hàng Thái mở mới bán chậm.",
       "videoStatus": "06/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc Douyin không trả danh sách đọc được, chưa xác minh clip mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu Gia Hưng mang ngày 06/12, công cụ thu thập 06/12. Kỳ đường bộ mới nhất 02/12; chưa có số mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "limits": "Mẫu Gia Hưng mang ngày 06/12, công cụ thu thập 06/12. Kỳ đường bộ mới nhất 02/12; chưa có số mới về kiểm dịch, thời gian chờ hoặc cước. Ghi nhận Quảng Châu ngày 06/12 được bổ sung ngày 08/12 từ số liệu người dùng, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Chuỗi giá Gia Hưng",
