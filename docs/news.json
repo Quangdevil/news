@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T20:04:31+07:00",
+  "updatedAt": "2026-12-09T20:20:38+07:00",
   "stories": [
     {
       "id": "2026-12-09-evening",
@@ -136,12 +136,19 @@
           "volume": "Chưa có số mới.",
           "price": "Chưa xác nhận giá thực bán.",
           "sales": "Chưa có số chốt."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "09/12/2026",
+          "volume": "—",
+          "price": "Giá thu mua tham khảo Ri6 loại A 80.000 đồng/kg, loại B 60.000 đồng/kg. Chưa rõ giá thu mua Monthong.",
+          "sales": "—"
         }
       ],
       "takeaway": "Ri6 thùng nhỏ hạ giá chào và giá thực bán có cận dưới thấp hơn phiên trước. Monthong Việt loại B dễ bán hơn, còn tỷ lệ bán cả ngày vẫn chờ số chốt.",
       "editorNote": "Mẫu Gia Hưng chưa ghi phẩm cấp nên chênh lệch giữa hai xuất xứ chưa phản ánh giá cùng hạng.",
       "videoStatus": "09/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu Gia Hưng ngày 08/12, thu thập 09/12. Chưa xác minh giá thu mua A/B ngày 09/12 hoặc số mới về thông quan, kiểm dịch và logistics. Ghi nhận Quảng Châu 09/12 do người dùng cung cấp, chưa đối chiếu độc lập. Tên quầy trong bảng không xác minh tài khoản Douyin.",
+      "limits": "Mẫu Gia Hưng ngày 08/12, thu thập 09/12. Chưa xác minh số mới về thông quan, kiểm dịch và logistics. Ghi nhận Quảng Châu 09/12 do người dùng cung cấp, chưa đối chiếu độc lập. Tên quầy trong bảng không xác minh tài khoản Douyin. Giá thu mua do người dùng cung cấp, chưa rõ điểm thu mua.",
       "sources": [
         {
           "label": "Chuỗi giá bán buôn Gia Hưng",
