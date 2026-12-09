@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:04:53+07:00",
+  "updatedAt": "2026-12-09T08:04:15+07:00",
   "stories": [
+    {
+      "id": "2026-12-09-morning",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:04:15+07:00",
+      "label": "Sáng",
+      "tag": "CHỢ ĐẦU MỐI · 09/12",
+      "headline": "Giá tham khảo Monthong Việt và Thái đi ngang tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 08/12 tại Gia Hưng ghi nhận Monthong Việt Nam và Thái Lan cùng giữ mức của ngày 07/12. Chưa có giá thực bán cùng hạng để xác định nhịp hồi.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "08/12/2026",
+          "volume": "Chưa có số tách hàng mở mới và tồn cũ.",
+          "price": "Monthong Việt 40,00 NDT/kg, Monthong Thái 62,40 NDT/kg. Cả hai chưa rõ phân hạng.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Sáng 09/12/2026",
+          "volume": "Chưa chốt lượng hàng mới và tồn cũ.",
+          "price": "Chưa xác nhận giá thực bán mới.",
+          "sales": "Chưa có số chốt sức bán."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng quy cách giữ và tồn cũ vơi, kho Việt Nam có thể duy trì nhịp gom. Nếu hàng mở mới tăng trong khi sức bán yếu, kho có thể mua chậm lại.",
+      "editorNote": "Mẫu Gia Hưng chưa ghi phẩm cấp nên chênh lệch giữa hai xuất xứ chưa phản ánh giá cùng hạng.",
+      "videoStatus": "09/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng ngày 08/12, thu thập 09/12. Chưa xác minh giá thu mua A/B ngày 09/12 hoặc số mới về thông quan, kiểm dịch và logistics.",
+      "sources": [
+        {
+          "label": "Chuỗi giá bán buôn Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-afternoon",
       "date": "2026-12-08",
