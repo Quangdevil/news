@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:04:15+07:00",
+  "updatedAt": "2026-12-09T09:28:20+07:00",
   "stories": [
     {
       "id": "2026-12-09-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-09T08:04:15+07:00",
       "label": "Sáng",
       "tag": "CHỢ ĐẦU MỐI · 09/12",
-      "headline": "Giá tham khảo Monthong Việt và Thái đi ngang tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 08/12 tại Gia Hưng ghi nhận Monthong Việt Nam và Thái Lan cùng giữ mức của ngày 07/12. Chưa có giá thực bán cùng hạng để xác định nhịp hồi.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Ri6 hạ giá chào, sầu riêng bán chậm tại Quảng Châu",
+      "summary": "Ngày 09/12, Quảng Châu ghi nhận 62 container, gồm 58 của Việt Nam và 4 của Thái Lan. Mưa đầu buổi, khách thưa và sức bán yếu hơn phiên trước.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "09/12/2026",
+          "volume": "Hơn 10 container mở mới, gồm 1 container Monthong Thái hàng bay. Chưa có số tồn cũ.",
+          "price": "Monthong Việt A3/9 kg chào 400–420, ước bán 380–400 NDT/thùng. Ri6 Việt 8–8,5 kg chào 240–250, thực bán 220–240 NDT/thùng. Monthong Thái hàng bay A3/11 kg chào 680 NDT/thùng.",
+          "sales": "Đã bán khoảng 20%, dự kiến cả ngày 30–40%."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "08/12/2026",
@@ -20,17 +27,17 @@
           "sales": "Chưa có tỷ lệ bán cuối phiên."
         },
         {
-          "market": "Giang Nam và Cao Bi Điếm",
-          "asOf": "Sáng 09/12/2026",
-          "volume": "Chưa chốt lượng hàng mới và tồn cũ.",
-          "price": "Chưa xác nhận giá thực bán mới.",
-          "sales": "Chưa có số chốt sức bán."
+          "market": "Cao Bi Điếm",
+          "asOf": "09/12/2026",
+          "volume": "Chưa có số mới.",
+          "price": "Chưa xác nhận giá thực bán.",
+          "sales": "Chưa có số chốt."
         }
       ],
-      "takeaway": "Nếu giá thực bán cùng quy cách giữ và tồn cũ vơi, kho Việt Nam có thể duy trì nhịp gom. Nếu hàng mở mới tăng trong khi sức bán yếu, kho có thể mua chậm lại.",
+      "takeaway": "Ri6 thùng nhỏ hạ giá chào và giá thực bán có cận dưới thấp hơn phiên trước. Monthong Việt loại B dễ bán hơn, còn tỷ lệ bán cả ngày vẫn chờ số chốt.",
       "editorNote": "Mẫu Gia Hưng chưa ghi phẩm cấp nên chênh lệch giữa hai xuất xứ chưa phản ánh giá cùng hạng.",
       "videoStatus": "09/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu Gia Hưng ngày 08/12, thu thập 09/12. Chưa xác minh giá thu mua A/B ngày 09/12 hoặc số mới về thông quan, kiểm dịch và logistics.",
+      "limits": "Mẫu Gia Hưng ngày 08/12, thu thập 09/12. Chưa xác minh giá thu mua A/B ngày 09/12 hoặc số mới về thông quan, kiểm dịch và logistics. Ghi nhận Quảng Châu 09/12 do người dùng cung cấp, chưa đối chiếu độc lập. Tên quầy trong bảng không xác minh tài khoản Douyin.",
       "sources": [
         {
           "label": "Chuỗi giá bán buôn Gia Hưng",
