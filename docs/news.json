@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T09:28:20+07:00",
+  "updatedAt": "2026-12-09T14:04:48+07:00",
   "stories": [
+    {
+      "id": "2026-12-09-afternoon",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T14:04:48+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 09/12",
+      "headline": "Hàng Việt qua đường bộ tăng, giá thu mua tham khảo Ri6 giảm",
+      "summary": "Mẫu qua cửa khẩu ngày 08/12 ghi nhận 159 container Việt Nam, tăng 7 so với 07/12, trong khi hàng Thái giảm từ 7 xuống 4 container. Mẫu thu mua Ri6 tại ĐBSCL ngày 09/12 giảm ở cả hai đầu khoảng giá loại A.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "09/12/2026",
+          "volume": "—",
+          "price": "Ri6 Việt loại A 78.000–82.000 đồng/kg, loại B 62.000–67.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Chiều 09/12/2026",
+          "volume": "Chưa có số chốt hàng mở mới và tồn cũ.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác định nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng về chợ nhanh hơn sức bán và tồn cũ tăng, kho Việt Nam có thể chậm gom. Nếu sức bán cải thiện và tồn giảm, giá thu mua có thể ổn định.",
+      "editorNote": "Số container qua cửa khẩu chưa phản ánh lượng hàng về từng chợ.",
+      "videoStatus": "09/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Bản chi tiết của ấn bản 09/12 bổ sung kỳ 08/12, trong khi trích đoạn dừng ở 07/12. Cả hai mẫu giá và đường bộ được thu thập 09/12. Chưa có số mới về thời gian chờ, kiểm dịch hoặc cước.",
+      "sources": [
+        {
+          "label": "Dữ liệu đường bộ 07–08/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-09.html"
+        },
+        {
+          "label": "Bảng thu mua ngày 09/12",
+          "url": "https://banggianongsan.com/"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-morning",
       "date": "2026-12-09",
