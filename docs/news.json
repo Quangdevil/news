@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T20:20:38+07:00",
+  "updatedAt": "2026-12-10T19:56:18+07:00",
   "stories": [
+    {
+      "id": "2026-12-10-evening",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T19:56:18+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 10/12",
+      "headline": "Giá thu mua tham khảo Monthong A giảm tại ĐBSCL",
+      "summary": "Mẫu ngày 10/12 ghi Monthong A giảm 8.000–11.000 đồng/kg so với hai đầu khoảng giá 09/12 trong cùng bảng. Ri6 A và B lần lượt ở mức 82.000 và 67.000 đồng/kg, bằng cận trên ngày trước.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "10/12/2026",
+          "volume": "—",
+          "price": "Monthong Việt A 127.000–135.000, B 110.000–120.000 đồng/kg. Ri6 Việt A 82.000, B 67.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "Tối 10/12/2026",
+          "volume": "Chưa có số chốt hàng mở mới và tồn cũ.",
+          "price": "Chưa xác nhận giá chào hoặc giá thực bán mới.",
+          "sales": "Chưa xác định sức bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán Monthong cùng hạng giảm và tồn cũ tăng, kho có thể chậm gom. Nếu hàng cũ vơi và sức bán cải thiện, giá thu mua có thể ổn định.",
+      "editorNote": "Giá thu mua phản ánh mẫu tại một số điểm, chưa đại diện toàn vùng.",
+      "videoStatus": "10/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Mẫu giá và ngày thu thập 10/12. Kỳ đường bộ công khai gần nhất 08/12. Chưa có số mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Bảng giá thu mua 10/12",
+          "url": "https://banggianongsan.com/bang-gia-sau-rieng/"
+        },
+        {
+          "label": "Ấn bản đường bộ 10/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-10.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-evening",
       "date": "2026-12-09",
