@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:04:09+07:00",
+  "updatedAt": "2026-12-11T08:42:48+07:00",
   "stories": [
     {
       "id": "2026-12-11-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-11T08:04:09+07:00",
       "label": "Sáng",
       "tag": "CHỢ ĐẦU MỐI · 11/12",
-      "headline": "Giá tham khảo sầu riêng Việt giảm tại Giang Nam",
-      "summary": "Mẫu bán buôn ngày 10/12 tại Giang Nam giảm còn 31,67 NDT/kg. Mẫu đường bộ ngày 09/12 ghi nhận 138 container Việt Nam, giảm 21 so với 08/12, còn hàng Thái giữ 4 container.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Monthong Việt giảm giá, Ri6 nhích lên tại Quảng Châu",
+      "summary": "Quảng Châu ghi nhận 65 container, gồm 61 của Việt Nam và 4 của Thái Lan. Đã bán khoảng 30%, dự kiến cả ngày đạt 40%.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "11/12/2026",
+          "volume": "Ri6 ít container hơn, chưa rõ số cụ thể. Monthong Thái mở 1 container mới.",
+          "price": "Monthong Việt A3/9 kg chào 380–400, ước bán 360–380 NDT/thùng. Ri6 Việt 8,5 kg thực bán 240–250, thùng 9 kg thực bán 260–270 NDT/thùng.",
+          "sales": "Khu A khá hơn khu Vận Thành, Monthong Việt vẫn khó bán."
+        },
         {
           "market": "Giang Nam",
           "asOf": "10/12/2026",
@@ -25,12 +32,19 @@
           "volume": "Chưa có số tách hàng mở mới và tồn cũ.",
           "price": "Ri6 Việt 35,00 NDT/kg, giảm 2,50. Monthong Việt 40,00 và Monthong Thái 62,40 NDT/kg, giữ mức. Chưa rõ hạng.",
           "sales": "Chưa có giá thực bán và sức bán cuối phiên."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "11/12/2026",
+          "volume": "—",
+          "price": "Ri6 Việt A 80.000, B 65.000 đồng/kg, giá thu mua tham khảo. Monthong chưa chốt giá.",
+          "sales": "—"
         }
       ],
-      "takeaway": "Nếu hàng về chợ giảm và tồn cũ vơi, giá thực bán có thể ổn định. Nếu sức bán yếu kéo dài, kho Việt Nam có thể giảm nhịp gom.",
-      "editorNote": "Số qua cửa khẩu có phạm vi khác với lượng hàng về chợ.",
+      "takeaway": "Ri6 giữ nhịp tăng theo quy cách, còn Monthong Việt khó bán và chất lượng ghi nhận kém hơn trước.",
+      "editorNote": "Lô Monthong Thái chào 730 NDT/thùng nhưng quy cách ghi 11 kg trong phần tóm tắt và 14 kg trong bảng.",
       "videoStatus": "11/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Ấn bản và ngày thu thập 11/12. Chưa có số chốt Cao Bi Điếm, giá thu mua A/B ngày 11/12, thời gian chờ, cước hoặc kiểm dịch mới.",
+      "limits": "Ấn bản và ngày thu thập 11/12. Chưa có số chốt Cao Bi Điếm, giá thu mua A/B ngày 11/12, thời gian chờ, cước hoặc kiểm dịch mới. Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Ấn bản 11/12 và bảng đường bộ",
@@ -56,10 +70,17 @@
       "publishedAt": "2026-12-10T19:56:18+07:00",
       "label": "Tối",
       "tag": "THỊ TRƯỜNG · 10/12",
-      "headline": "Giá thu mua tham khảo Monthong A giảm tại ĐBSCL",
-      "summary": "Mẫu ngày 10/12 ghi Monthong A giảm 8.000–11.000 đồng/kg so với hai đầu khoảng giá 09/12 trong cùng bảng. Ri6 A và B lần lượt ở mức 82.000 và 67.000 đồng/kg, bằng cận trên ngày trước.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Ri6 giữ giá, Monthong Việt bán chậm tại Quảng Châu",
+      "summary": "Quảng Châu ghi nhận 61 container, gồm 56 của Việt Nam và 5 của Thái Lan. Đã bán khoảng 20%, dự kiến cả ngày đạt 30–40%.",
+      "priceHeading": "Giá chào, giá bán và giá tham khảo",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "10/12/2026",
+          "volume": "Ri6 Việt mở 4 container mới, Monthong Thái mở 1 container mới.",
+          "price": "Monthong Việt A3/9 kg hàng mới đẹp chào 400–420, ước bán 380–400 NDT/thùng. Ri6 Việt 8–8,5 kg thực bán 220–240 NDT/thùng. Monthong Thái A3/10 kg chào 820 NDT/thùng.",
+          "sales": "Khách thưa, Ri6 mới dễ bán hơn, Monthong Thái hàng cũ khó bán."
+        },
         {
           "market": "Thu mua ĐBSCL",
           "asOf": "10/12/2026",
@@ -75,10 +96,10 @@
           "sales": "Chưa xác định sức bán cuối phiên."
         }
       ],
-      "takeaway": "Nếu giá thực bán Monthong cùng hạng giảm và tồn cũ tăng, kho có thể chậm gom. Nếu hàng cũ vơi và sức bán cải thiện, giá thu mua có thể ổn định.",
+      "takeaway": "Giá Ri6 giữ, còn Monthong Việt có giá bán ước thấp nhẹ và hàng B/C dễ bán hơn.",
       "editorNote": "Giá thu mua phản ánh mẫu tại một số điểm, chưa đại diện toàn vùng.",
       "videoStatus": "10/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
-      "limits": "Mẫu giá và ngày thu thập 10/12. Kỳ đường bộ công khai gần nhất 08/12. Chưa có số mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "limits": "Mẫu giá và ngày thu thập 10/12. Kỳ đường bộ công khai gần nhất 08/12. Chưa có số mới về kiểm dịch, thời gian chờ hoặc cước. Ghi nhận Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Bảng giá thu mua 10/12",
