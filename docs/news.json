@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T19:58:51+07:00",
+  "updatedAt": "2026-12-11T20:04:09+07:00",
   "stories": [
     {
       "id": "2026-12-11-evening",
@@ -139,7 +139,7 @@
           "market": "Thu mua Việt Nam",
           "asOf": "11/12/2026",
           "volume": "—",
-          "price": "Ri6 Việt A 80.000, B 65.000 đồng/kg, giá thu mua tham khảo. Monthong chưa chốt giá.",
+          "price": "Giá thu mua tham khảo: Ri6 Việt A 80.000, B 65.000 đồng/kg. Monthong Việt ghi nhận sơ bộ A 12x, B 10x nghìn đồng/kg, chưa chốt giá.",
           "sales": "—"
         }
       ],
