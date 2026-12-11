@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:42:48+07:00",
+  "updatedAt": "2026-12-11T14:01:08+07:00",
   "stories": [
+    {
+      "id": "2026-12-11-afternoon",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:01:08+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 11/12",
+      "headline": "Giá thu mua tham khảo Monthong A và B giảm tại ĐBSCL",
+      "summary": "Mẫu thu mua ngày 11/12 ghi Monthong A lùi về 126.000–130.000 đồng/kg, còn loại B xuống 108.000–110.000 đồng/kg. Ri6 loại A dao động 80.000–84.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "11/12/2026",
+          "volume": "—",
+          "price": "Monthong Việt A 126.000–130.000, B 108.000–110.000 đồng/kg. Ri6 Việt A 80.000–84.000, B 60.000–67.000 đồng/kg.",
+          "sales": "—"
+        },
+        {
+          "market": "Quảng Châu và Cao Bi Điếm",
+          "asOf": "Chiều 11/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá bán Monthong cùng hạng tiếp tục giảm và tồn cũ tăng, kho có thể gom chậm hơn. Nếu sức bán cải thiện và tồn vơi, giá thu mua có thể ổn định.",
+      "videoStatus": "11/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Mẫu thu mua ngày 11/12, thu thập cùng ngày. Kỳ đường bộ xác minh gần nhất 09/12. Chưa có số mới về kiểm dịch, cước hoặc thời gian chờ.",
+      "sources": [
+        {
+          "label": "Bảng thu mua ngày 11/12",
+          "url": "https://banggianongsan.com/"
+        },
+        {
+          "label": "Ấn bản 11/12 và bảng đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-11.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-morning",
       "date": "2026-12-11",
