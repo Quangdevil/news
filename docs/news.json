@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:01:08+07:00",
+  "updatedAt": "2026-12-11T19:58:51+07:00",
   "stories": [
+    {
+      "id": "2026-12-11-evening",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T19:58:51+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 11/12",
+      "headline": "Giá tham khảo sầu riêng Việt giữ mức tại Giang Nam",
+      "summary": "Mẫu bán buôn sầu riêng Việt ngày 11/12 tại Giang Nam giữ ở 31,67 NDT/kg, bằng ngày 10/12. Chưa có giá thực bán cùng hạng và số chốt sức bán để xác định nhịp hồi.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "11/12/2026",
+          "volume": "Chưa chốt lượng mở mới và tồn cũ.",
+          "price": "Sầu riêng Việt 31,67 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá thực bán và tỷ lệ bán cuối phiên."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "11/12/2026",
+          "volume": "Chưa có số mới đủ rõ.",
+          "price": "Chưa xác nhận giá thực bán mới.",
+          "sales": "Chưa xác định nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và tồn cũ vơi, kho Việt Nam có thể duy trì nhịp gom. Nếu hàng mới dồn khi sức bán còn yếu, giá thu mua có thể chịu thêm áp lực.",
+      "videoStatus": "11/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Mẫu Giang Nam mang ngày 11/12 và thu thập cùng ngày. Cao Bi Điếm chỉ có trích đoạn cũ 08/12, chưa kiểm tra được toàn văn. Kỳ đường bộ vẫn là 09/12.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Trích đoạn Cao Bi Điếm ngày 08/12",
+          "url": "https://www.10100.com/article/994326566"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-108745.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID và tên",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-afternoon",
       "date": "2026-12-11",
