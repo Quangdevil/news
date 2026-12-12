@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T20:04:09+07:00",
+  "updatedAt": "2026-12-12T07:56:54+07:00",
   "stories": [
+    {
+      "id": "2026-12-12-morning",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T07:56:54+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 12/12",
+      "headline": "Giá tham khảo Monthong Việt và Thái cùng tăng tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 11/12 tại Gia Hưng tăng ở cả hai xuất xứ Monthong, trong khi Ri6 Việt giữ giá. Kỳ đường bộ 10/12 giảm còn 135 container, gồm 125 của Việt Nam và 10 của Thái Lan.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "11/12/2026",
+          "volume": "Chưa có số hàng mới và tồn cũ.",
+          "price": "Monthong Việt 52,50 NDT/kg, tăng 12,50. Monthong Thái 66,70 NDT/kg, tăng 4,30. Ri6 Việt 35,00 NDT/kg, giữ giá.",
+          "sales": "Chưa có tỷ lệ bán hoặc giá thực bán cùng hạng."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "12/12/2026",
+          "volume": "Chưa xác nhận lượng hàng mới và tồn cũ.",
+          "price": "Chưa xác nhận giá mới.",
+          "sales": "Chưa xác định nhịp hồi."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "11/12/2026",
+          "volume": "—",
+          "price": "Ri6 A 80.000, B 65.000 đồng/kg. Monthong Việt sơ bộ A 12x, B 10x nghìn đồng/kg.",
+          "sales": "Chưa có giá chốt mới ngày 12/12."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng tăng và tồn cũ giảm, kho Việt có thể gom đều hơn. Nếu hàng về dồn trong lúc sức bán chậm, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Mẫu giá Gia Hưng chưa tách phẩm cấp.",
+      "videoStatus": "Kiểm tra 12/12: Feigua khớp 水果猎人-----金童 với shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới. Cao Bi Điếm: chỉ thấy tiêu đề video ngày 11/12 lúc 13:08 giờ Trung Quốc, chưa xác minh tác giả và nội dung.",
+      "limits": "Ấn bản thu thập 12/12 08:17 giờ Trung Quốc. Gia Hưng và thu mua mang ngày 11/12; ghi nhận thu mua do người dùng cung cấp, chưa rõ tỉnh và giao dịch. Kỳ đường bộ mang ngày 10/12; chưa có số chờ, cước và kết quả kiểm dịch mới.",
+      "sources": [
+        {
+          "label": "Ấn bản giá và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-12.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Video ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7717908866641464602"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-evening",
       "date": "2026-12-11",
