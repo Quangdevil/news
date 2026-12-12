@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:28:25+07:00",
+  "updatedAt": "2026-12-12T13:56:18+07:00",
   "stories": [
+    {
+      "id": "2026-12-12-afternoon",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T13:56:18+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 12/12",
+      "headline": "Giá tham khảo Monthong Việt và Thái giữ mức tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 12/12 tại Gia Hưng giữ mức với Monthong cả hai xuất xứ. Quảng Châu chưa có tỷ lệ bán cuối phiên để đối chiếu với dự kiến buổi sáng.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "12/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Monthong Việt 52,50 và Monthong Thái 66,70 NDT/kg, cùng giữ mức. Chưa tách phẩm cấp.",
+          "sales": "Chưa có giá thực bán cùng hạng hoặc tỷ lệ bán."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "Chiều 12/12/2026",
+          "volume": "Chưa có lượng tồn cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và hàng cũ vơi, kho Việt có thể duy trì nhịp gom. Nếu cuối phiên còn nhiều hàng, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Kiểm tra chiều 12/12: Feigua khớp tên và ID; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hoặc xác nhận tài khoản Cao Bi Điếm.",
+      "limits": "Mẫu Gia Hưng mang ngày 12/12 và được tìm thấy cùng ngày; nguồn không nêu giờ thu thập riêng. Chưa có số mới về thông quan, kiểm dịch hoặc cước.",
+      "sources": [
+        {
+          "label": "Chuỗi giá bán buôn",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Video ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7717908866641464602"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-morning",
       "date": "2026-12-12",
