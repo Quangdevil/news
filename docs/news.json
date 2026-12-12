@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:56:54+07:00",
+  "updatedAt": "2026-12-12T13:28:25+07:00",
   "stories": [
     {
       "id": "2026-12-12-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-12T07:56:54+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 12/12",
-      "headline": "Giá tham khảo Monthong Việt và Thái cùng tăng tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 11/12 tại Gia Hưng tăng ở cả hai xuất xứ Monthong, trong khi Ri6 Việt giữ giá. Kỳ đường bộ 10/12 giảm còn 135 container, gồm 125 của Việt Nam và 10 của Thái Lan.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Ri6 nhích giá, Monthong Việt giữ giá tại Quảng Châu",
+      "summary": "Quảng Châu mở 73 container, gồm 66 của Việt Nam và 7 của Thái Lan. Đã bán khoảng 20–30% lúc ghi nhận, dự kiến cả ngày đạt 50–60%.",
+      "priceHeading": "Giá bán",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "12/12/2026",
+          "volume": "Monthong Thái mở 4 container đường bộ mới. Chưa có số tồn cũ.",
+          "price": "Thực bán, NDT/thùng: Monthong Việt A3/9 kg hàng thường 360–380, hàng đẹp 380–400. Ri6 Việt 8–8,5 kg 250–260, 9 kg 270–280, loại B 190–210 (chưa rõ khối lượng). Monthong Thái chào 26–28 NDT/斤 quả tịnh (52–56 NDT/kg).",
+          "sales": "Sức bán gần như hôm trước. Ri6 dễ bán nhất, Monthong Thái mới bán chậm."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "11/12/2026",
@@ -28,16 +35,16 @@
         },
         {
           "market": "Thu mua Việt Nam",
-          "asOf": "11/12/2026",
+          "asOf": "12/12/2026",
           "volume": "—",
-          "price": "Ri6 A 80.000, B 65.000 đồng/kg. Monthong Việt sơ bộ A 12x, B 10x nghìn đồng/kg.",
-          "sales": "Chưa có giá chốt mới ngày 12/12."
+          "price": "Ri6 Việt A 80.000, B 65.000 đồng/kg, giá thu mua ghi nhận. Monthong Việt chưa rõ giá.",
+          "sales": "—"
         }
       ],
-      "takeaway": "Nếu giá thực bán cùng hạng tăng và tồn cũ giảm, kho Việt có thể gom đều hơn. Nếu hàng về dồn trong lúc sức bán chậm, giá thu mua có thể chịu áp lực.",
-      "editorNote": "Mẫu giá Gia Hưng chưa tách phẩm cấp.",
+      "takeaway": "Ri6 tăng khoảng 10 NDT/thùng ở một số lô. Nếu sức bán cuối phiên đạt dự kiến và hàng cũ vơi, giá thu mua Ri6 có thể giữ nhịp.",
+      "editorNote": "Tỷ lệ 50–60% là dự kiến cả ngày.",
       "videoStatus": "Kiểm tra 12/12: Feigua khớp 水果猎人-----金童 với shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới. Cao Bi Điếm: chỉ thấy tiêu đề video ngày 11/12 lúc 13:08 giờ Trung Quốc, chưa xác minh tác giả và nội dung.",
-      "limits": "Ấn bản thu thập 12/12 08:17 giờ Trung Quốc. Gia Hưng và thu mua mang ngày 11/12; ghi nhận thu mua do người dùng cung cấp, chưa rõ tỉnh và giao dịch. Kỳ đường bộ mang ngày 10/12; chưa có số chờ, cước và kết quả kiểm dịch mới.",
+      "limits": "Quảng Châu và giá thu mua 12/12 do người dùng cung cấp, chưa có đối chiếu độc lập; chưa rõ tỉnh thu mua hoặc giá chốt. Gia Hưng mang ngày 11/12, ấn bản thu thập 12/12 08:17 giờ Trung Quốc.",
       "sources": [
         {
           "label": "Ấn bản giá và đường bộ",
