@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:56:18+07:00",
+  "updatedAt": "2026-12-12T19:56:44+07:00",
   "stories": [
+    {
+      "id": "2026-12-12-evening",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T19:56:44+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 12/12",
+      "headline": "Monthong loại A quanh 128.000 đồng/kg tại vựa miền Tây",
+      "summary": "Mẫu thu mua ngày 12/12 tại vựa miền Tây ghi Monthong Việt loại A phổ biến 128.000 đồng/kg, còn loại B ở 107.000 đồng/kg. Ri6 loại A phổ biến 80.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Vựa miền Tây",
+          "asOf": "12/12/2026",
+          "volume": "—",
+          "price": "Giá thu mua tham khảo, đồng/kg: Monthong Việt A 128.000, B 107.000; Ri6 Việt A 80.000, B 66.000.",
+          "sales": "Giá phổ biến trong mẫu, chưa có lượng mua theo hạng."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "12/12/2026",
+          "volume": "Chưa rõ lượng mở mới và tồn cũ.",
+          "price": "Ri6 Việt bán buôn tham khảo 35,00 NDT/kg, giữ mức; chưa rõ hạng.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Ri6 giữ giá tham khảo tại Gia Hưng. Nếu giá thực bán cùng hạng giữ và hàng tồn vơi, vựa có thể gom đều hơn; nếu tồn tăng, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Tối 12/12 chưa xác minh video mới từ hồ sơ shuiguoliere41; chưa xác minh tài khoản Cao Bi Điếm hoặc nội dung phiên mới.",
+      "limits": "Các mẫu mang ngày 12/12 và được tìm thấy cùng ngày; giờ thu thập cụ thể không được công bố. Chưa có số chốt Quảng Châu, kiểm dịch hoặc cước mới.",
+      "sources": [
+        {
+          "label": "Mẫu giá thu mua tại vựa",
+          "url": "https://www.xecont.vn/tin-tuc/gia-sau-rieng-hom-nay-12-12-2026"
+        },
+        {
+          "label": "Chuỗi giá bán buôn",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Video ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7717908866641464602"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-afternoon",
       "date": "2026-12-12",
