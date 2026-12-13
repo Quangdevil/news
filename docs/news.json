@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:56:48+07:00",
+  "updatedAt": "2026-12-13T15:16:53+07:00",
   "stories": [
     {
       "id": "2026-12-13-afternoon",
@@ -8,10 +8,24 @@
       "publishedAt": "2026-12-13T13:56:48+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 13/12",
-      "headline": "Monthong loại A chạm 145.000 đồng/kg trong mẫu thu mua Tây Nam Bộ",
-      "summary": "Giá thu mua tham khảo ngày 13/12 tại kho Tây Nam Bộ ghi Monthong Việt loại A ở 128.000–145.000 đồng/kg. Ri6 loại A dao động 76.000–84.000 đồng/kg.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở 59 container, sức bán sầu riêng chậm lại",
+      "summary": "Quảng Châu mở 59 container ngày 13/12, gồm 53 của Việt Nam và 6 của Thái Lan, giảm 14 so với hôm trước. Trời mưa, sức bán chậm hơn, đã bán khoảng 20–30% và dự kiến cả ngày đạt khoảng 40%.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "13/12/2026",
+          "volume": "Monthong Thái toàn hàng cũ. Chưa rõ lượng hàng Việt mở mới và tồn cũ.",
+          "price": "NDT/thùng: Monthong Việt A3/9 kg chào 400–420, thực bán hàng thường 360–380, hàng đẹp 380–400. Ri6 Việt 8–8,5 kg thực bán khoảng 250, thùng 9 kg 260–270. Monthong Thái A6/19–19,5 kg chào 880, A3/10 kg chào 550.",
+          "sales": "Ri6 bán chậm hơn hôm trước nhưng vẫn nhanh hơn Monthong Việt. Hàng Ri6 xấu màu vỏ có thể bán thấp hơn."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "13/12/2026",
+          "volume": "—",
+          "price": "Đồng/kg: Ri6 A 80.000, B 65.000. Monthong Việt ước khoảng A 125.000, B 105.000, chưa xác nhận.",
+          "sales": "Chưa có khối lượng mua."
+        },
         {
           "market": "Kho Tây Nam Bộ",
           "asOf": "13/12/2026",
@@ -27,9 +41,9 @@
           "sales": "Chưa đủ số liệu đánh giá nhịp hồi."
         }
       ],
-      "takeaway": "Nếu sức bán cùng hạng cải thiện và hàng cũ vơi, mức thu mua cao có thể duy trì ở các kho cần hàng. Nếu hàng về dồn và tồn tăng, kho có thể gom chậm hơn.",
+      "takeaway": "Monthong Việt giữ giá, một số lô Ri6 giảm nhẹ. Nếu tỷ lệ bán cuối phiên thấp và tồn tăng, kho có thể chậm gom.",
       "videoStatus": "Chiều 13/12: hồ sơ shuiguoliere41 không trả danh sách video đọc được. Clip Cao Bi Điếm về phiên 12/12 được chỉ mục ghi đăng 12:29 giờ Trung Quốc dưới tên 河北首衡水果批发市场; chưa xem được nội dung và chưa xác minh là tài khoản của 刘宝峰.",
-      "limits": "Mẫu thu mua ngày 13/12, công cụ tìm thấy cùng ngày; chưa rõ giờ khảo sát. Chưa có số mới về kiểm dịch, cước và thời gian chờ.",
+      "limits": "Mẫu thu mua ngày 13/12, công cụ tìm thấy cùng ngày; chưa rõ giờ khảo sát. Chưa có số mới về kiểm dịch, cước và thời gian chờ. Số liệu Quảng Châu và mức thu mua bổ sung do người dùng cung cấp; chưa đối chiếu độc lập, chưa rõ địa điểm thu mua của báo giá riêng.",
       "sources": [
         {
           "label": "Mẫu giá kho Tây Nam Bộ",
