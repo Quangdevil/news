@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T08:02:59+07:00",
+  "updatedAt": "2026-12-13T13:56:48+07:00",
   "stories": [
+    {
+      "id": "2026-12-13-afternoon",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T13:56:48+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 13/12",
+      "headline": "Monthong loại A chạm 145.000 đồng/kg trong mẫu thu mua Tây Nam Bộ",
+      "summary": "Giá thu mua tham khảo ngày 13/12 tại kho Tây Nam Bộ ghi Monthong Việt loại A ở 128.000–145.000 đồng/kg. Ri6 loại A dao động 76.000–84.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Kho Tây Nam Bộ",
+          "asOf": "13/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Monthong Việt A 128.000–145.000, B 110.000–130.000; Ri6 Việt A 76.000–84.000, B 56.000–68.000.",
+          "sales": "Chưa có lượng giao dịch theo từng mức."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "Chiều 13/12/2026",
+          "volume": "Chưa xác nhận hàng mở mới và tồn cũ.",
+          "price": "Chưa có giá thực bán mới theo hạng.",
+          "sales": "Chưa đủ số liệu đánh giá nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu sức bán cùng hạng cải thiện và hàng cũ vơi, mức thu mua cao có thể duy trì ở các kho cần hàng. Nếu hàng về dồn và tồn tăng, kho có thể gom chậm hơn.",
+      "videoStatus": "Chiều 13/12: hồ sơ shuiguoliere41 không trả danh sách video đọc được. Clip Cao Bi Điếm về phiên 12/12 được chỉ mục ghi đăng 12:29 giờ Trung Quốc dưới tên 河北首衡水果批发市场; chưa xem được nội dung và chưa xác minh là tài khoản của 刘宝峰.",
+      "limits": "Mẫu thu mua ngày 13/12, công cụ tìm thấy cùng ngày; chưa rõ giờ khảo sát. Chưa có số mới về kiểm dịch, cước và thời gian chờ.",
+      "sources": [
+        {
+          "label": "Mẫu giá kho Tây Nam Bộ",
+          "url": "https://nongdanviet.vn/tin-tuc/gia-sau-rieng-hom-nay-1312-thi-trong-tng-nhe-tro-lai-tap-chi-doanh-nghiep-va-hoi-nhap"
+        },
+        {
+          "label": "Ấn bản giá và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-13.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        },
+        {
+          "label": "Video ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718269920630345014"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-morning",
       "date": "2026-12-13",
