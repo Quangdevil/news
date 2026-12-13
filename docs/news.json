@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T19:56:44+07:00",
+  "updatedAt": "2026-12-13T08:02:59+07:00",
   "stories": [
+    {
+      "id": "2026-12-13-morning",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T08:02:59+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 13/12",
+      "headline": "Giá tham khảo sầu riêng Việt và Thái giảm tại Giang Nam",
+      "summary": "Mẫu bán buôn gộp hai xuất xứ ngày 12/12 ở mức 32,50 NDT/kg, thấp hơn lần ghi nhận 07/12. Kỳ đường bộ 11/12 ghi 144 container, tăng 9 so với kỳ 10/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "12/12/2026",
+          "volume": "Chưa có số hàng mở mới và tồn cũ.",
+          "price": "Sầu riêng nhập khẩu Việt Nam/Thái Lan 32,50 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá thực bán cùng hạng và tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Việt Nam chiếm 128 container và Thái Lan 16 trong kỳ đường bộ 11/12. Nếu hàng về dồn trong lúc sức bán chậm, giá thu mua có thể chịu áp lực; nếu tồn vơi và giá thực bán giữ, vựa có thể duy trì nhịp gom.",
+      "videoStatus": "13/12: Feigua khớp tên và ID shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Cao Bi Điếm có tiêu đề clip về phiên 12/12, chưa xác minh giờ đăng, tác giả hoặc nội dung.",
+      "limits": "Ấn bản thu thập 08:17 ngày 13/12 giờ Trung Quốc. Số đường bộ khác lượng hàng về chợ. Chưa có giá thu mua A/B ngày 13/12 hoặc số kiểm dịch, cước và thời gian chờ mới.",
+      "sources": [
+        {
+          "label": "Ấn bản giá và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-13.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        },
+        {
+          "label": "Video ứng viên Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718269920630345014"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-evening",
       "date": "2026-12-12",
