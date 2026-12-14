@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T13:57:46+07:00",
+  "updatedAt": "2026-12-14T19:57:59+07:00",
   "stories": [
+    {
+      "id": "2026-12-14-evening",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:57:59+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 14/12",
+      "headline": "Monthong Việt và Ri6 giữ giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 14/12 tại Gia Hưng giữ nguyên mức của ngày 13/12 đối với Monthong Việt và Ri6. Quảng Châu chưa có số bán cuối phiên để đối chiếu mức dự kiến khoảng 40% trong ngày.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "14/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Giá bán buôn tham khảo, NDT/kg: Monthong Việt 52,50, Ri6 Việt 35,00. Chưa tách phẩm cấp.",
+          "sales": "Chưa có giá thực bán cùng hạng và tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu tồn giảm và giá thực bán cùng quy cách ổn định, vựa Việt có thể duy trì nhịp gom. Nếu hàng mới dồn trong lúc bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Tối 14/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được; chưa xác minh video mới. Cao Bi Điếm chỉ trả clip đã điểm, chưa xác minh tài khoản 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng mang ngày 14/12 và được công cụ thu thập cùng ngày, chưa rõ giờ. Chưa có số mới về kiểm dịch, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-afternoon",
       "date": "2026-12-14",
