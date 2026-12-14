@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:56:05+07:00",
+  "updatedAt": "2026-12-14T07:57:34+07:00",
   "stories": [
+    {
+      "id": "2026-12-14-morning",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T07:57:34+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 14/12",
+      "headline": "Giá tham khảo sầu riêng nhập khẩu giữ mức tại Giang Nam",
+      "summary": "Mẫu bán buôn gộp sầu riêng Việt Nam và Thái Lan tại Giang Nam ngày 13/12 giữ ở 32,50 NDT/kg. Chưa có số bán cuối phiên để đánh giá sức mua.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam",
+          "asOf": "13/12/2026",
+          "volume": "Chưa có số hàng mở mới và tồn cũ.",
+          "price": "Sầu riêng nhập khẩu Việt Nam và Thái Lan 32,50 NDT/kg, giá bán buôn tham khảo, chưa tách giống và hạng.",
+          "sales": "Chưa rõ tỷ lệ bán và giá thực bán cùng hạng."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và tồn cũ giảm, vựa Việt có thể duy trì nhịp gom. Nếu hàng dồn trong lúc sức bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "14/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được; chưa xác minh video mới. Kết quả Cao Bi Điếm trả clip đã gặp ngày 13/12, chưa xác nhận tài khoản 小宝哥/刘宝峰.",
+      "limits": "Mẫu Giang Nam ngày 13/12, ấn bản tìm thấy ngày 14/12. Kỳ đường bộ vẫn là 11/12. Chưa có giá thu mua A/B ngày 14/12, kết quả kiểm dịch, thời gian chờ hay cước mới.",
+      "sources": [
+        {
+          "label": "Ấn bản giá và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-14.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-evening",
       "date": "2026-12-13",
