@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:04:58+07:00",
+  "updatedAt": "2026-12-14T13:57:46+07:00",
   "stories": [
+    {
+      "id": "2026-12-14-afternoon",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T13:57:46+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 14/12",
+      "headline": "Monthong loại A quanh 128.000 đồng/kg tại vựa miền Tây",
+      "summary": "Mẫu giá thu mua ngày 14/12 tại vựa miền Tây ghi Monthong Việt loại A quanh 128.000 đồng/kg và Ri6 Việt loại A trong khoảng 79.000–85.000 đồng/kg. Quảng Châu chưa có số chốt sức bán để đối chiếu với dự kiến trong ngày.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Vựa miền Tây",
+          "asOf": "14/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Monthong Việt A khoảng 128.000, chưa có giá B cùng mẫu; Ri6 Việt A 79.000–85.000, B 64.000–70.000.",
+          "sales": "Chưa rõ lượng mua theo từng mức giá."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "Chiều 14/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá thực bán mới cùng hạng.",
+          "sales": "Chưa chốt tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng hạng giữ và tồn cũ giảm, vựa có thể tiếp tục gom. Nếu hàng về dồn và sức bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Chiều 14/12: hồ sơ shuiguoliere41 không trả danh sách video đọc được; chưa xác minh clip mới hoặc tài khoản 小宝哥/刘宝峰 tại Cao Bi Điếm.",
+      "limits": "Mẫu vựa ngày 14/12, trích đoạn được thu thập cùng ngày, chưa rõ giờ khảo sát. Chưa có số mới về kiểm dịch, cước hay thời gian chờ.",
+      "sources": [
+        {
+          "label": "Mẫu thu mua tại vựa",
+          "url": "https://www.xecont.vn/tin-tuc/gia-sau-rieng-hom-nay-14-12-2026"
+        },
+        {
+          "label": "Bảng thu mua theo hạng",
+          "url": "https://xecont.vn/gia-nong-san"
+        },
+        {
+          "label": "Ấn bản giá và đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-14.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-morning",
       "date": "2026-12-14",
