@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T13:56:12+07:00",
+  "updatedAt": "2026-12-15T20:04:57+07:00",
   "stories": [
+    {
+      "id": "2026-12-15-evening",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T20:04:57+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 15/12",
+      "headline": "Monthong Việt, Monthong Thái và Ri6 giữ giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 15/12 tại Gia Hưng giữ mức so với 14/12 ở cả ba nhóm hàng. Quảng Châu chưa có số chốt để đối chiếu mức bán dự kiến nhỉnh hơn 40% trong ngày.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "15/12/2026",
+          "volume": "Chưa rõ lượng hàng mới và tồn cũ.",
+          "price": "Bán buôn tham khảo, NDT/kg: Monthong Việt 52,50, Monthong Thái 66,70, Ri6 Việt 35,00. Chưa tách phẩm cấp.",
+          "sales": "Chưa có giá thực bán cùng hạng hoặc tỷ lệ bán."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "15/12/2026",
+          "volume": "Chưa rõ tồn cuối phiên.",
+          "price": "Chưa có giá mới cùng quy cách.",
+          "sales": "Chưa chốt tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng quy cách giữ và tồn cũ vơi, vựa có thể duy trì nhịp gom. Nếu hàng về dồn trong lúc sức bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Tối 15/12: Feigua khớp 水果猎人-----金童 / shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh clip mới. Cao Bi Điếm chỉ trả clip cũ, chưa xác minh tài khoản 小宝哥/刘宝峰.",
+      "limits": "Mẫu Gia Hưng mang ngày 15/12, công cụ thu thập cùng ngày, chưa rõ giờ ghi nhận. Chưa thấy số bổ sung về giá thu mua A/B, thông quan, kiểm dịch hoặc cước.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-afternoon",
       "date": "2026-12-15",
