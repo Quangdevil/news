@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:59:01+07:00",
+  "updatedAt": "2026-12-15T13:56:12+07:00",
   "stories": [
+    {
+      "id": "2026-12-15-afternoon",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:56:12+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 15/12",
+      "headline": "Monthong loại A lên tới 140.000 đồng/kg trong mẫu vựa miền Tây",
+      "summary": "Bảng giá tại vựa miền Tây ngày 15/12 ghi Monthong Việt loại A ở 127.000–140.000 đồng/kg. Quảng Châu chưa có số bán cuối phiên.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Vựa miền Tây",
+          "asOf": "15/12/2026",
+          "volume": "Chưa rõ khối lượng gom.",
+          "price": "Đồng/kg: Monthong Việt A 127.000–140.000, B 107.000–120.000. Ri6 Việt A 80.000–85.000, B 65.000–70.000 trong cùng bảng.",
+          "sales": "Chưa có số giao dịch theo mức giá."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "15/12/2026",
+          "volume": "Chưa rõ tồn cuối phiên.",
+          "price": "Chưa có giá thực bán bổ sung cùng hạng.",
+          "sales": "Chưa có tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Giá thu mua tham khảo và sức bán tại chợ đang cho tín hiệu khác nhau. Nếu giá thực bán giảm tiếp và tồn tăng, vựa có thể chậm gom; nếu tồn giảm, giá thu mua có thể giữ.",
+      "videoStatus": "15/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản 小宝哥/刘宝峰 ở Cao Bi Điếm.",
+      "limits": "Mẫu vựa ngày 15/12, trang cập nhật 11:00:10, được công cụ thu thập cùng ngày. Chưa có số mới về kiểm dịch, cước và thời gian chờ.",
+      "sources": [
+        {
+          "label": "Bảng giá vựa miền Tây",
+          "url": "https://xecont.vn/gia-nong-san"
+        },
+        {
+          "label": "Ấn bản thị trường ngày 15/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-15.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-morning",
       "date": "2026-12-15",
