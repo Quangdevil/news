@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:13:31+07:00",
+  "updatedAt": "2026-12-15T08:59:01+07:00",
   "stories": [
     {
       "id": "2026-12-15-morning",
@@ -8,10 +8,24 @@
       "publishedAt": "2026-12-15T08:13:31+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 15/12",
-      "headline": "Giá tham khảo sầu riêng nhập khẩu nhích lên tại Giang Nam",
-      "summary": "Mẫu bán buôn gộp hàng Việt Nam và Thái Lan ngày 14/12 đạt 32,78 NDT/kg, tăng 0,28 NDT/kg so với ngày 13/12. Chưa có số bán cuối phiên để đánh giá sức mua.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở 65 container, Ri6 giảm giá thực bán",
+      "summary": "Quảng Châu mở 65 container ngày 15/12, gồm 58 từ Việt Nam và 7 từ Thái Lan. Sức bán yếu hơn hôm trước, đạt khoảng 30% lúc ghi nhận và dự kiến cả ngày nhỉnh hơn 40%.",
+      "priceHeading": "Giá bán",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "15/12/2026",
+          "volume": "Monthong Thái mở 3 container mới, 2 đường bộ và 1 hàng bay. Chưa rõ tổng tồn cũ.",
+          "price": "NDT/thùng: Monthong Việt A3/9 kg chào phổ biến 400–420, bán hàng thường 350–360, hàng đẹp 380–400. Ri6 Việt bán 230–240 (8–8,5 kg), 250–260 (9 kg), loại B 190–210, chưa rõ cân. Monthong Thái đường bộ chào khoảng 50 NDT/kg quả tịnh.",
+          "sales": "Ri6 bán chậm hơn trước, loại B dễ bán hơn. Monthong Thái đường bộ bán chậm."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "15/12/2026",
+          "volume": "—",
+          "price": "Ri6 A 81.000, B 66.000 đồng/kg. Chưa rõ giá thu mua Monthong.",
+          "sales": "Chưa rõ khối lượng mua."
+        },
         {
           "market": "Giang Nam",
           "asOf": "14/12/2026",
@@ -20,9 +34,9 @@
           "sales": "Chưa có giá thực bán cùng hạng và tỷ lệ bán cuối phiên."
         }
       ],
-      "takeaway": "Nếu giá thực bán cùng hạng tăng và hàng cũ vơi, vựa Việt có thể giữ nhịp gom. Nếu hàng về dồn và bán chậm, mức thu mua có thể chịu áp lực.",
+      "takeaway": "Monthong Việt giữ khung giá theo chất lượng, nhưng hàng cũ dễ thương lượng hơn. Giá thực bán Ri6 giảm nhẹ trong khi giá thu mua ghi nhận giữ mức; nếu hàng tồn tăng, vựa có thể giảm nhịp gom.",
       "videoStatus": "15/12: Feigua khớp tên và ID shuiguoliere41. Hồ sơ Douyin gốc không trả danh sách đọc được, chưa xác minh video mới. Cao Bi Điếm trả clip cũ, chưa xác nhận tài khoản 小宝哥/刘宝峰.",
-      "limits": "Ấn bản ghi thu thập 07:17 ngày 15/12 giờ Trung Quốc. Dữ liệu giá mang ngày 14/12. Kỳ đường bộ vẫn là 11/12. Chưa có số mới về kiểm dịch, cước hoặc thu mua A/B.",
+      "limits": "Quảng Châu và thu mua ngày 15/12 theo ghi nhận người dùng, chưa đối chiếu độc lập và chưa rõ điểm thu mua. Mẫu Giang Nam ngày 14/12, ấn bản thu thập 07:17 ngày 15/12 giờ Trung Quốc. Kỳ đường bộ gần nhất 11/12.",
       "sources": [
         {
           "label": "Ấn bản thị trường ngày 15/12",
