@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:56:04+07:00",
+  "updatedAt": "2026-12-16T20:04:34+07:00",
   "stories": [
+    {
+      "id": "2026-12-16-evening",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:04:34+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 16/12",
+      "headline": "Monthong Việt và Ri6 giữ giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 16/12 tại Gia Hưng giữ nguyên mức ngày 15/12 đối với Monthong Việt và Ri6 Việt. Quảng Châu chưa có số chốt sức bán.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "16/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Monthong Việt 52,50 NDT/kg, Ri6 Việt 35,00 NDT/kg, giá bán buôn tham khảo chưa tách phẩm cấp.",
+          "sales": "Chưa có giá thực bán cùng hạng hay tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá thực bán cùng quy cách giữ và tồn cũ vơi, vựa Việt có thể duy trì nhịp gom. Nếu hàng về dồn trong lúc bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Tối 16/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được, chưa xác minh clip mới. Cao Bi Điếm chỉ trả clip cũ; đơn vị vận hành chợ xác nhận thương hộ 小宝哥 là 刘宝峰, chưa xác nhận tài khoản đăng.",
+      "limits": "Mẫu Gia Hưng ngày 16/12, công cụ thu thập cùng ngày, chưa rõ giờ. Chưa có số mới về kiểm dịch, thông quan, thời gian chờ hoặc cước.",
+      "sources": [
+        {
+          "label": "Chuỗi giá bán buôn",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-afternoon",
       "date": "2026-12-16",
