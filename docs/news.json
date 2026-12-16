@@ -1,7 +1,75 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:55:58+07:00",
+  "updatedAt": "2026-12-16T13:56:04+07:00",
   "stories": [
+    {
+      "id": "2026-12-16-afternoon",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:56:04+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 16/12",
+      "headline": "Giá Ri6 loại A phân hóa trong các mẫu thu mua miền Tây",
+      "summary": "Bảng giá vựa ngày 16/12 ghi Ri6 loại A ở 69.000–85.000 đồng/kg, với mức 83.200 đồng/kg được nêu trong bản tin cùng ngày. Monthong loại A quanh 131.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Vựa miền Tây",
+          "asOf": "16/12/2026",
+          "volume": "Mẫu Ri6 loại A gồm 17 vựa.",
+          "price": "Giá thu mua tham khảo: Ri6 Việt A 69.000–85.000 đồng/kg, Monthong Việt A quanh 131.000 đồng/kg.",
+          "sales": "Chưa rõ lượng mua theo từng mức."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "Chiều 16/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Chưa có giá thực bán mới cùng hạng.",
+          "sales": "Chưa đủ số liệu đánh giá nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ vơi và giá thực bán cùng quy cách giữ, vựa có thể duy trì nhịp gom. Nếu hàng dồn khi sức bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "Chiều 16/12: Feigua khớp shuiguoliere41, hồ sơ Douyin gốc không trả danh sách đọc được. Chưa xác minh clip mới hoặc tài khoản 小宝哥/刘宝峰.",
+      "limits": "Mẫu vựa ngày 16/12 được xác minh ở trích đoạn lập chỉ mục cùng ngày. Ấn bản đường bộ thu thập 10:17 giờ Trung Quốc, kỳ gần nhất 11/12. Chưa có số kiểm dịch, cước hoặc thời gian chờ mới.",
+      "sources": [
+        {
+          "label": "Mẫu giá vựa",
+          "url": "https://www.xecont.vn/tin-tuc/gia-sau-rieng-hom-nay-16-12-2026"
+        },
+        {
+          "label": "Bảng 17 vựa",
+          "url": "https://www.xecont.vn/gia-nong-san/sau-rieng"
+        },
+        {
+          "label": "Ấn bản đường bộ",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-16.html"
+        },
+        {
+          "label": "Bảng thu mua ĐBSCL",
+          "url": "https://thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-16-12-bien-dong-trai-chieu-a345437.html"
+        },
+        {
+          "label": "Chuỗi giá Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ],
+      "editorNote": "Chưa xác định các bảng giá Ri6 cùng ngày có khảo sát cùng vựa và cùng quy cách."
+    },
     {
       "id": "2026-12-16-morning",
       "date": "2026-12-16",
