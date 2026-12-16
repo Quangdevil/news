@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T20:04:34+07:00",
+  "updatedAt": "2026-12-16T20:32:23+07:00",
   "stories": [
     {
       "id": "2026-12-16-evening",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-16T20:04:34+07:00",
       "label": "Tối",
       "tag": "THỊ TRƯỜNG · 16/12",
-      "headline": "Monthong Việt và Ri6 giữ giá tham khảo tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 16/12 tại Gia Hưng giữ nguyên mức ngày 15/12 đối với Monthong Việt và Ri6 Việt. Quảng Châu chưa có số chốt sức bán.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở 59 container, Monthong Thái bán khá hơn",
+      "summary": "Ngày 16/12, Quảng Châu mở 59 container, gồm 51 từ Việt Nam và 8 từ Thái Lan. Đã bán khoảng 30% lúc ghi nhận, dự kiến cả ngày khoảng 50%.",
+      "priceHeading": "Giá bán",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "16/12/2026",
+          "volume": "Monthong Thái mở 5 container mới. Chưa rõ tổng hàng mới và tồn cũ.",
+          "price": "NDT/thùng. Monthong Thái chào phổ biến 850–900, thực bán 780–830, chưa rõ quy cách của dải thực bán. Monthong Việt A3/9 kg chào quanh 400, thực bán hàng thường 350–360, hàng đẹp 370–380. Ri6 Việt thực bán 230–240 (8–8,5 kg) và 250–260 (9 kg).",
+          "sales": "Monthong Thái bán khá hơn sau khi hạ giá, tỷ lệ cơm cứng giảm theo ghi nhận. Monthong Việt vẫn bán chậm."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "16/12/2026",
@@ -20,9 +27,9 @@
           "sales": "Chưa có giá thực bán cùng hạng hay tỷ lệ bán cuối phiên."
         }
       ],
-      "takeaway": "Nếu giá thực bán cùng quy cách giữ và tồn cũ vơi, vựa Việt có thể duy trì nhịp gom. Nếu hàng về dồn trong lúc bán chậm, giá thu mua có thể chịu áp lực.",
+      "takeaway": "Monthong Việt hàng đẹp bán thấp hơn phiên trước, còn khung giá Ri6 giữ mức. Nếu sức bán cuối phiên cải thiện và tồn giảm, vựa Việt có thể giữ nhịp gom.",
       "videoStatus": "Tối 16/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được, chưa xác minh clip mới. Cao Bi Điếm chỉ trả clip cũ; đơn vị vận hành chợ xác nhận thương hộ 小宝哥 là 刘宝峰, chưa xác nhận tài khoản đăng.",
-      "limits": "Mẫu Gia Hưng ngày 16/12, công cụ thu thập cùng ngày, chưa rõ giờ. Chưa có số mới về kiểm dịch, thông quan, thời gian chờ hoặc cước.",
+      "limits": "Mẫu Gia Hưng ngày 16/12, công cụ thu thập cùng ngày, chưa rõ giờ. Chưa có số mới về kiểm dịch, thông quan, thời gian chờ hoặc cước. Số liệu Quảng Châu do người dùng cung cấp, chưa đối chiếu độc lập. Chưa có giá thu mua trực tiếp bổ sung.",
       "sources": [
         {
           "label": "Chuỗi giá bán buôn",
