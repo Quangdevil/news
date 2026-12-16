@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T20:04:57+07:00",
+  "updatedAt": "2026-12-16T07:55:58+07:00",
   "stories": [
+    {
+      "id": "2026-12-16-morning",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T07:55:58+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 16/12",
+      "headline": "Ri6 loại A ở mức 84.000–86.000 đồng/kg tại ĐBSCL",
+      "summary": "Bảng thu mua tham khảo ngày 16/12 ghi Ri6 loại B ở 69.000–71.000 đồng/kg. Tại Giang Nam, mẫu bán buôn sầu riêng Việt ngày 15/12 giữ mức so với lần ghi nhận 11/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "16/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Ri6 A 84.000–86.000, B 69.000–71.000. Monthong Việt A 130.000–140.000, B 110.000–120.000.",
+          "sales": "Chưa có khối lượng mua theo mức giá."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "15/12/2026",
+          "volume": "Chưa rõ hàng mới và tồn cũ.",
+          "price": "Sầu riêng Việt bán buôn tham khảo 31,67 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá thực bán cùng hạng và tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu sức bán cùng hạng cải thiện và tồn cũ vơi, vựa có thể duy trì nhịp gom. Nếu hàng dồn trong lúc bán chậm, giá thu mua có thể chịu áp lực.",
+      "videoStatus": "16/12: hồ sơ gốc shuiguoliere41 không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản 小宝哥/刘宝峰 tại Cao Bi Điếm.",
+      "limits": "Bảng thu mua đăng 06:15 ngày 16/12. Công cụ thu thập hai nguồn ngày 16/12. Chưa có số mới về thông quan, kiểm dịch, thời gian chờ và cước.",
+      "sources": [
+        {
+          "label": "Bảng thu mua ĐBSCL",
+          "url": "https://thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-16-12-bien-dong-trai-chieu-a345437.html"
+        },
+        {
+          "label": "Chuỗi giá Gia Hưng",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Video Cao Bi Điếm",
+          "url": "https://www.douyin.com/video/7718655991177763919"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hộ",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-evening",
       "date": "2026-12-15",
