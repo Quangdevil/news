@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:05:11+07:00",
+  "updatedAt": "2026-12-17T14:21:05+07:00",
   "stories": [
     {
       "id": "2026-12-17-afternoon",
@@ -8,29 +8,36 @@
       "publishedAt": "2026-12-17T14:05:11+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 17/12",
-      "headline": "Monthong loại A ở mức 130.000–140.000 đồng/kg tại ĐBSCL",
-      "summary": "Bảng thu mua tham khảo ngày 17/12 ghi Monthong Việt loại B ở 110.000–120.000 đồng/kg. Giá Ri6 trong bảng chiều cao hơn 1.000 đồng/kg ở mỗi đầu khoảng so với mẫu buổi sáng.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở 67 container, sức bán chậm khi trời lạnh",
+      "summary": "Ngày 17/12, Quảng Châu mở 67 container, gồm 58 từ Việt Nam và 9 từ Thái Lan. Đã bán khoảng 20–30% lúc ghi nhận, dự kiến cả ngày 40–50%.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "17/12/2026",
+          "volume": "Monthong Thái mở 4 container mới. Chưa rõ tổng hàng mới và tồn cũ.",
+          "price": "Monthong Việt A3/9 kg chào quanh 400 NDT/thùng, thực bán hàng thường 350–360, hàng đẹp 370–380. Ri6 Việt thực bán 230–240 NDT/thùng 8–8,5 kg và 250–260 NDT/thùng 9 kg. Monthong Thái thực bán khoảng 46 NDT/kg quả tịnh với hàng dễ bán, 42–44 với hàng thường hoặc hàng cũ.",
+          "sales": "Monthong Việt bán chậm, Ri6 chậm từ hôm trước. Hàng Thái bán chủ yếu cho khách quen, còn dư địa thương lượng."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "17/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Nghìn đồng/kg: Ri6 A 81–85, B suy ra 66–70. Monthong Việt A khoảng 120–129, B suy ra khoảng 100–109.",
+          "sales": "Chưa rõ địa điểm và khối lượng mua."
+        },
         {
           "market": "Thu mua ĐBSCL",
           "asOf": "17/12/2026",
           "volume": "Chưa rõ lượng gom.",
           "price": "Đồng/kg: Monthong Việt A 130.000–140.000, B 110.000–120.000. Ri6 Việt A 84.000–86.000, B 69.000–71.000.",
           "sales": "Chưa có khối lượng mua theo mức giá."
-        },
-        {
-          "market": "Giang Nam",
-          "asOf": "Chiều 17/12/2026",
-          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
-          "price": "Chưa có giá chào hay thực bán mới cùng hạng.",
-          "sales": "Chưa có tỷ lệ bán để đánh giá nhịp hồi."
         }
       ],
-      "takeaway": "Nếu tồn cũ giảm và giá thực bán cùng hạng giữ, vựa có thể duy trì nhịp gom. Nếu hàng mới dồn khi sức bán yếu, giá thu mua có thể chịu áp lực.",
-      "editorNote": "Chưa rõ hai bảng Ri6 khảo sát cùng điểm thu mua và quy cách.",
+      "takeaway": "Nếu sức bán Ri6 tiếp tục chậm và tồn tăng, vựa có thể giảm nhịp gom. Giá thực bán cuối phiên sẽ cho thấy liệu hàng có cần giảm thêm.",
+      "editorNote": "Giá loại B trong ghi nhận thu mua riêng được tính từ mức chênh với loại A.",
       "videoStatus": "Chiều 17/12: Feigua khớp tên và ID shuiguoliere41, hồ sơ gốc không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản 小宝哥/刘宝峰.",
-      "limits": "Bảng giá mang ngày 17/12, công cụ thu thập cùng ngày. Chưa có cập nhật xác minh về thông quan, kiểm dịch, cước và thời gian chờ.",
+      "limits": "Bảng giá mang ngày 17/12, công cụ thu thập cùng ngày. Chưa có cập nhật xác minh về thông quan, kiểm dịch, cước và thời gian chờ. Số liệu Quảng Châu và ghi nhận thu mua riêng do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Bảng thu mua ĐBSCL ngày 17/12",
