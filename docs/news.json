@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:21:05+07:00",
+  "updatedAt": "2026-12-17T19:55:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-17-evening",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T19:55:00+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 17/12",
+      "headline": "Giá tham khảo tại Gia Hưng và Vô Tích đi ngang",
+      "summary": "Ngày 17/12, giá Monthong Việt tại Gia Hưng và giá sầu riêng chưa rõ xuất xứ tại Vô Tích cùng giữ mức phiên trước. Chưa có số chốt phiên Quảng Châu để đánh giá sức bán có cải thiện hay không.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "17/12/2026",
+          "volume": "Chưa rõ hàng mới và tồn cũ.",
+          "price": "Monthong Việt 52,50 NDT/kg, chưa rõ hạng.",
+          "sales": "Giá đi ngang, chưa có tỷ lệ bán."
+        },
+        {
+          "market": "Vô Tích",
+          "asOf": "17/12/2026",
+          "volume": "Chưa rõ hàng mới và tồn cũ.",
+          "price": "Sầu riêng 28,35 NDT/kg, chưa rõ giống, xuất xứ và hạng.",
+          "sales": "Giá đi ngang, chưa có tỷ lệ bán."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ ở Quảng Châu tiếp tục bán chậm, vựa có thể gom thận trọng hơn. Cần theo dõi lượng tồn và giá thực bán cùng hạng ở phiên kế tiếp.",
+      "editorNote": "Hai mức giá tham khảo thuộc những quy cách chưa được xác định đầy đủ.",
+      "videoStatus": "Kiểm tra tối 17/12/2026: Feigua khớp tên và ID shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác nhận video mới hoặc danh tính người đăng clip Cao Bi Điếm.",
+      "limits": "Chỉ số ngày 17/12 được lập chỉ mục cùng ngày, chưa rõ giờ đăng. Chưa có giá thành giao, số chốt Quảng Châu hay cập nhật cùng ngày về thông quan và kiểm dịch.",
+      "sources": [
+        {
+          "label": "Bảng giá tham khảo ngày 17/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-17.html"
+        },
+        {
+          "label": "Báo giá Cao Bi Điếm ngày 16/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php"
+        },
+        {
+          "label": "Clip ứng viên Cao Bi Điếm ngày 12/12",
+          "url": "https://www.douyin.com/video/7718269920630345014"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-afternoon",
       "date": "2026-12-17",
