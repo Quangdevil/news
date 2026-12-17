@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T08:04:12+07:00",
+  "updatedAt": "2026-12-17T14:05:11+07:00",
   "stories": [
+    {
+      "id": "2026-12-17-afternoon",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:05:11+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 17/12",
+      "headline": "Monthong loại A ở mức 130.000–140.000 đồng/kg tại ĐBSCL",
+      "summary": "Bảng thu mua tham khảo ngày 17/12 ghi Monthong Việt loại B ở 110.000–120.000 đồng/kg. Giá Ri6 trong bảng chiều cao hơn 1.000 đồng/kg ở mỗi đầu khoảng so với mẫu buổi sáng.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "17/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Monthong Việt A 130.000–140.000, B 110.000–120.000. Ri6 Việt A 84.000–86.000, B 69.000–71.000.",
+          "sales": "Chưa có khối lượng mua theo mức giá."
+        },
+        {
+          "market": "Giang Nam",
+          "asOf": "Chiều 17/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Chưa có giá chào hay thực bán mới cùng hạng.",
+          "sales": "Chưa có tỷ lệ bán để đánh giá nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ giảm và giá thực bán cùng hạng giữ, vựa có thể duy trì nhịp gom. Nếu hàng mới dồn khi sức bán yếu, giá thu mua có thể chịu áp lực.",
+      "editorNote": "Chưa rõ hai bảng Ri6 khảo sát cùng điểm thu mua và quy cách.",
+      "videoStatus": "Chiều 17/12: Feigua khớp tên và ID shuiguoliere41, hồ sơ gốc không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản 小宝哥/刘宝峰.",
+      "limits": "Bảng giá mang ngày 17/12, công cụ thu thập cùng ngày. Chưa có cập nhật xác minh về thông quan, kiểm dịch, cước và thời gian chờ.",
+      "sources": [
+        {
+          "label": "Bảng thu mua ĐBSCL ngày 17/12",
+          "url": "https://doanhnghiepkinhtexanh.vn/gia-sau-rieng-hom-nay-17122026-ri6-loai-a-len-86000-dongkg-a57621.html"
+        },
+        {
+          "label": "Bảng thu mua ĐBSCL",
+          "url": "https://hangthat.thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-17-12-sau-rieng-black-thorn-giu-vi-tri-cao-nhat-a296141.html"
+        },
+        {
+          "label": "Bảng thu mua ngày 16/12",
+          "url": "https://thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-16-12-bien-dong-trai-chieu-a345437.html"
+        },
+        {
+          "label": "Chuỗi giá bán buôn",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Đối chiếu thương hộ Cao Bi Điếm",
+          "url": "https://www.hbxinfadi.com/newsd-108785.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-morning",
       "date": "2026-12-17",
