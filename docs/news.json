@@ -8,10 +8,24 @@
       "publishedAt": "2026-12-18T08:03:47+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 18/12",
-      "headline": "Cao Bi Điếm ghi nhận 67–71 container sầu riêng đang bán",
-      "summary": "Bảng ngày 17/12 ghi nhận Cao Bi Điếm có 67–71 container đang bán, gồm cả hàng cũ. Tại Giang Nam, chỉ số giá tham khảo sầu riêng nhập khẩu nhích 0,43%, trong khi sức bán cuối phiên chưa rõ.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở 70 container, Monthong Việt hạ giá chào",
+      "summary": "Quảng Châu mở 70 container ngày 18/12, gồm 59 Việt Nam và 11 Thái Lan. Đã bán 20–30% lúc ghi nhận, dự kiến khoảng 40% cả ngày.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "18/12/2026",
+          "volume": "70 container. Thái Lan mở 6 container mới. Chưa rõ tổng tồn cũ.",
+          "price": "NDT/thùng: Monthong Việt A3/9 kg chào 380, thực bán quanh 360 hàng thường. Hàng đẹp chào quanh 400, thực bán 370–380. Ri6 Việt 8–8,5 kg thực bán 230–240. Monthong Thái A6/19–19,5 kg chào 830–900.",
+          "sales": "Sức bán chung chậm, Ri6 chậm hơn phiên 17/12."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "18/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Tham khảo, nghìn đồng/kg: Ri6 A 82, B 67. Monthong trồng tại Việt Nam A 12x, B 10x.",
+          "sales": "Chưa rõ địa bàn và khối lượng mua."
+        },
         {
           "market": "Cao Bi Điếm",
           "asOf": "17/12/2026",
@@ -27,10 +41,10 @@
           "sales": "Chỉ số nhích 0,43%. Chưa có số bán để đánh giá nhịp hồi."
         }
       ],
-      "takeaway": "Nếu hàng cũ giảm và giá chốt cùng hạng giữ được, nhịp gom có thể ổn định. Nếu sức bán vẫn chậm, giá thu mua có thể chịu áp lực.",
-      "editorNote": "Chỉ số Giang Nam gộp hai xuất xứ và dùng mẫu giá trong cửa sổ bảy ngày.",
+      "takeaway": "Nếu lượng hàng mở tiếp tục tăng trong khi sức bán chậm, giá thực bán hàng thường có thể chịu thêm áp lực.",
+      "editorNote": "Tỷ lệ bán cả ngày là dự kiến.",
       "videoStatus": "Sáng 18/12: Feigua khớp ID shuiguoliere41; hồ sơ Douyin chưa trả danh sách video đọc được. Chưa xác minh tài khoản 小宝哥/刘宝峰.",
-      "limits": "Bảng Cao Bi Điếm ngày 17/12 chỉ xác minh qua chỉ mục thu thập ngày 18/12. Chưa có số ngày 18/12 về hàng mở mới, thông quan, kiểm dịch, cước hoặc giá thu mua A/B.",
+      "limits": "Số liệu Quảng Châu và thu mua ngày 18/12 do người dùng cung cấp, chưa đối chiếu độc lập. Hai dòng thị trường tham chiếu còn lại mang ngày 17/12.",
       "sources": [
         {
           "label": "Bản chỉ mục nhật báo Cao Bi Điếm ngày 17/12",
