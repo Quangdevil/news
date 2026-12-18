@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:04:14+07:00",
+  "updatedAt": "2026-12-18T20:04:26+07:00",
   "stories": [
+    {
+      "id": "2026-12-18-evening",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T20:04:26+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 18/12",
+      "headline": "Giá thu mua Monthong loại A giảm nhẹ ở đầu dưới",
+      "summary": "Ngày 18/12, giá thu mua Monthong chuẩn loại A tại vùng Mekong Việt Nam tham khảo 125.000–135.000 đồng/kg, giảm 1.000 đồng/kg ở đầu dưới. Quảng Châu chưa có số chốt phiên để đánh giá sức bán.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua vùng Mekong, Việt Nam",
+          "asOf": "18/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Monthong Việt chuẩn A 125.000–135.000 đồng/kg, B 105.000–115.000 đồng/kg.",
+          "sales": "Chưa có khối lượng giao dịch theo mức giá."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "18/12/2026",
+          "volume": "Chưa có số tồn chốt phiên.",
+          "price": "Chưa có giá thực bán cập nhật cuối phiên.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá chốt hàng thường tiếp tục giảm và tồn cũ tăng, vựa có thể giảm nhịp gom. Nếu sức bán tại chợ cải thiện, nhu cầu nghịch vụ có thể hỗ trợ giá thu mua.",
+      "editorNote": "Giá thu mua là mức tham khảo tại vùng sản xuất.",
+      "videoStatus": "Tối 18/12 chưa xác minh video mới của shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh ID 小宝哥/刘宝峰.",
+      "limits": "Nguồn giá mang ngày 18/12 và được thu thập cùng ngày; chưa rõ giờ công bố bảng. Chưa có số chốt Cao Bi Điếm, thông quan đường bộ hoặc kiểm dịch mới.",
+      "sources": [
+        {
+          "label": "Giá thu mua Mekong 18/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-18&view=origin"
+        },
+        {
+          "label": "Khảo sát vựa miền Tây",
+          "url": "https://cafef.vn/hut-don-hang-tet-tu-trung-quoc-vua-trai-cay-mien-tay-giu-gia-cao-1882612181404475.chn"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-afternoon",
       "date": "2026-12-18",
