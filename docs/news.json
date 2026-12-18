@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T08:03:47+07:00",
+  "updatedAt": "2026-12-18T14:04:14+07:00",
   "stories": [
+    {
+      "id": "2026-12-18-afternoon",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:04:14+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 18/12",
+      "headline": "Monthong Việt tại Cao Bi Điếm phân hóa theo hạng",
+      "summary": "Bảng giá phiên 17/12 tại Cao Bi Điếm ghi nhận Monthong Việt hạng 1 ở mức 360–380 NDT/thùng, cao hơn nhóm hạng 2. Quảng Châu chưa có số bán cuối phiên 18/12 để đánh giá nhịp hồi.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "17/12/2026",
+          "volume": "Chưa rõ số container mới và cũ theo từng hạng.",
+          "price": "Monthong Việt hạng 1: 360–380 NDT/thùng. Hạng 2: 240–280 NDT/thùng. Chưa rõ trọng lượng thùng và giá chốt.",
+          "sales": "Chưa rõ tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ tiếp tục bán chậm ở Quảng Châu và giá chốt hàng thường giảm thêm, vựa Việt Nam có thể gom thận trọng hơn. Sức bán cải thiện cùng giá chốt ổn định sẽ hỗ trợ nhịp gom.",
+      "editorNote": "Các mức tham khảo tại Cao Bi Điếm chưa có quy cách thùng để so trực tiếp với Quảng Châu.",
+      "videoStatus": "Chiều 18/12: hồ sơ Douyin chưa trả danh sách đọc được; Feigua khớp ID shuiguoliere41. Chưa xác minh video mới hoặc ID của 小宝哥/刘宝峰.",
+      "limits": "Bảng Cao Bi Điếm ngày 17/12 đọc qua chỉ mục ngày 18/12. Chưa có cập nhật xác minh về thông quan, kiểm dịch, cước và giá thu mua kể từ bản trước.",
+      "sources": [
+        {
+          "label": "Bản chỉ mục nhật báo Cao Bi Điếm ngày 17/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-morning",
       "date": "2026-12-18",
