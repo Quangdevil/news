@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T20:04:26+07:00",
+  "updatedAt": "2026-12-19T08:00:53+07:00",
   "stories": [
+    {
+      "id": "2026-12-19-morning",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T08:00:53+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 19/12",
+      "headline": "Monthong Việt giảm giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu giá ngày 18/12 tại Gia Hưng ghi nhận Monthong Việt giảm 3,43%, trong khi Monthong Thái đi ngang. Tại Giang Nam, giá tham khảo sầu riêng nhập từ Việt Nam tăng 6,99% so với mẫu ngày 15/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "18/12/2026",
+          "volume": "Chưa rõ hàng mới và tồn cũ.",
+          "price": "NDT/kg: Monthong Việt 50,70, Monthong Thái 66,70, Ri6 Việt 34,70. Chưa rõ hạng.",
+          "sales": "Ri6 giảm 0,86%, chưa có tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "18/12/2026",
+          "volume": "Chưa có tồn cuối phiên.",
+          "price": "Sầu riêng Việt Nam 33,89 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có số chốt phiên."
+        }
+      ],
+      "takeaway": "Cần theo dõi giá chốt cùng hạng và tồn cũ để biết vựa có duy trì được nhịp gom hay không.",
+      "editorNote": "Các mẫu chưa tách hạng nên chênh lệch giá chưa phản ánh trực tiếp sức bán.",
+      "videoStatus": "19/12: Feigua khớp shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Chưa xác minh video mới hay ID 小宝哥/刘宝峰.",
+      "limits": "Ấn bản 19/12 được lập chỉ mục cùng ngày, giá mang ngày 18/12. Chưa xác minh cập nhật Cao Bi Điếm, kiểm dịch, cước và thu mua A/B ngày 19/12.",
+      "sources": [
+        {
+          "label": "Bảng giá ngày 18/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-19.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-evening",
       "date": "2026-12-18",
