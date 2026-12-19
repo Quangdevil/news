@@ -8,10 +8,24 @@
       "publishedAt": "2026-12-19T08:00:53+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 19/12",
-      "headline": "Monthong Việt giảm giá tham khảo tại Gia Hưng",
-      "summary": "Mẫu giá ngày 18/12 tại Gia Hưng ghi nhận Monthong Việt giảm 3,43%, trong khi Monthong Thái đi ngang. Tại Giang Nam, giá tham khảo sầu riêng nhập từ Việt Nam tăng 6,99% so với mẫu ngày 15/12.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Monthong Việt giảm giá thực bán tại Quảng Châu",
+      "summary": "Ngày 19/12, Monthong Việt A3/9 kg hàng thường thực bán 330–340 NDT/thùng. Chợ bán khoảng 20–30% lúc ghi nhận, dự kiến cả ngày khoảng 40%.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "19/12/2026",
+          "volume": "Báo tổng 67 container. Phân theo xuất xứ: Việt Nam 53, Thái Lan 13, trong đó Thái mở mới 5.",
+          "price": "Monthong Việt A3/9 kg chào quanh 380–400 NDT/thùng, thực bán 330–340 hàng thường, 350–360 hàng đẹp. Ri6 Việt thực bán 230–240 NDT/thùng 8–8,5 kg, khoảng 250 NDT/thùng 9 kg. Monthong Thái A6/19–19,5 kg chào 780–850 NDT/thùng.",
+          "sales": "Sức bán chậm. Hàng Thái chất lượng kém khó bán, giá còn thương lượng."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "19/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Giá tham khảo, đồng/kg: Ri6 A 82.000, B 67.000. Monthong Việt A 124.000, B 104.000.",
+          "sales": "Giá thay đổi tùy kho và mẫu hàng."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "18/12/2026",
@@ -27,10 +41,10 @@
           "sales": "Chưa có số chốt phiên."
         }
       ],
-      "takeaway": "Cần theo dõi giá chốt cùng hạng và tồn cũ để biết vựa có duy trì được nhịp gom hay không.",
-      "editorNote": "Các mẫu chưa tách hạng nên chênh lệch giá chưa phản ánh trực tiếp sức bán.",
+      "takeaway": "Nếu sức bán tiếp tục chậm và hàng cũ dồn thêm, giá thực bán Monthong hàng thường có thể chịu áp lực.",
+      "editorNote": "Tổng theo xuất xứ là 66 container, thấp hơn tổng báo cáo 1 container.",
       "videoStatus": "19/12: Feigua khớp shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Chưa xác minh video mới hay ID 小宝哥/刘宝峰.",
-      "limits": "Ấn bản 19/12 được lập chỉ mục cùng ngày, giá mang ngày 18/12. Chưa xác minh cập nhật Cao Bi Điếm, kiểm dịch, cước và thu mua A/B ngày 19/12.",
+      "limits": "Ấn bản 19/12 được lập chỉ mục cùng ngày, giá mang ngày 18/12. Chưa xác minh cập nhật Cao Bi Điếm, kiểm dịch, cước và thu mua A/B ngày 19/12. Số liệu Quảng Châu và thu mua 19/12 do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Bảng giá ngày 18/12",
