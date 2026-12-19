@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T08:00:53+07:00",
+  "updatedAt": "2026-12-19T14:04:35+07:00",
   "stories": [
+    {
+      "id": "2026-12-19-afternoon",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:04:35+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 19/12",
+      "headline": "Giá thu mua Monthong chênh giữa các điểm gom",
+      "summary": "Một bảng tham khảo ngày 19/12 ghi Monthong loại A tại ĐBSCL ở mức 128.000–135.000 đồng/kg. Ri6 loại A dao động 80.000–85.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "19/12/2026",
+          "volume": "Chưa rõ lượng gom và số lô giao dịch.",
+          "price": "Đồng/kg: Monthong Việt A 128.000–135.000, B 110.000–118.000. Ri6 A 80.000–85.000, B 65.000–70.000.",
+          "sales": "Các mức Monthong cao hơn ghi nhận riêng ở bản sáng."
+        }
+      ],
+      "takeaway": "Nếu giá chốt hàng thường tại Quảng Châu tiếp tục giảm và tồn cũ tăng, vựa có thể gom thận trọng hơn. Giá có thể giữ tại những điểm có ít hàng đạt chuẩn nếu sức mua hồi.",
+      "editorNote": "Giá tham khảo tại vườn hoặc điểm thu mua chưa gồm vận chuyển.",
+      "videoStatus": "Chiều 19/12: đối chiếu Feigua khớp shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "limits": "Bảng giá và ngày lập chỉ mục đều là 19/12, chưa rõ giờ đăng. Chưa xác minh số chốt mới Quảng Châu và Cao Bi Điếm, thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Tham khảo thu mua ĐBSCL 19/12",
+          "url": "https://nongsanhomnay.com/gia-sau-rieng/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-morning",
       "date": "2026-12-19",
