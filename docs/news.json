@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-20T08:04:04+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 20/12",
-      "headline": "Biên giá thu mua Monthong loại A nới rộng",
-      "summary": "Mẫu ngày 19/12 tại vùng Mekong ghi nhận giá thu mua Monthong Việt loại A từ 120.000 đến 136.000 đồng/kg. So với mẫu ngày 18/12, đầu dưới giảm 5.000 đồng/kg và đầu trên tăng 1.000 đồng/kg.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Monthong Việt giữ giá thực bán, sức mua Quảng Châu vẫn chậm",
+      "summary": "Ngày 20/12, Monthong Việt A3/9 kg hàng thường thực bán 330–340 NDT/thùng, ngang phiên trước. Đã bán khoảng 20–30% lúc ghi nhận, dự kiến cả ngày khoảng 40%.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "20/12/2026",
+          "volume": "Báo tổng 63 container. Phân theo xuất xứ ghi 53 Việt Nam và 16 Thái Lan. Monthong Thái mở mới 6 container.",
+          "price": "Monthong Việt mới A3/9 kg chào quanh 380 NDT/thùng, bán 330–340 hàng thường và 350–360 hàng đẹp. Ri6 Việt bán 230–240 NDT/thùng 8–8,5 kg, 250–260 NDT/thùng 9 kg. Monthong Thái A6/19 kg chào 800–850 NDT/thùng; mức bán phổ biến 42–44 NDT/kg quả tịnh, chưa rõ hạng.",
+          "sales": "Trời lạnh, sức bán chậm. Một số lô Monthong Việt cũ có thể thương lượng xuống 200–299 NDT/thùng, chưa rõ quy cách và giá chốt."
+        },
         {
           "market": "Thu mua vùng Mekong, Việt Nam",
           "asOf": "19/12/2026",
@@ -20,7 +27,7 @@
           "sales": "Chưa có khối lượng giao dịch theo mức giá."
         },
         {
-          "market": "Giang Nam và Cao Bi Điếm",
+          "market": "Cao Bi Điếm",
           "asOf": "20/12/2026",
           "volume": "Chưa cập nhật hàng mở mới và tồn cũ.",
           "price": "Chưa cập nhật giá chào và giá chốt.",
@@ -28,9 +35,9 @@
         }
       ],
       "takeaway": "Nếu sức bán tiếp tục chậm và tồn cũ tăng, vựa có thể gom thận trọng hơn. Giá chốt cùng hạng và lượng tồn cuối phiên sẽ giúp đánh giá khả năng hồi.",
-      "editorNote": "Đầu dưới của dải giá Monthong có mức chỉ được ghi nhận từ một nguồn.",
+      "editorNote": "Số theo xuất xứ cộng thành 69 container, cao hơn tổng báo cáo 6 container.",
       "videoStatus": "Sáng 20/12: Feigua khớp tên và ID shuiguoliere41. Hồ sơ Douyin không trả danh sách đọc được; chưa xác minh video mới hoặc tài khoản 小宝哥/刘宝峰.",
-      "limits": "Bảng số liệu 19/12 được thu thập 20/12, chưa rõ giờ đăng. Chưa có số mới về cước, thông quan hay kiểm dịch.",
+      "limits": "Bảng số liệu 19/12 được thu thập 20/12, chưa rõ giờ đăng. Chưa có số mới về cước, thông quan hay kiểm dịch. Số chợ 20/12 do người dùng cung cấp, chưa đối chiếu độc lập. Mức bán Monthong Thái gốc là 21–22 NDT/斤 quả tịnh, 1 斤 bằng 0,5 kg. Chưa có giá thu mua mới ngày 20/12.",
       "sources": [
         {
           "label": "Mẫu thu mua 19/12",
