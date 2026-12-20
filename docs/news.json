@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:03:26+07:00",
+  "updatedAt": "2026-12-20T19:55:42+07:00",
   "stories": [
+    {
+      "id": "2026-12-20-evening",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T19:55:42+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 20/12",
+      "headline": "Giá tham khảo Monthong Thái giảm tại Gia Hưng",
+      "summary": "Mẫu ngày 20/12 tại Gia Hưng ghi Monthong Thái giảm 13,34% so với ngày 19/12. Monthong Việt và Ri6 Việt đi ngang trong cùng bảng.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "20/12/2026",
+          "volume": "Chưa rõ lượng mở mới và tồn cũ.",
+          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70. Chưa rõ hạng.",
+          "sales": "Chưa có giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "20/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá thực bán cập nhật sau bản chiều.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá chốt Monthong Thái cùng quy cách cũng giảm và hàng cũ còn nhiều, hàng Việt có thể chịu áp lực thương lượng. Nếu tồn giảm và tốc độ bán tăng, các vựa có thể giữ nhịp gom.",
+      "editorNote": "Mẫu giá Gia Hưng chưa tách phẩm cấp nên chỉ phản ánh diễn biến giá tham khảo.",
+      "videoStatus": "Tối 20/12: hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới của shuiguoliere41 hoặc ID Douyin 小宝哥/刘宝峰.",
+      "limits": "Ấn bản và chỉ mục ngày 20/12. Chưa xác minh số chốt Cao Bi Điếm, cập nhật thu mua A/B sau bản chiều, thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Mẫu giá Gia Hưng 20/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-afternoon",
       "date": "2026-12-20",
