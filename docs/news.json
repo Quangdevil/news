@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:04:04+07:00",
+  "updatedAt": "2026-12-20T14:03:26+07:00",
   "stories": [
+    {
+      "id": "2026-12-20-afternoon",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T14:03:26+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 20/12",
+      "headline": "Giá chào thu mua tại vựa cao hơn giá cắt vườn",
+      "summary": "Bảng ngày 20/12 ghi giá chào Monthong Việt loại A tại vựa xuất khẩu 127.000–134.000 đồng/kg. Giá cắt tại vườn cùng hạng là 114.000–124.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "20/12/2026",
+          "volume": "Chưa rõ lượng gom và điểm giao cụ thể.",
+          "price": "Giá chào tại vựa xuất khẩu, đồng/kg: Monthong Việt A 127.000–134.000, B 106.000–112.000; Ri6 A 83.500–89.500, B 68.500–73.500.",
+          "sales": "Chưa có khối lượng giao dịch theo mức giá."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "20/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Chưa có giá chốt mới sau bản sáng.",
+          "sales": "Chưa xác nhận tỷ lệ bán cả ngày."
+        }
+      ],
+      "takeaway": "Nếu giá chốt hàng thường tại Quảng Châu giảm thêm và tồn cũ tăng, vựa có thể gom chậm lại. Nhịp gom có thể giữ nếu hàng cũ bán nhanh hơn và giá chốt ổn định.",
+      "editorNote": "Giá thu mua là mẫu chào ở nhiều vùng, chưa chi tiết từng điểm.",
+      "videoStatus": "Chiều 20/12: Feigua khớp tên và ID shuiguoliere41; hồ sơ gốc không trả danh sách đọc được. Chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "limits": "Dùng bảng giá có ngày 20/12 thay cho mục hỏi đáp cùng trang có mức khác, chưa rõ giờ đăng. Chưa có số mới Cao Bi Điếm, kiểm dịch, thông quan hoặc cước.",
+      "sources": [
+        {
+          "label": "Bảng giá vườn và vựa ngày 20/12",
+          "url": "https://giasaurienghomnay.com/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-morning",
       "date": "2026-12-20",
