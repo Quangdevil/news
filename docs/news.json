@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:00:12+07:00",
+  "updatedAt": "2026-12-21T14:01:52+07:00",
   "stories": [
+    {
+      "id": "2026-12-21-afternoon",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:01:52+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 21/12",
+      "headline": "Giá thu mua tham khảo Ri6 loại A tại ĐBSCL ở mức 82.000–85.000 đồng/kg",
+      "summary": "Bảng thu mua ngày 21/12 ghi Ri6 loại A ở mức 82.000–85.000 đồng/kg và Monthong Việt loại A ở mức 125.000–135.000 đồng/kg. Chưa có lượng giao dịch theo từng mức giá.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua ĐBSCL",
+          "asOf": "21/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Ri6 Việt A 82.000–85.000, B 67.000–70.000. Monthong Việt A 125.000–135.000, B 105.000–115.000.",
+          "sales": "Chưa có số lô đã chốt."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "21/12/2026",
+          "volume": "Chưa có số hàng mới và tồn cũ.",
+          "price": "Chưa xác minh giá chào và thực bán mới.",
+          "sales": "Chưa có số bán để đánh giá nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ tại chợ bán chậm và giá chốt hàng thường giảm, vựa có thể gom thận trọng hơn. Sức bán tăng cùng giá chốt ổn định sẽ hỗ trợ nhịp gom.",
+      "editorNote": "Giá tham khảo tại vườn hoặc điểm thu mua chưa gồm vận chuyển.",
+      "videoStatus": "Chiều 21/12: Feigua khớp shuiguoliere41; hồ sơ Douyin chưa trả danh sách đọc được. Chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "limits": "Bảng giá và ngày lập chỉ mục là 21/12, chưa rõ giờ đăng. Chưa xác minh số mới về thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Bảng thu mua ĐBSCL ngày 21/12",
+          "url": "https://nongsanhomnay.com/gia-sau-rieng/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-morning",
       "date": "2026-12-21",
