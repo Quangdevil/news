@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T14:01:52+07:00",
+  "updatedAt": "2026-12-21T19:59:09+07:00",
   "stories": [
+    {
+      "id": "2026-12-21-evening",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T19:59:09+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 21/12",
+      "headline": "Giá tham khảo sầu riêng tăng tại Vô Tích, Gia Hưng đi ngang",
+      "summary": "Ngày 21/12, mẫu giá bán buôn tại Vô Tích tăng 3,89% lên 31,67 NDT/kg. Tại Gia Hưng, Monthong Việt, Monthong Thái và Ri6 Việt giữ mức ngày 20/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Vô Tích",
+          "asOf": "21/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Sầu riêng 31,67 NDT/kg, chưa rõ giống, xuất xứ và hạng.",
+          "sales": "Chưa có giá chốt hoặc tỷ lệ bán."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "21/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70, chưa rõ hạng.",
+          "sales": "Giá tham khảo đi ngang, chưa rõ sức bán."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ giảm và giá chốt hàng Việt cùng hạng giữ được, vựa có thể duy trì nhịp gom. Nếu tồn tăng và hàng Thái cùng quy cách hạ giá, hàng Việt có thể chịu thêm áp lực thương lượng.",
+      "videoStatus": "Tối 21/12: Feigua khớp tên và ID shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hay ID 小宝哥/刘宝峰.",
+      "limits": "Ấn bản và chỉ mục ngày 21/12, chưa rõ giờ đăng. Chưa xác minh số chốt Giang Nam, Cao Bi Điếm, thu mua A/B sau bản chiều, thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Ấn bản giá chợ 21/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-21.html"
+        },
+        {
+          "label": "Nhật báo Cao Bi Điếm ngày 18/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-18&view=all"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-afternoon",
       "date": "2026-12-21",
