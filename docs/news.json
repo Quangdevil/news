@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:55:42+07:00",
+  "updatedAt": "2026-12-21T08:00:12+07:00",
   "stories": [
+    {
+      "id": "2026-12-21-morning",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:00:12+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 21/12",
+      "headline": "Giá thu mua Ri6 loại A nhích ở một số kho miền Tây",
+      "summary": "Khảo sát ngày 20/12 tại ĐBSCL ghi Ri6 loại A ở 84.000–86.000 đồng/kg, đầu trên tăng 1.000 đồng/kg so với ngày 19/12. Monthong loại A giữ khoảng 128.000–135.000 đồng/kg trong cùng khảo sát.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua tại kho ĐBSCL",
+          "asOf": "20/12/2026",
+          "volume": "Chưa rõ khối lượng gom.",
+          "price": "Đồng/kg: Ri6 Việt A 84.000–86.000, B 69.000–70.000. Monthong Việt A 128.000–135.000, B 108.000–110.000.",
+          "sales": "Chưa rõ lượng giao dịch theo mức giá."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "21/12/2026",
+          "volume": "Chưa có số mới về hàng mở và tồn cũ.",
+          "price": "Chưa xác nhận giá chào hoặc giá chốt mới.",
+          "sales": "Chưa rõ sức bán."
+        }
+      ],
+      "takeaway": "Nếu giá chốt cùng hạng giữ được và tồn cũ giảm, vựa có thể giữ nhịp gom. Nếu tồn tăng trong khi sức bán chậm, vựa có thể mua thận trọng hơn.",
+      "videoStatus": "Sáng 21/12: Feigua khớp shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Clip Cao Bi Điếm đề ngày 20/12, đăng 13:23 theo chỉ mục; chỉ đọc tiêu đề và metadata, chưa xác minh ID 小宝哥/刘宝峰.",
+      "limits": "Khảo sát giá 20/12 đăng 18:33 cùng ngày, lập chỉ mục 21/12. Chưa có số mới về thông quan, kiểm dịch hoặc cước.",
+      "sources": [
+        {
+          "label": "Khảo sát giá kho 20/12",
+          "url": "https://doanhnhan.congly.vn/sau-rieng-ri6-tang-gia-black-thorn-cham-155-000-dong-kg.html"
+        },
+        {
+          "label": "Clip Cao Bi Điếm 20/12",
+          "url": "https://www.douyin.com/video/7721252507633287770"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-evening",
       "date": "2026-12-20",
