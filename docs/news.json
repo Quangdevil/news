@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T07:55:48+07:00",
+  "updatedAt": "2026-12-22T14:02:45+07:00",
   "stories": [
+    {
+      "id": "2026-12-22-afternoon",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T14:02:45+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 22/12",
+      "headline": "Giá tham khảo tại Giang Nam nhích trong mẫu ngày 20/12",
+      "summary": "Mẫu sầu riêng nhập khẩu từ Việt Nam và Thái Lan tại Giang Nam ngày 20/12 lên 33,61 NDT/kg, từ 33,33 NDT/kg ngày 19/12. Chưa có tỷ lệ bán chốt phiên ngày 22/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "20/12/2026",
+          "volume": "Chưa có số tồn cuối phiên.",
+          "price": "Sầu riêng nhập khẩu Việt Nam và Thái Lan 33,61 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá chốt cùng hạng để đánh giá sức bán."
+        },
+        {
+          "market": "Tại vườn ĐBSCL",
+          "asOf": "22/12/2026",
+          "volume": "Chưa rõ lượng mua.",
+          "price": "Ri6 Việt hàng đẹp 64.000 đồng/kg, hàng xô 49.000 đồng/kg, giá tham khảo.",
+          "sales": "Chưa có lượng giao dịch theo mức giá."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ bán nhanh hơn và giá chốt Monthong Việt giữ được, vựa có thể giữ nhịp gom. Nếu tồn tăng, giá hàng thường có thể chịu thêm áp lực.",
+      "editorNote": "Mẫu tại vườn dùng nhóm hàng đẹp và hàng xô, chưa quy về loại A/B.",
+      "videoStatus": "Chiều 22/12: Feigua khớp shuiguoliere41. Bản chỉ mục hồ sơ gốc không có nội dung đọc được. Chưa xác minh video mới hay ID 小宝哥/刘宝峰.",
+      "limits": "Mẫu Giang Nam ngày 20/12 được thu thập 21/12. Bảng giá tại vườn và ngày thu thập là 22/12. Chưa rõ giờ đăng, số chốt Cao Bi Điếm, thông quan, kiểm dịch và cước.",
+      "sources": [
+        {
+          "label": "Chuỗi giá tham khảo Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Bảng tại vườn 22/12",
+          "url": "https://gianongsan.com/gia-sau-rieng/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-morning",
       "date": "2026-12-22",
