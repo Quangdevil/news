@@ -1,7 +1,54 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T19:59:09+07:00",
+  "updatedAt": "2026-12-22T07:55:48+07:00",
   "stories": [
+    {
+      "id": "2026-12-22-morning",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T07:55:48+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 22/12",
+      "headline": "Musang King Malaysia giữ giá tham khảo tại Gia Hưng",
+      "summary": "Mẫu bán buôn ngày 21/12 tại Gia Hưng ghi Musang King Malaysia ở 165 NDT/kg, ngang mẫu ngày 19/12. Chưa có số bán để đánh giá sức mua ở phân khúc này.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "21/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "Musang King D197 Malaysia 165 NDT/kg, chưa rõ hạng.",
+          "sales": "Giá tham khảo đi ngang, chưa rõ giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "22/12/2026",
+          "volume": "Chưa có số mới về lượng hàng mở và tồn.",
+          "price": "Chưa có giá chào hoặc giá thực bán mới.",
+          "sales": "Chưa đủ số liệu đánh giá nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ bán nhanh hơn và giá chốt Monthong Việt giữ được, vựa có thể duy trì nhịp gom. Tồn tăng cùng giá chốt giảm sẽ gây thêm áp lực lên thu mua.",
+      "videoStatus": "Sáng 22/12: Feigua khớp shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "limits": "Ấn bản và chỉ mục ngày 22/12, giá Gia Hưng mang ngày 21/12, chưa rõ giờ đăng. Chưa có giá thu mua A/B mới, số thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Ấn bản giá chợ 22/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-22.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-evening",
       "date": "2026-12-21",
