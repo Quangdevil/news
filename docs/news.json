@@ -8,28 +8,42 @@
       "publishedAt": "2026-12-22T07:55:48+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 22/12",
-      "headline": "Musang King Malaysia giữ giá tham khảo tại Gia Hưng",
-      "summary": "Mẫu bán buôn ngày 21/12 tại Gia Hưng ghi Musang King Malaysia ở 165 NDT/kg, ngang mẫu ngày 19/12. Chưa có số bán để đánh giá sức mua ở phân khúc này.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu giảm còn 51 container, hàng Thái mới dễ bán hơn",
+      "summary": "Phiên 22/12 mở 51 container, giảm 6 so với 21/12. Dự kiến bán 40–50%, hàng cũ vẫn khó bán.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "22/12/2026",
+          "volume": "51 container, gồm 36 Việt Nam và 15 Thái Lan. Thái Lan mở mới 6.",
+          "price": "NDT/thùng: Monthong Việt A3/9 kg có lô mới chào 400–420, thực bán 330–340 hàng thường, 350–360 hàng đẹp. Ri6 thực bán 220–240 (8–8,5 kg), 240–260 (9 kg). Monthong Thái A6/19 kg chào 800–850.",
+          "sales": "Hàng Thái mới dễ bán hơn, hàng cũ chậm. Dự kiến bán 40–50%."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "21/12/2026",
+          "volume": "57 container, gồm 40 Việt Nam và 17 Thái Lan. Thái Lan mở mới 5.",
+          "price": "Monthong Việt A3/9 kg chào quanh 360–380 NDT/thùng, thực bán 320–340 hàng thường, 350–360 hàng đẹp.",
+          "sales": "Đã bán khoảng 20% lúc ghi nhận, dự kiến 30–40%."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "22/12/2026",
+          "volume": "Chưa rõ điểm gom và khối lượng.",
+          "price": "Tham khảo, nghìn đồng/kg: Ri6 A 80–83, B 65–68. Monthong Việt A 12x, B 10x.",
+          "sales": "Giá B suy từ chênh lệch với A."
+        },
         {
           "market": "Gia Hưng",
           "asOf": "21/12/2026",
           "volume": "Chưa rõ hàng mở mới và tồn cũ.",
           "price": "Musang King D197 Malaysia 165 NDT/kg, chưa rõ hạng.",
           "sales": "Giá tham khảo đi ngang, chưa rõ giá chốt và tỷ lệ bán."
-        },
-        {
-          "market": "Giang Nam và Cao Bi Điếm",
-          "asOf": "22/12/2026",
-          "volume": "Chưa có số mới về lượng hàng mở và tồn.",
-          "price": "Chưa có giá chào hoặc giá thực bán mới.",
-          "sales": "Chưa đủ số liệu đánh giá nhịp hồi."
         }
       ],
-      "takeaway": "Nếu hàng cũ bán nhanh hơn và giá chốt Monthong Việt giữ được, vựa có thể duy trì nhịp gom. Tồn tăng cùng giá chốt giảm sẽ gây thêm áp lực lên thu mua.",
+      "takeaway": "Giá Monthong Việt hàng thường nhích ở đầu dưới, nhưng hàng cũ vẫn bán chậm. Cần số chốt phiên để đánh giá sức mua.",
       "videoStatus": "Sáng 22/12: Feigua khớp shuiguoliere41; hồ sơ gốc không có danh sách đọc được. Chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
-      "limits": "Ấn bản và chỉ mục ngày 22/12, giá Gia Hưng mang ngày 21/12, chưa rõ giờ đăng. Chưa có giá thu mua A/B mới, số thông quan, kiểm dịch hay cước.",
+      "limits": "Ấn bản và chỉ mục ngày 22/12, giá Gia Hưng mang ngày 21/12, chưa rõ giờ đăng. Chưa có giá thu mua A/B mới, số thông quan, kiểm dịch hay cước. Số Quảng Châu và giá thu mua 21–22/12 do người dùng cung cấp, chưa đối chiếu độc lập.",
       "sources": [
         {
           "label": "Ấn bản giá chợ 22/12",
@@ -47,7 +61,8 @@
           "label": "Đối chiếu chủ sạp",
           "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
         }
-      ]
+      ],
+      "editorNote": "Tỷ lệ bán cả ngày là dự kiến."
     },
     {
       "id": "2026-12-21-evening",
