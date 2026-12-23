@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T14:00:00+07:00",
+  "updatedAt": "2026-12-23T20:00:49+07:00",
   "stories": [
+    {
+      "id": "2026-12-23-evening",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T20:00:49+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 23/12",
+      "headline": "Cao Bi Điếm có 61 container sầu riêng đang bán",
+      "summary": "Phiên 22/12, Cao Bi Điếm ghi nhận 61 container đang bán, gồm cả hàng cũ, so với khoảng 55–58 container phiên 21/12. Tại Giang Nam, lượng đang bán là 51 container.",
+      "priceHeading": "Giá tham khảo và thực bán",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "22/12/2026",
+          "volume": "61 container đang bán, chưa tách hàng mới và cũ.",
+          "price": "Giá tham khảo hàng thường hạng 1: Monthong Việt 350–360 NDT/thùng 8 kg, Monthong Thái 450–500 NDT/thùng 9 kg.",
+          "sales": "Chưa có giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "22/12/2026",
+          "volume": "51 container đang bán, gồm hàng cũ.",
+          "price": "Monthong Việt thùng 9 kg thực bán 330–340 NDT/thùng hàng thường, 350–360 NDT/thùng hàng đẹp, báo cáo không ghi mã hạng.",
+          "sales": "Chưa có tỷ lệ bán chốt phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ tăng và giá chốt hàng thường giảm, các vựa Việt Nam có thể gom chậm lại. Giá chốt cùng hạng và tồn cuối phiên sẽ cho thấy sức mua có cải thiện hay không.",
+      "videoStatus": "Tối 23/12: Feigua khớp tên và ID shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "limits": "Số liệu phiên 22/12 và nhật báo cùng ngày, thu thập 23/12, chưa rõ giờ đăng. Chưa xác minh số chốt 23/12, giá thu mua A/B mới sau bản chiều hay cập nhật kiểm dịch và cước.",
+      "sources": [
+        {
+          "label": "Nhật báo chợ 22/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-22&view=all"
+        },
+        {
+          "label": "Nhật báo chợ 21/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-21&view=all"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-afternoon",
       "date": "2026-12-23",
