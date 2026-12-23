@@ -1,7 +1,54 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T07:58:03+07:00",
+  "updatedAt": "2026-12-23T14:00:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-23-afternoon",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:00:00+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 23/12",
+      "headline": "Giá Monthong loại A tại vườn Đắk Lắk đi ngang",
+      "summary": "Bảng giá tại vườn ngày 23/12 ghi Monthong Việt loại A ở mức 115.000–123.000 đồng/kg, với mức bình quân được báo là 119.000 đồng/kg, ngang ngày trước. Ri6 loại A tham khảo 74.000–80.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tại vườn Đắk Lắk",
+          "asOf": "23/12/2026",
+          "volume": "Chưa rõ lượng thu mua theo hạng.",
+          "price": "Đồng/kg: Monthong Việt A 115.000–123.000, B 93.500–99.500. Ri6 Việt A 74.000–80.000, B 58.000–63.000.",
+          "sales": "Khảo sát mô tả giao dịch cắt vườn ổn định, chưa công bố khối lượng."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "23/12/2026",
+          "volume": "Chưa có số mới về hàng mở và tồn.",
+          "price": "Chưa xác minh giá chào hay giá chốt mới.",
+          "sales": "Chưa có tỷ lệ bán mới để đánh giá sức mua."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ tại chợ giảm và giá chốt cùng hạng giữ được, vựa có thể giữ nhịp gom. Nếu hàng bán chậm kéo dài, hàng thường có thể chịu thêm áp lực giá.",
+      "videoStatus": "Chiều 23/12: Feigua khớp shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hoặc ID của 小宝哥/刘宝峰.",
+      "limits": "Bảng giá và ngày lập chỉ mục là 23/12, chưa rõ giờ đăng. Chưa xác minh số mới về mùa vụ, thông quan, kiểm dịch hoặc cước.",
+      "sources": [
+        {
+          "label": "Bảng giá tại vườn Đắk Lắk 23/12",
+          "url": "https://giasaurienghomnay.com/gia-sau-rieng-dak-lak"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-morning",
       "date": "2026-12-23",
