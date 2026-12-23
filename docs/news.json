@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:57:05+07:00",
+  "updatedAt": "2026-12-23T07:58:03+07:00",
   "stories": [
+    {
+      "id": "2026-12-23-morning",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:58:03+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 23/12",
+      "headline": "Giá tham khảo tại Giang Nam nhích lên 35,56 NDT/kg",
+      "summary": "Mẫu bán buôn sầu riêng nhập khẩu tại Giang Nam ngày 22/12 tăng 0,78% so với ngày 21/12. Các mẫu Monthong Việt, Monthong Thái và Ri6 Việt tại Gia Hưng đi ngang.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "22/12/2026",
+          "volume": "Chưa có lượng tồn cuối phiên.",
+          "price": "Sầu riêng nhập từ Việt Nam và Thái Lan 35,56 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá chốt hoặc tỷ lệ bán cả ngày."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "22/12/2026",
+          "volume": "Chưa rõ hàng mở mới và tồn cũ.",
+          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70, chưa rõ hạng.",
+          "sales": "Giá tham khảo đi ngang, chưa rõ lượng bán."
+        }
+      ],
+      "takeaway": "Nếu tồn cuối phiên giảm và giá chốt Monthong Việt cùng hạng giữ được, vựa có thể duy trì nhịp gom. Nếu chợ bán chậm và hàng cũ dồn, giá hàng thường có thể chịu thêm áp lực.",
+      "editorNote": "Mẫu giá Giang Nam gộp hai xuất xứ nên chưa cho thấy bên nào bán tốt hơn.",
+      "videoStatus": "Sáng 23/12: Feigua khớp tên và ID shuiguoliere41; hồ sơ Douyin không trả danh sách đọc được. Chưa xác minh video mới hay ID 小宝哥/刘宝峰.",
+      "limits": "Ấn bản và chỉ mục ngày 23/12; số liệu chợ ngày 22/12. Giờ thu thập nội bộ 00:17 giờ Trung Quốc, chưa rõ giờ đăng. Chưa xác minh giá thu mua A/B ngày 23/12, thông quan, kiểm dịch hay cước.",
+      "sources": [
+        {
+          "label": "Ấn bản giá chợ 23/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-23.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-evening",
       "date": "2026-12-22",
