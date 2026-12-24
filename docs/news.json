@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:56:27+07:00",
+  "updatedAt": "2026-12-24T20:04:34+07:00",
   "stories": [
+    {
+      "id": "2026-12-24-evening",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T20:04:34+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 24/12",
+      "headline": "Giá tham khảo tại Giang Nam nhích lên 36,11 NDT/kg",
+      "summary": "Mẫu giá bán buôn sầu riêng nhập khẩu tại Giang Nam ngày 23/12 lên 36,11 NDT/kg. Mẫu gộp hàng Việt Nam và Thái Lan, chưa tách giống hoặc phẩm cấp.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "23/12/2026",
+          "volume": "Chưa rõ lượng mở mới và tồn cuối phiên.",
+          "price": "36,11 NDT/kg, tăng so với 22/12.",
+          "sales": "Chưa có tỷ lệ bán cùng mẫu để đánh giá nhịp hồi."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "24/12/2026",
+          "volume": "Chưa cập nhật lượng hàng mới và hàng cũ.",
+          "price": "—",
+          "sales": "Chưa rõ sức bán và giá chốt cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá chốt cùng quy cách giữ được và tồn cũ giảm, vựa có thể duy trì nhịp gom. Nếu hàng bán chậm, giá thu mua vẫn có thể chịu áp lực.",
+      "editorNote": "Chỉ số giá gộp hai xuất xứ nên chưa cho thấy hàng bên nào bán tốt hơn.",
+      "limits": "Mẫu Giang Nam mang ngày 23/12, chỉ mục thu thập 24/12, chưa rõ giờ đăng; thiếu cập nhật thu mua, kiểm dịch và logistics sau bản chiều.",
+      "videoStatus": "Chưa xác minh video mới của shuiguoliere41. Clip Cao Bi Điếm 20/12 chỉ xác nhận được tiêu đề và giờ từ chỉ mục, chưa xác minh chủ tài khoản.",
+      "sources": [
+        {
+          "label": "Chuỗi giá Giang Nam",
+          "url": "https://www.xiaoju365.net/topics/durian.html"
+        },
+        {
+          "label": "Clip Cao Bi Điếm 20/12",
+          "url": "https://www.douyin.com/video/7721252507633287770"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-afternoon",
       "date": "2026-12-24",
