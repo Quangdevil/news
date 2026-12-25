@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T20:04:34+07:00",
+  "updatedAt": "2026-12-25T07:56:31+07:00",
   "stories": [
+    {
+      "id": "2026-12-25-morning",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T07:56:31+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 25/12",
+      "headline": "Giang Nam còn 38 container sầu riêng đang bán",
+      "summary": "Phiên 24/12, Giang Nam ghi nhận 38 container đang bán, thấp hơn khoảng 40–60 container của phiên trước. Cao Bi Điếm ghi nhận 55–58 container, so với 59 phiên trước.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "24/12/2026",
+          "volume": "38 container, gồm hàng cũ.",
+          "price": "NDT/thùng: Monthong Việt A3 thùng 8,5–9 kg 300–370. Monthong Thái A6 thùng 18–19 kg 720–830. Ri6 Việt A3 thùng 9 kg 250–270.",
+          "sales": "Chưa rõ giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "24/12/2026",
+          "volume": "55–58 container, gồm hàng cũ.",
+          "price": "NDT/thùng: Monthong Việt hạng 1 thường thùng 8 kg 350–360. Monthong Thái hạng 1 thùng 9 kg 450–500.",
+          "sales": "Chưa có số bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá chốt cùng hạng giữ được và tồn cũ giảm, vựa có thể giữ nhịp gom.",
+      "editorNote": "Lượng đang bán giảm, nhưng chưa có số tách hàng mới và hàng cũ để đánh giá sức mua.",
+      "limits": "Nhật báo phiên 24/12, thu thập 25/12, chưa rõ giờ đăng. Chưa xác minh số mới về thông quan, kiểm dịch và cước.",
+      "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID Douyin của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Nhật báo phiên 24/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-24&view=all"
+        },
+        {
+          "label": "Nhật báo phiên 23/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-23&view=all"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-evening",
       "date": "2026-12-24",
