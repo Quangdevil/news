@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:57:54+07:00",
+  "updatedAt": "2026-12-25T20:03:01+07:00",
   "stories": [
+    {
+      "id": "2026-12-25-evening",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T20:03:01+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 25/12",
+      "headline": "Xuất khẩu sầu riêng Việt Nam vượt 4,3 tỷ USD sau 11 tháng",
+      "summary": "Kim ngạch xuất khẩu sầu riêng Việt Nam đến hết tháng 11/2026 vượt 4,3 tỷ USD, tăng gần 20% cùng kỳ. Dự báo cả năm đạt 4,7 tỷ USD.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "25/12/2026",
+          "volume": "Chưa có số mở mới và tồn cuối phiên bổ sung.",
+          "price": "—",
+          "sales": "Chưa có tỷ lệ bán chốt phiên."
+        },
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "25/12/2026",
+          "volume": "Chưa cập nhật hàng mới và hàng cũ.",
+          "price": "—",
+          "sales": "Chưa rõ giá chốt và nhịp bán."
+        }
+      ],
+      "takeaway": "Nếu hàng Việt bán chậm thêm ở chợ đầu mối, vựa có thể giảm nhịp gom dù kim ngạch lũy kế tăng.",
+      "editorNote": "Kim ngạch lũy kế tính cho mọi thị trường xuất khẩu của Việt Nam.",
+      "limits": "Số lũy kế đến hết tháng 11, bài đăng 24/12 và chỉ mục thu thập 25/12. Chưa có số mới về kiểm dịch, thông quan, cước và thu mua sau bản chiều.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới có nội dung đọc được hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Kim ngạch và dự báo xuất khẩu",
+          "url": "https://www.freshplaza.com/north-america/article/9905503/vietnam-s-durian-exports-forecast-to-hit-us-4-7-billion-in-2026/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-afternoon",
       "date": "2026-12-25",
