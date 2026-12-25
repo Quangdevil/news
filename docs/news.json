@@ -1,7 +1,62 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T07:56:31+07:00",
+  "updatedAt": "2026-12-25T13:57:54+07:00",
   "stories": [
+    {
+      "id": "2026-12-25-afternoon",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:57:54+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 25/12",
+      "headline": "Giá Monthong Việt và Thái đi ngang trong mẫu Gia Hưng",
+      "summary": "Ngày 25/12 tại Gia Hưng, Monthong Việt và Thái giữ mức giá tham khảo của ngày trước. Tại ĐBSCL, báo giá thu mua Monthong Việt loại A ở mức 116.000–123.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "25/12/2026",
+          "volume": "Chưa rõ hàng mở mới và hàng cũ.",
+          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70. Chưa rõ hạng.",
+          "sales": "Chưa rõ giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Điểm thu mua ĐBSCL",
+          "asOf": "25/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg: Monthong Việt B 97.000–106.000. Ri6 Việt A 83.000–85.000, B 68.000–69.000.",
+          "sales": "Chưa có khối lượng mua theo giá."
+        }
+      ],
+      "takeaway": "Nếu giá chốt giữ được cùng quy cách và tồn cũ giảm, vựa có thể duy trì nhịp gom.",
+      "limits": "Ngày dữ liệu và lập chỉ mục 25/12. Chưa có số mới Giang Nam, Cao Bi Điếm, kiểm dịch hoặc cước.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới hoặc ID Douyin của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Ấn bản giá 25/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-25.html"
+        },
+        {
+          "label": "Bảng giá thu mua 25/12",
+          "url": "https://nongsanhomnay.com/gia-sau-rieng/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-morning",
       "date": "2026-12-25",
