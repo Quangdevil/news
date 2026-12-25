@@ -8,27 +8,27 @@
       "publishedAt": "2026-12-25T13:57:54+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 25/12",
-      "headline": "Giá Monthong Việt và Thái đi ngang trong mẫu Gia Hưng",
-      "summary": "Ngày 25/12 tại Gia Hưng, Monthong Việt và Thái giữ mức giá tham khảo của ngày trước. Tại ĐBSCL, báo giá thu mua Monthong Việt loại A ở mức 116.000–123.000 đồng/kg.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Monthong Thái bán nhanh, hàng Việt chậm tại Quảng Châu",
+      "summary": "Phiên 25/12, Quảng Châu ghi nhận tổng 46 container mở bán. Tại thời điểm ghi nhận, hàng Thái đã bán khoảng 80%, hàng Việt khoảng 20–30%.",
+      "priceHeading": "Giá bán",
       "rows": [
         {
-          "market": "Gia Hưng",
+          "market": "Quảng Châu",
           "asOf": "25/12/2026",
-          "volume": "Chưa rõ hàng mở mới và hàng cũ.",
-          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70. Chưa rõ hạng.",
-          "sales": "Chưa rõ giá chốt và tỷ lệ bán."
+          "volume": "Thái Lan 8 container, trong đó 7 mở mới. Việt Nam 33 container.",
+          "price": "Monthong Thái thực bán 22–23 NDT/斤, chưa rõ hạng. Monthong Việt mới A3/9 kg chào khoảng 400 NDT/thùng. Ri6 Việt 8,5 kg thực bán 230–240 NDT/thùng, thùng 9 kg 250–260 NDT/thùng, chưa rõ hạng.",
+          "sales": "Dự kiến bán khoảng 40% toàn phiên."
         },
         {
           "market": "Điểm thu mua ĐBSCL",
           "asOf": "25/12/2026",
           "volume": "Chưa rõ lượng gom.",
-          "price": "Đồng/kg: Monthong Việt B 97.000–106.000. Ri6 Việt A 83.000–85.000, B 68.000–69.000.",
+          "price": "Thu mua tham khảo, đồng/kg: Monthong Việt A 116.000–123.000, B 97.000–106.000. Ri6 Việt A 83.000–85.000, B 68.000–69.000.",
           "sales": "Chưa có khối lượng mua theo giá."
         }
       ],
-      "takeaway": "Nếu giá chốt giữ được cùng quy cách và tồn cũ giảm, vựa có thể duy trì nhịp gom.",
-      "limits": "Ngày dữ liệu và lập chỉ mục 25/12. Chưa có số mới Giang Nam, Cao Bi Điếm, kiểm dịch hoặc cước.",
+      "takeaway": "Hàng Thái bán nhanh, trong khi sức mua hàng Việt còn yếu.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa có nguồn công khai đối chiếu. Báo giá thu mua ĐBSCL từ bảng tham khảo ngày 25/12.",
       "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới hoặc ID Douyin của 小宝哥/刘宝峰.",
       "sources": [
         {
@@ -55,7 +55,8 @@
           "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
           "url": "https://www.sunhola.cn/newsd-108971.html"
         }
-      ]
+      ],
+      "editorNote": "Hai nhóm xuất xứ được liệt kê cộng 41 container, còn 5 container chưa rõ xuất xứ."
     },
     {
       "id": "2026-12-25-morning",
