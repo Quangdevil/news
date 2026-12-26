@@ -8,34 +8,27 @@
       "publishedAt": "2026-12-26T13:55:14+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 26/12",
-      "headline": "Cao Bi Điếm còn 51 container sầu riêng đang bán",
-      "summary": "Phiên 25/12 ghi nhận 51 container đang bán tại Cao Bi Điếm, so với 55–58 ở phiên trước. Gia Hưng ghi nhận 70–76 container, so với 53 phiên trước.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Monthong Thái nhích giá, hàng Việt vẫn bán chậm tại Quảng Châu",
+      "summary": "Phiên 26/12, Quảng Châu ghi nhận 38 container mở bán, gồm 6 Thái Lan và 32 Việt Nam. Hàng Thái đã bán khoảng 80% tại thời điểm ghi nhận, hàng Việt khoảng 20–30%.",
+      "priceHeading": "Giá bán và thu mua",
       "rows": [
         {
-          "market": "Cao Bi Điếm",
-          "asOf": "25/12/2026",
-          "volume": "51 container đang bán, gồm hàng cũ.",
-          "price": "Chưa cập nhật giá cùng quy cách.",
-          "sales": "Chưa rõ tỷ lệ bán."
-        },
-        {
-          "market": "Gia Hưng",
-          "asOf": "25/12/2026",
-          "volume": "70–76 container đang bán, gồm hàng cũ.",
-          "price": "—",
-          "sales": "Chưa rõ tỷ lệ bán."
-        },
-        {
           "market": "Quảng Châu",
-          "asOf": "25/12/2026",
-          "volume": "Nhật báo ghi 46 container đang bán.",
-          "price": "Monthong Việt mới A3/9 kg chào khoảng 400 NDT/thùng.",
-          "sales": "Chưa có tỷ lệ bán cuối phiên."
+          "asOf": "26/12/2026",
+          "volume": "Thái Lan mở mới 5 container. Chưa rõ số Việt Nam mở mới.",
+          "price": "Monthong Thái thực bán 23–23,5 NDT/斤, chưa rõ hạng. Ri6 Việt thực bán 230–240 NDT/thùng 8,5 kg và 250–260 NDT/thùng 9 kg, chưa rõ hạng.",
+          "sales": "Dự kiến toàn phiên bán khoảng 40%."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "26/12/2026",
+          "volume": "Chưa rõ điểm gom.",
+          "price": "Tham khảo, đồng/kg: Ri6 A 83.000, B 68.000. Monthong Việt A 114.000, B 94.000.",
+          "sales": "Giá B tính từ mức trừ theo hạng."
         }
       ],
-      "takeaway": "Nếu tồn cũ giảm và giá chốt cùng hạng giữ được, vựa có thể giữ nhịp gom. Lượng đang bán giảm cần được đối chiếu với số mở mới.",
-      "limits": "Nhật báo phiên 25/12 được lập chỉ mục 26/12, chưa rõ giờ đăng. Không rõ nguồn gốc độc lập của số Quảng Châu. Thiếu số mới về thu mua, kiểm dịch và logistics.",
+      "takeaway": "Nếu hàng Việt tiếp tục bán chậm và tồn tăng, vựa có thể giảm nhịp gom.",
+      "limits": "Nhật báo phiên 25/12 được lập chỉ mục 26/12, chưa rõ giờ đăng. Không rõ nguồn gốc độc lập của số Quảng Châu. Thiếu số mới về thu mua, kiểm dịch và logistics. Số phiên Quảng Châu và thu mua 26/12 do người dùng cung cấp.",
       "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID của 小宝哥/刘宝峰.",
       "sources": [
         {
