@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:55:14+07:00",
+  "updatedAt": "2026-12-26T19:58:04+07:00",
   "stories": [
+    {
+      "id": "2026-12-26-evening",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T19:58:04+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 26/12",
+      "headline": "Hàng Thái tăng trong mẫu sầu riêng qua cửa khẩu đường bộ",
+      "summary": "Mẫu đường bộ ngày 25/12 ghi 116 container, ngang ngày 24/12. Hàng Thái tăng từ 45 lên 48 container, hàng Việt giảm từ 71 xuống 68.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "26/12/2026",
+          "volume": "Chưa rõ số mở mới và tồn cũ.",
+          "price": "NDT/kg: Monthong Thái 57,80, Monthong Việt 50,70, Ri6 Việt 34,70. Chưa rõ hạng.",
+          "sales": "Giá tham khảo đi ngang, chưa có tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "26/12/2026",
+          "volume": "Chưa có số tồn cuối phiên bổ sung.",
+          "price": "Chưa có giá chốt mới.",
+          "sales": "Chưa rõ nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu hàng Thái tiếp tục tăng trong mẫu cửa khẩu và hàng Việt bán chậm tại chợ, vựa Việt Nam có thể gom thận trọng hơn.",
+      "editorNote": "Số qua cửa khẩu thuộc mẫu đường bộ và chưa phản ánh lượng về chợ.",
+      "limits": "Ấn bản và chỉ mục 26/12, số đường bộ ngày 24–25/12. Chưa rõ giờ đăng và chưa có đối chiếu hải quan, kiểm dịch, cước.",
+      "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hay ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Ấn bản thị trường và đường bộ 26/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-afternoon",
       "date": "2026-12-26",
