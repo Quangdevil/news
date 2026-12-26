@@ -1,7 +1,69 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T08:03:24+07:00",
+  "updatedAt": "2026-12-26T13:55:14+07:00",
   "stories": [
+    {
+      "id": "2026-12-26-afternoon",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T13:55:14+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 26/12",
+      "headline": "Cao Bi Điếm còn 51 container sầu riêng đang bán",
+      "summary": "Phiên 25/12 ghi nhận 51 container đang bán tại Cao Bi Điếm, so với 55–58 ở phiên trước. Gia Hưng ghi nhận 70–76 container, so với 53 phiên trước.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "25/12/2026",
+          "volume": "51 container đang bán, gồm hàng cũ.",
+          "price": "Chưa cập nhật giá cùng quy cách.",
+          "sales": "Chưa rõ tỷ lệ bán."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "25/12/2026",
+          "volume": "70–76 container đang bán, gồm hàng cũ.",
+          "price": "—",
+          "sales": "Chưa rõ tỷ lệ bán."
+        },
+        {
+          "market": "Quảng Châu",
+          "asOf": "25/12/2026",
+          "volume": "Nhật báo ghi 46 container đang bán.",
+          "price": "Monthong Việt mới A3/9 kg chào khoảng 400 NDT/thùng.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ giảm và giá chốt cùng hạng giữ được, vựa có thể giữ nhịp gom. Lượng đang bán giảm cần được đối chiếu với số mở mới.",
+      "limits": "Nhật báo phiên 25/12 được lập chỉ mục 26/12, chưa rõ giờ đăng. Không rõ nguồn gốc độc lập của số Quảng Châu. Thiếu số mới về thu mua, kiểm dịch và logistics.",
+      "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Nhật báo 25/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-25&view=market"
+        },
+        {
+          "label": "Nhật báo 24/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-24&view=all"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-morning",
       "date": "2026-12-26",
