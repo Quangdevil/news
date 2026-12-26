@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:03:01+07:00",
+  "updatedAt": "2026-12-26T08:03:24+07:00",
   "stories": [
+    {
+      "id": "2026-12-26-morning",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T08:03:24+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 26/12",
+      "headline": "Monthong loại A tại Đắk Lắk giảm nhẹ trong bảng giá tham khảo",
+      "summary": "Ngày 26/12, giá thu mua tham khảo Monthong Việt loại A tại vườn ở Đắk Lắk dao động 114.500–122.500 đồng/kg. Mức bình quân được báo là 118.500 đồng/kg, giảm 500 đồng/kg so với ngày trước.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tại vườn Đắk Lắk",
+          "asOf": "26/12/2026",
+          "volume": "Chưa có lượng thu mua theo hạng.",
+          "price": "Đồng/kg: Monthong Việt B 93.000–99.000. Ri6 Việt A 73.500–79.500, B 57.500–62.500.",
+          "sales": "Chưa rõ giá chốt và khối lượng giao dịch."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "26/12/2026",
+          "volume": "Chưa cập nhật hàng mới và hàng cũ.",
+          "price": "—",
+          "sales": "Chưa có tỷ lệ bán và tồn cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu giá chốt tại chợ đầu mối yếu đi và tồn cũ tăng, vựa có thể giảm nhịp gom. Tín hiệu hồi cần có giá chốt cùng hạng và tồn giảm.",
+      "limits": "Bảng Đắk Lắk mang ngày 26/12, được thu thập cùng ngày, chưa rõ giờ đăng. Chưa có cập nhật đủ rõ về kiểm dịch, cước và thông quan.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video gốc mới hoặc ID Douyin của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Giá tại vườn Đắk Lắk",
+          "url": "https://giasaurienghomnay.com/gia-sau-rieng-dak-lak"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-evening",
       "date": "2026-12-25",
