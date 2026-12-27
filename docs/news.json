@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:02:33+07:00",
+  "updatedAt": "2026-12-27T13:58:34+07:00",
   "stories": [
+    {
+      "id": "2026-12-27-afternoon",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T13:58:34+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 27/12",
+      "headline": "Giá tham khảo sầu riêng tại Vô Tích nhích lên 27,65 NDT/kg",
+      "summary": "Mẫu giá bán buôn tại chợ Tích Trừng, Vô Tích, ghi 27,65 NDT/kg ngày 27/12, so với 26,67 NDT/kg ngày 26/12. Mẫu chưa ghi giống, hạng và xuất xứ.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tích Trừng, Vô Tích",
+          "asOf": "27/12/2026",
+          "volume": "Chưa rõ lượng hàng mới và hàng cũ.",
+          "price": "Sầu riêng 27,65 NDT/kg, chưa rõ giống, xuất xứ và hạng.",
+          "sales": "Chưa có giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "27/12/2026",
+          "volume": "Chưa có số tồn mới.",
+          "price": "Chưa có giá chốt bổ sung.",
+          "sales": "Chưa rõ nhịp hồi."
+        }
+      ],
+      "takeaway": "Tồn giảm và giá chốt Monthong Việt cùng hạng giữ được sẽ là tín hiệu rõ hơn để đánh giá nhịp gom.",
+      "editorNote": "Mẫu Vô Tích chưa tách xuất xứ nên chưa thể dùng để so sức bán của hàng Việt và Thái.",
+      "limits": "Dữ liệu và lập chỉ mục 27/12, chưa rõ giờ đăng. Chưa có cập nhật thu mua, kiểm dịch hoặc cước sau bản sáng.",
+      "videoStatus": "Chưa xác minh video gốc mới của shuiguoliere41 hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Ấn bản 27/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-27.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-morning",
       "date": "2026-12-27",
