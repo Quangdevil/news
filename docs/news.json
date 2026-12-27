@@ -8,27 +8,34 @@
       "publishedAt": "2026-12-27T08:02:33+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 27/12",
-      "headline": "Cao Bi Điếm ghi nhận 51–56 container sầu riêng đang bán",
-      "summary": "Phiên 26/12, Cao Bi Điếm ghi nhận 51–56 container đang bán, gồm hàng cũ. Monthong Việt hạng 1 thùng 8 kg có giá tham khảo 380–400 NDT/thùng hàng thường và 420–430 NDT/thùng hàng đẹp.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở bán 47 container, hàng Thái tăng",
+      "summary": "Phiên 27/12 có 14 container Thái và 33 container Việt mở bán. Tại thời điểm ghi nhận, hàng Thái bán khoảng 70–80%, hàng Việt 20–30%.",
+      "priceHeading": "Giá bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "27/12/2026",
+          "volume": "47 container mở bán, Thái Lan mở mới 12.",
+          "price": "Monthong Việt A3 chào 430 NDT/thùng 9 kg, 400 NDT/thùng 10 kg. Thực bán 350–380 NDT/thùng, chưa rõ quy cách. Monthong Thái thực bán phổ biến 23–23,5 NDT/斤 quả tịnh, chưa rõ hạng.",
+          "sales": "Dự kiến bán khoảng 40% toàn phiên."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "27/12/2026",
+          "volume": "Chưa rõ điểm gom.",
+          "price": "Tham khảo, đồng/kg: Ri6 A 83.000, B 68.000. Monthong Việt A 113.000, B 98.000.",
+          "sales": "Chưa rõ lượng thu mua."
+        },
         {
           "market": "Cao Bi Điếm",
           "asOf": "26/12/2026",
           "volume": "51–56 container đang bán, chưa tách mới và cũ.",
           "price": "Monthong Thái hạng 1 thùng 9 kg 450–500 NDT/thùng. Ri6 Việt hạng 1 thùng 7,5 kg 260–270 NDT/thùng.",
           "sales": "Chưa có giá chốt hoặc tỷ lệ bán."
-        },
-        {
-          "market": "Quảng Châu",
-          "asOf": "26/12/2026",
-          "volume": "Chưa có số tồn cuối phiên bổ sung.",
-          "price": "Giá chào Monthong Việt khác nhau giữa các mẫu.",
-          "sales": "Chưa có giá chốt Monthong Việt cùng quy cách."
         }
       ],
-      "takeaway": "Cần giá chốt cùng quy cách và lượng tồn cuối phiên để đánh giá sức mua trước khi suy ra nhịp gom tại Việt Nam.",
-      "limits": "Nhật báo ngày 26/12 được thu thập 27/12, chưa rõ giờ đăng. Chưa có cập nhật kiểm dịch, thông quan và cước.",
+      "takeaway": "Hàng Thái mở nhiều hơn, giá thực bán phổ biến giữ ổn định. Monthong Việt khó chốt từ 400 NDT/thùng.",
+      "limits": "Nhật báo ngày 26/12 được thu thập 27/12, chưa rõ giờ đăng. Chưa có cập nhật kiểm dịch, thông quan và cước. Số liệu Quảng Châu và giá thu mua 27/12 do người dùng cung cấp.",
       "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới hoặc ID Douyin 小宝哥/刘宝峰.",
       "sources": [
         {
