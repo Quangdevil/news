@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:58:03+07:00",
+  "updatedAt": "2026-12-28T20:04:30+07:00",
   "stories": [
+    {
+      "id": "2026-12-28-evening",
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T20:04:30+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 28/12",
+      "headline": "Báo giá thu mua Monthong loại A trải từ 112.000 đến 128.000 đồng/kg",
+      "summary": "Mẫu thu mua tại Việt Nam ngày 28/12 ghi Monthong loại A 112.000–128.000 đồng/kg. Ri6 loại A được báo 79.000–85.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "28/12/2026",
+          "volume": "Chưa rõ lượng gom và điểm mua cụ thể.",
+          "price": "Giá tham khảo, đồng/kg: Monthong Việt B 92.000–107.000, Ri6 Việt B 64.000–70.000.",
+          "sales": "Chưa có giá chốt theo lô."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "28/12/2026",
+          "volume": "Chưa có số tồn cuối phiên bổ sung.",
+          "price": "Chưa có giá chốt bổ sung.",
+          "sales": "Chưa rõ tỷ lệ bán chốt phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng Việt bán chậm kéo dài và tồn cũ tăng, vựa có thể giảm nhịp gom. Giá chốt cùng hạng và tồn cuối phiên sẽ cho thấy sức mua có cải thiện hay không.",
+      "editorNote": "Các khoảng giá thu mua chưa kèm khối lượng giao dịch nên chưa cho thấy giá thực nhận.",
+      "limits": "Báo giá nguồn ngày 28/12, chỉ mục thu thập 28/12, chưa rõ giờ đăng; chưa có số mới đủ rõ về mùa vụ, thông quan, kiểm dịch và cước.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video gốc mới hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Nhật báo giá thu mua 28/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php"
+        },
+        {
+          "label": "Ấn bản thị trường 28/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-28.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-afternoon",
       "date": "2026-12-28",
