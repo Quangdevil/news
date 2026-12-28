@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:04:34+07:00",
+  "updatedAt": "2026-12-28T07:58:51+07:00",
   "stories": [
+    {
+      "id": "2026-12-28-morning",
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T07:58:51+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 28/12",
+      "headline": "Cao Bi Điếm có 52 container sầu riêng đang bán",
+      "summary": "Phiên 27/12 ghi nhận 52 container đang bán tại Cao Bi Điếm, nằm trong khoảng 51–56 của phiên trước. Gia Hưng có 78–85 container, gồm cả hàng cũ.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "27/12/2026",
+          "volume": "52 container đang bán, chưa tách mới và cũ.",
+          "price": "NDT/thùng: Monthong Việt 380–430, Monthong Thái thùng lớn 830–880, Ri6 Việt 210–250. Chưa rõ trọng lượng và hạng.",
+          "sales": "Chưa có giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "27/12/2026",
+          "volume": "78–85 container đang bán, gồm hàng cũ.",
+          "price": "—",
+          "sales": "Chưa có số bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu tồn cũ giảm và giá chốt Monthong Việt cùng quy cách giữ được, vựa có thể duy trì nhịp gom.",
+      "editorNote": "Khoảng lượng hàng tại Gia Hưng phản ánh hai ghi nhận khác nhau.",
+      "limits": "Phiên 27/12, chỉ mục 28/12, chưa rõ giờ đăng. Số Giang Nam trùng ghi nhận trước, chưa xác nhận nguồn gốc độc lập. Chưa xác minh cập nhật thông quan, kiểm dịch, cước và thu mua A/B cùng quy cách.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới hoặc tài khoản Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Nhật báo phiên 27/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-27&view=all"
+        },
+        {
+          "label": "Nhật báo phiên 26/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-26&view=market"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-evening",
       "date": "2026-12-27",
