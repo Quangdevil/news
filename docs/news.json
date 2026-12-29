@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:57:51+07:00",
+  "updatedAt": "2026-12-29T19:56:33+07:00",
   "stories": [
+    {
+      "id": "2026-12-29-evening",
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T19:56:33+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 29/12",
+      "headline": "Hàng Thái tăng, hàng Việt giảm trong mẫu qua cửa khẩu",
+      "summary": "Mẫu đường bộ ngày 27/12 ghi 106 container sầu riêng rời cửa khẩu, giảm 15 so với ngày 26/12. Hàng Thái tăng từ 62 lên 68 container, hàng Việt giảm từ 59 xuống 38.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nông Hối, Quảng Châu",
+          "asOf": "29/12/2026",
+          "volume": "Chưa tách hàng mới và hàng cũ.",
+          "price": "Chỉ số bán buôn: sầu riêng Thái 40,28 NDT/kg, hàng Việt 34,44 NDT/kg, chưa tách giống và hạng.",
+          "sales": "Chưa có giá chốt theo lô và tỷ lệ bán."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "29/12/2026",
+          "volume": "Chưa có số tồn cuối phiên mới.",
+          "price": "—",
+          "sales": "Chưa rõ sức bán phiên mới."
+        }
+      ],
+      "takeaway": "Nếu thêm hàng Thái về chợ và giá chốt hàng Việt cùng hạng yếu đi, vựa có thể gom thận trọng hơn.",
+      "editorNote": "Mẫu rời cửa khẩu chưa cho biết lượng về từng chợ.",
+      "limits": "Mẫu đường bộ 27/12, chỉ mục 29/12. Chỉ số chợ ghi 29/12, thu thập cùng ngày, chưa rõ giờ đăng. Chưa có số mới về thu mua A/B, kiểm dịch hoặc cước.",
+      "videoStatus": "Chưa xác minh video gốc mới của shuiguoliere41 hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Mẫu đường bộ",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Chỉ số chợ Giang Nông Hối",
+          "url": "https://jnhmarket.cn/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-afternoon",
       "date": "2026-12-29",
