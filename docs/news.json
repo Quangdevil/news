@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-29T19:56:33+07:00",
       "label": "Tối",
       "tag": "THỊ TRƯỜNG · 29/12",
-      "headline": "Hàng Thái tăng, hàng Việt giảm trong mẫu qua cửa khẩu",
-      "summary": "Mẫu đường bộ ngày 27/12 ghi 106 container sầu riêng rời cửa khẩu, giảm 15 so với ngày 26/12. Hàng Thái tăng từ 62 lên 68 container, hàng Việt giảm từ 59 xuống 38.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở bán 51 container, Monthong Việt nhích giá thực bán",
+      "summary": "Phiên 29/12 có 16 container Thái và 35 container Việt mở bán. Tại thời điểm ghi nhận, hàng Thái bán 40–50%, hàng Việt khoảng 20%.",
+      "priceHeading": "Giá bán",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "29/12/2026",
+          "volume": "51 container mở bán, trong đó hàng Thái mở mới 8.",
+          "price": "Monthong Việt A3 thùng 9 kg chào 400–420 NDT/thùng, thực bán 360–380 NDT/thùng chưa rõ quy cách. Monthong Thái A6 thùng 18–19 kg chào 800–870 NDT/thùng, thực bán phổ biến 22,5–23,5 NDT/斤 quả tịnh, chưa rõ hạng.",
+          "sales": "Ri6 bán chậm, toàn phiên dự kiến bán khoảng 40%."
+        },
         {
           "market": "Giang Nông Hối, Quảng Châu",
           "asOf": "29/12/2026",
@@ -20,16 +27,15 @@
           "sales": "Chưa có giá chốt theo lô và tỷ lệ bán."
         },
         {
-          "market": "Giang Nam và Cao Bi Điếm",
+          "market": "Thu mua Việt Nam",
           "asOf": "29/12/2026",
-          "volume": "Chưa có số tồn cuối phiên mới.",
-          "price": "—",
-          "sales": "Chưa rõ sức bán phiên mới."
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Gần như ngày trước, chưa có mức A/B cụ thể.",
+          "sales": "—"
         }
       ],
-      "takeaway": "Nếu thêm hàng Thái về chợ và giá chốt hàng Việt cùng hạng yếu đi, vựa có thể gom thận trọng hơn.",
-      "editorNote": "Mẫu rời cửa khẩu chưa cho biết lượng về từng chợ.",
-      "limits": "Mẫu đường bộ 27/12, chỉ mục 29/12. Chỉ số chợ ghi 29/12, thu thập cùng ngày, chưa rõ giờ đăng. Chưa có số mới về thu mua A/B, kiểm dịch hoặc cước.",
+      "takeaway": "Monthong Việt bán khá hơn, Ri6 vẫn chậm. Nếu tồn cũ tăng, vựa có thể giữ nhịp gom thận trọng.",
+      "limits": "Mẫu đường bộ 27/12, chỉ mục 29/12. Chỉ số chợ ghi 29/12, thu thập cùng ngày, chưa rõ giờ đăng. Chưa có số mới về thu mua A/B, kiểm dịch hoặc cước. Số phiên Quảng Châu và nhận xét thu mua do người dùng cung cấp.",
       "videoStatus": "Chưa xác minh video gốc mới của shuiguoliere41 hoặc ID Douyin 小宝哥/刘宝峰.",
       "sources": [
         {
