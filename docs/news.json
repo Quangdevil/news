@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:56:33+07:00",
+  "updatedAt": "2026-12-30T08:00:45+07:00",
   "stories": [
+    {
+      "id": "2026-12-30-morning",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T08:00:45+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 30/12",
+      "headline": "Cao Bi Điếm có 51–53 container sầu riêng đang bán",
+      "summary": "Phiên 29/12, Cao Bi Điếm ghi nhận 51–53 container đang bán, cao hơn khoảng 45–50 của phiên trước. Hai ghi nhận lần lượt gồm 14 mới và 37 cũ, hoặc 22 mới và 31 cũ.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Cao Bi Điếm",
+          "asOf": "29/12/2026",
+          "volume": "51–53 container, gồm hàng cũ.",
+          "price": "Monthong Việt thùng 9 kg 360–420 NDT/thùng. Monthong Thái thùng 18–19 kg 830–880 NDT/thùng. Chưa rõ hạng.",
+          "sales": "Chưa có giá chốt và tỷ lệ bán."
+        },
+        {
+          "market": "Gia Hưng",
+          "asOf": "29/12/2026",
+          "volume": "83 container đang bán, chưa tách mới/cũ.",
+          "price": "Monthong Việt loại B thùng 8 kg tham khảo 270 NDT/thùng.",
+          "sales": "Chưa có tồn cuối phiên và sức bán."
+        }
+      ],
+      "takeaway": "Nếu hàng cũ bán chậm và giá chốt cùng quy cách yếu đi, vựa có thể gom thận trọng hơn.",
+      "limits": "Phiên 29/12, chỉ mục thu thập 30/12, chưa rõ giờ đăng. Chưa có cập nhật thu mua A/B, mùa vụ, kiểm dịch và cước.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video mới hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Nhật báo phiên 29/12",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2026-12-29&view=market"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-evening",
       "date": "2026-12-29",
