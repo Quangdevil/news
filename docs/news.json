@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:01:18+07:00",
+  "updatedAt": "2026-12-30T20:04:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-30-evening",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T20:04:00+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 30/12",
+      "headline": "Giá sầu riêng tham khảo tại Gia Hưng đi ngang",
+      "summary": "Ba nhóm sầu riêng Thái Lan và Việt Nam tại Gia Hưng giữ giá tham khảo so với ngày 29/12. Tại Quảng Châu, ghi nhận trong ngày cho thấy hàng Thái bán nhanh hơn, còn Ri6 Việt Nam bán chậm.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Gia Hưng",
+          "asOf": "30/12/2026",
+          "volume": "Chưa có số container mới và cũ.",
+          "price": "Monthong Thái 62,40 NDT/kg, Monthong Việt 52,00 NDT/kg, Ri6 Việt 37,10 NDT/kg. Chưa rõ hạng.",
+          "sales": "Ba mức giá đi ngang, chưa có tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu Ri6 tiếp tục bán chậm tại Quảng Châu và hàng cũ dồn sang phiên sau, kho Việt Nam có thể thận trọng hơn khi gom. Giá đi ngang tại Gia Hưng chưa cho thấy sức mua đã phục hồi.",
+      "editorNote": "Giá tại Gia Hưng chưa có xác nhận thành giao.",
+      "limits": "Ghi nhận Quảng Châu trong ngày đã có ở bản chiều. Chưa có số mới cuối phiên tại Quảng Châu hoặc số cùng ngày tại Cao Bi Điếm.",
+      "videoStatus": "Feigua khớp tên và ID shuiguoliere41. Hồ sơ Douyin không trả nội dung đọc được ngày 30/12. Chưa xác minh video mới hoặc ID Douyin của 刘宝峰.",
+      "sources": [
+        {
+          "label": "Giá Gia Hưng ngày 30/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-30.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-afternoon",
       "date": "2026-12-30",
