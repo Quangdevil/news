@@ -8,28 +8,27 @@
       "publishedAt": "2026-12-30T14:01:18+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 30/12",
-      "headline": "Hàng Việt tăng lên 47 container trong mẫu đường bộ ngày 28/12",
-      "summary": "Mẫu ngày 28/12 ghi 111 container sầu riêng rời cửa khẩu, tăng 5 so với ngày trước. Hàng Việt tăng từ 38 lên 47 container, hàng Thái giảm từ 68 xuống 64.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở bán 50 container, Ri6 bán chậm",
+      "summary": "Phiên 30/12 có 20 container Thái và 30 container Việt mở bán. Tại thời điểm ghi nhận, hàng Thái đã bán 50–60%, hàng Việt khoảng 20%.",
+      "priceHeading": "Giá bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "30/12/2026",
+          "volume": "50 container mở bán, trong đó hàng Thái mở mới 14.",
+          "price": "Monthong Thái A6 thùng 19 kg chào 800–880 NDT/thùng, thực bán phổ biến 22,5–23,5 NDT/斤 quả tịnh, chưa rõ hạng. Monthong Việt thực bán 360–380 NDT/thùng, chưa rõ quy cách. Ri6 Việt thực bán 230–240 NDT/thùng 8,5 kg, 240–250 NDT/thùng 9 kg, chưa rõ hạng.",
+          "sales": "Ri6 bán chậm. Toàn phiên dự kiến bán khoảng 50%."
+        },
         {
           "market": "Tại vườn Việt Nam, mẫu nhiều vùng",
           "asOf": "30/12/2026",
           "volume": "Chưa rõ lượng gom.",
           "price": "Giá chào, đồng/kg: Monthong Việt A 113.000–123.000, B 95.000–103.000. Ri6 Việt A 74.500–80.500, B 60.500–66.500.",
           "sales": "Báo giá đi ngang, chưa rõ giá chốt."
-        },
-        {
-          "market": "Giang Nam và Cao Bi Điếm",
-          "asOf": "30/12/2026",
-          "volume": "Chưa có số hàng mới và hàng cũ bổ sung.",
-          "price": "—",
-          "sales": "Chưa có tỷ lệ bán cuối phiên."
         }
       ],
-      "takeaway": "Nếu hàng Việt về chợ nhiều hơn mà tồn cũ chưa giảm, vựa có thể gom thận trọng. Giá chốt cùng hạng và tồn cuối phiên sẽ cho thấy sức mua.",
-      "editorNote": "Số rời cửa khẩu chưa cho biết lượng thực về từng chợ.",
-      "limits": "Mẫu đường bộ ngày 28/12, ấn bản và chỉ mục 30/12. Bảng giá tại vườn ngày 30/12. Chưa rõ giờ đăng, cước, kiểm dịch hoặc số hải quan đối chiếu.",
+      "takeaway": "Monthong Việt giữ khoảng giá thực bán phiên trước, trong khi Ri6 thùng 9 kg giảm giá. Cần theo dõi lượng tồn cuối phiên.",
+      "limits": "Mẫu đường bộ ngày 28/12, ấn bản và chỉ mục 30/12. Bảng giá tại vườn ngày 30/12. Chưa rõ giờ đăng, cước, kiểm dịch hoặc số hải quan đối chiếu. Số liệu Quảng Châu do người dùng cung cấp.",
       "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video gốc mới hoặc ID Douyin 小宝哥/刘宝峰.",
       "sources": [
         {
