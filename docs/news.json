@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:00:45+07:00",
+  "updatedAt": "2026-12-30T14:01:18+07:00",
   "stories": [
+    {
+      "id": "2026-12-30-afternoon",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:01:18+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 30/12",
+      "headline": "Hàng Việt tăng lên 47 container trong mẫu đường bộ ngày 28/12",
+      "summary": "Mẫu ngày 28/12 ghi 111 container sầu riêng rời cửa khẩu, tăng 5 so với ngày trước. Hàng Việt tăng từ 38 lên 47 container, hàng Thái giảm từ 68 xuống 64.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tại vườn Việt Nam, mẫu nhiều vùng",
+          "asOf": "30/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Giá chào, đồng/kg: Monthong Việt A 113.000–123.000, B 95.000–103.000. Ri6 Việt A 74.500–80.500, B 60.500–66.500.",
+          "sales": "Báo giá đi ngang, chưa rõ giá chốt."
+        },
+        {
+          "market": "Giang Nam và Cao Bi Điếm",
+          "asOf": "30/12/2026",
+          "volume": "Chưa có số hàng mới và hàng cũ bổ sung.",
+          "price": "—",
+          "sales": "Chưa có tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Nếu hàng Việt về chợ nhiều hơn mà tồn cũ chưa giảm, vựa có thể gom thận trọng. Giá chốt cùng hạng và tồn cuối phiên sẽ cho thấy sức mua.",
+      "editorNote": "Số rời cửa khẩu chưa cho biết lượng thực về từng chợ.",
+      "limits": "Mẫu đường bộ ngày 28/12, ấn bản và chỉ mục 30/12. Bảng giá tại vườn ngày 30/12. Chưa rõ giờ đăng, cước, kiểm dịch hoặc số hải quan đối chiếu.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Chưa xác minh video gốc mới hoặc ID Douyin 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Ấn bản đường bộ 30/12",
+          "url": "https://www.xiaoju365.net/daily/editions/2026-12-30.html"
+        },
+        {
+          "label": "Bảng giá tại vườn 30/12",
+          "url": "https://giasaurienghomnay.com/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu chủ sạp",
+          "url": "https://www.cnr.cn/hebei/tpxw/20251231/t20251231_527478917.shtml"
+        },
+        {
+          "label": "Đơn vị vận hành chợ xác nhận chủ sạp",
+          "url": "https://www.sunhola.cn/newsd-108971.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-morning",
       "date": "2026-12-30",
