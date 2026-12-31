@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:04:00+07:00",
+  "updatedAt": "2026-12-31T19:56:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-31-evening",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T19:56:00+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 31/12",
+      "headline": "Hàng Thái chiếm 70 trong 110 container đường bộ ghi nhận ngày 29/12",
+      "summary": "Mẫu đường bộ ngày 29/12 ghi nhận 110 container, gồm 70 từ Thái Lan và 40 từ Việt Nam. Tổng gần như đi ngang so với ngày 28/12, còn số container từ Thái Lan tăng thêm 6.",
+      "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "31/12/2026",
+          "volume": "Chưa đối chiếu được tổng container và lượng hàng cũ cuối phiên.",
+          "price": "Chưa có cập nhật giá chào hoặc giá chốt cuối phiên.",
+          "sales": "Chưa có tỷ lệ bán cuối phiên để xác nhận nhịp hồi."
+        }
+      ],
+      "takeaway": "Nếu tỷ trọng hàng Thái tiếp tục tăng và lượng hàng cũ tại chợ không giảm, kho Việt Nam có thể gom thận trọng hơn. Cần theo dõi giá chốt cùng quy cách sau lễ.",
+      "editorNote": "Mẫu đường bộ không đo lượng hàng về chợ.",
+      "limits": "Ấn bản và chỉ mục ngày 31/12, mẫu đường bộ ngày 29/12, chưa có số hải quan, thời gian thông quan, kiểm dịch hoặc Cao Bi Điếm.",
+      "videoStatus": "Feigua khớp shuiguoliere41; trang Douyin không trả nội dung đọc được; chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Bảng đường bộ ấn bản 31/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-afternoon",
       "date": "2026-12-31",
