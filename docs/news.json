@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:18:00.484+07:00",
+  "updatedAt": "2026-12-31T14:04:00+07:00",
   "stories": [
+    {
+      "id": "2026-12-31-afternoon",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T14:04:00+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 31/12",
+      "headline": "Giá chào Monthong tại vườn giảm nhẹ",
+      "summary": "Bảng giá ngày 31/12 ghi nhận Monthong loại A và B giảm 500 đồng/kg tại vườn. Quảng Châu bán nhanh trong phiên cuối năm nhưng chưa có số chốt cuối phiên.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tại vườn Việt Nam, mẫu nhiều vùng",
+          "asOf": "31/12/2026",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Giá chào, đồng/kg. Monthong A 112.500–122.500, B 94.500–102.500. Ri6 A 74.500–80.500, B 60.500–66.500.",
+          "sales": "Chưa có giá chốt hoặc khối lượng thu mua."
+        }
+      ],
+      "takeaway": "Nếu sức bán tại Quảng Châu giữ nhịp sau lễ và hàng cũ giảm, áp lực giảm giá chào tại vườn có thể dịu. Cần theo dõi giá chốt cùng hạng và nhịp gom thực tế.",
+      "editorNote": "Giá chào thay đổi theo vùng và quy cách lô.",
+      "limits": "Bảng ngày 31/12 đọc được ngày 31/12; trang có mức tóm tắt khác bảng chi tiết. Chưa có số đối chiếu tổng container Quảng Châu, tồn cuối phiên, Cao Bi Điếm hoặc thông quan.",
+      "videoStatus": "Feigua khớp shuiguoliere41; chưa xác minh video mới hoặc ID của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Bảng báo giá ngày 31/12",
+          "url": "https://giasaurienghomnay.com/"
+        },
+        {
+          "label": "Đối chiếu giá ĐBSCL",
+          "url": "https://nongsanhomnay.com/gia-sau-rieng/"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-morning",
       "date": "2026-12-31",
