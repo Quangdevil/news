@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:04:00+07:00",
+  "updatedAt": "2026-12-31T11:18:00.484+07:00",
   "stories": [
     {
       "id": "2026-12-31-morning",
@@ -8,10 +8,17 @@
       "publishedAt": "2026-12-31T08:04:00+07:00",
       "label": "Sáng",
       "tag": "THỊ TRƯỜNG · 31/12",
-      "headline": "Giá sầu riêng tham khảo tại Giang Nam nhích nhẹ",
-      "summary": "Giá tham khảo sầu riêng nhập khẩu từ Thái Lan và Việt Nam tại Giang Nam ngày 30/12 tăng 0,28 NDT/kg so với phiên trước. Bảng giá theo xuất xứ cùng ngày ghi nhận hàng Thái ở mức cao hơn hàng Việt.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Sầu riêng bán nhanh hơn tại Quảng Châu trong phiên cuối năm",
+      "summary": "Phiên 31/12 đã bán khoảng 70% tại thời điểm ghi nhận, dự kiến cả phiên đạt khoảng 80%. Monthong Thái mở mới 13 container và phần lớn đã bán hết vào khoảng 9 giờ.",
+      "priceHeading": "Giá chào và thực bán",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "31/12/2026",
+          "volume": "Monthong Thái mở mới 13 container. Chưa rõ số hàng cũ.",
+          "price": "Monthong Thái A3/10 kg chào 450 NDT/thùng, A6/19 kg chào 830–880 NDT/thùng, thực bán quanh 24 NDT/斤, cá biệt 25 NDT/斤 quả tịnh, chưa rõ hạng. Monthong Việt thực bán 350–400 NDT/thùng, chưa rõ quy cách. Ri6 Việt thực bán 230–250 NDT/thùng 8–8,5 kg và 240–260 NDT/thùng 9 kg, chưa rõ hạng.",
+          "sales": "Hàng Việt bán khá hơn, Ri6 mới ít và dễ bán. Cả phiên dự kiến bán khoảng 80%."
+        },
         {
           "market": "Giang Nam, Quảng Châu",
           "asOf": "30/12/2026",
@@ -20,9 +27,9 @@
           "sales": "Chưa xác minh tỷ lệ bán cuối phiên."
         }
       ],
-      "takeaway": "Mức tăng nhẹ chưa đủ để xác nhận sức mua hồi phục. Nếu giá chốt cùng quy cách tăng và hàng cũ giảm trong phiên tiếp theo, kho Việt Nam có thể tự tin hơn khi gom hàng.",
-      "editorNote": "Giá tham khảo theo xuất xứ chưa phản ánh giá chốt theo giống và hạng.",
-      "limits": "Phiên giá 30/12, kiểm tra chỉ mục 31/12. Chưa xác minh bảng A/B tại vườn ngày 31/12 do nguồn trả hai phiên bản ngày khác nhau; chưa có cập nhật thông quan hoặc Cao Bi Điếm.",
+      "takeaway": "Nếu sức mua giữ nhịp sau kỳ lễ và hàng cũ giảm, giá chốt có thể giữ được đà tăng.",
+      "editorNote": "Tổng báo 41 container, trong khi 16 container Thái Lan và 35 container Việt Nam cộng thành 51, cần đối chiếu.",
+      "limits": "Phiên giá 30/12, kiểm tra chỉ mục 31/12. Chưa xác minh bảng A/B tại vườn ngày 31/12 do nguồn trả hai phiên bản ngày khác nhau; chưa có cập nhật thông quan hoặc Cao Bi Điếm. Ghi nhận Quảng Châu 31/12 do người dùng cung cấp, chưa có liên kết công khai.",
       "videoStatus": "Feigua khớp tên và ID shuiguoliere41; chưa xác minh video gốc mới hoặc ID của 小宝哥/刘宝峰.",
       "sources": [
         {
