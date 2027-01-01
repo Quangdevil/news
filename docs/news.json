@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:00:00+07:00",
+  "updatedAt": "2027-01-01T17:01:00+07:00",
   "stories": [
     {
       "id": "2027-01-01-afternoon",
@@ -20,16 +20,15 @@
           "sales": "Monthong Thái bán khoảng 70–80% vào 9 giờ. Monthong Việt bán chậm hơn, chất lượng nhìn chung hơi kém. Ri6 mới ít, bán khá."
         },
         {
-          "market": "Thu mua tại Đồng bằng sông Cửu Long",
-          "asOf": "Công bố 01/01/2027",
+          "market": "Thu mua tại Việt Nam",
+          "asOf": "01/01/2027",
           "volume": "Chưa rõ lượng gom.",
-          "price": "Đồng/kg. Monthong A 118.000–120.000, B 98.000–100.000. Ri6 A 81.000–84.000, B 66.000–69.000.",
-          "sales": "Chưa có giá chốt từng lô."
+          "price": "Monthong 113.000 đồng/kg, chưa rõ hạng. Ri6 chưa rõ.",
+          "sales": "Chưa rõ điểm thu mua và giá chốt từng lô."
         }
       ],
       "takeaway": "Nếu Ri6 mới tiếp tục ít và bán khá, giá có thể giữ; Monthong Việt cần theo dõi chất lượng lô và lượng tồn chuyển phiên.",
-      "editorNote": "Bảng giá công bố ngày 01/01 chưa nêu giờ khảo sát tại miền Tây.",
-      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa có liên kết công khai. Chưa có số Cao Bi Điếm hoặc thông quan chính thức mới.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa có liên kết công khai. Chưa có số Cao Bi Điếm hoặc thông quan chính thức mới. Giá thu mua Monthong cập nhật theo ghi nhận người dùng, chưa rõ địa bàn cụ thể và phân hạng.",
       "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID Douyin của 小宝哥/刘宝峰.",
       "sources": [
         {
