@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:01:00+07:00",
+  "updatedAt": "2027-01-01T19:57:00+07:00",
   "stories": [
+    {
+      "id": "2027-01-01-evening",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T19:57:00+07:00",
+      "label": "Tối",
+      "tag": "THỊ TRƯỜNG · 01/01",
+      "headline": "Giá tham khảo sầu riêng Việt tại Tân Phát Địa đi ngang",
+      "summary": "Hai dòng giá sầu riêng Việt Nam tại Tân Phát Địa cùng giữ mức ghi nhận ngày 20/12. Quảng Châu chưa có số bán và tồn cuối phiên 01/01.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Tân Phát Địa, Bắc Kinh",
+          "asOf": "31/12/2026",
+          "volume": "Chưa rõ lượng hàng mới và cũ.",
+          "price": "Sầu riêng Việt Nam, hai dòng giá tham khảo 28 và 51 NDT/kg, chưa rõ giống, hạng và quy cách.",
+          "sales": "Chưa có giá chốt, lượng bán hoặc tồn cuối phiên."
+        }
+      ],
+      "takeaway": "Hai mức tham khảo chưa cho thấy sức mua hồi phục. Nếu hàng Việt bán nhanh hơn sau lễ và giá chốt cùng quy cách giữ được, vựa có thể tăng gom; nếu hàng cũ tích lại, vựa có thể mua chọn lọc hơn.",
+      "editorNote": "Hai mức giá chưa tách được theo giống, hạng hoặc quy cách.",
+      "limits": "Ấn bản và chỉ mục 01/01, giá Tân Phát Địa ngày 31/12. Chưa có số thông quan, kiểm dịch, cước hoặc cập nhật Cao Bi Điếm.",
+      "videoStatus": "Feigua khớp shuiguoliere41. Hồ sơ Douyin không có nội dung đọc được ngày 01/01; chưa xác minh video mới hoặc ID của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Ấn bản 01/01",
+          "url": "https://www.xiaoju365.net/daily/editions/2027-01-01.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-afternoon",
       "date": "2027-01-01",
