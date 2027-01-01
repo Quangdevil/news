@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:56:00+07:00",
+  "updatedAt": "2027-01-01T08:03:00+07:00",
   "stories": [
+    {
+      "id": "2027-01-01-morning",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T08:03:00+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 01/01",
+      "headline": "Giá tham khảo Giang Nam đi ngang, mẫu đường bộ giảm 5 container",
+      "summary": "Giang Nam giữ giá tham khảo trong phiên 31/12. Mẫu vận chuyển đường bộ ngày 30/12 ghi nhận 105 container sầu riêng, gồm 67 từ Thái Lan và 38 từ Việt Nam, giảm lần lượt 3 và 2 container so với ngày 29/12.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "31/12/2026",
+          "volume": "Chưa có số hàng mới và cũ đối chiếu.",
+          "price": "Sầu riêng nhập khẩu Thái Lan và Việt Nam, chưa tách giống và hạng, 37,78 NDT/kg, ngang phiên 30/12.",
+          "sales": "Chưa có giá chốt hoặc tỷ lệ bán cuối phiên."
+        }
+      ],
+      "takeaway": "Giá tham khảo đi ngang và mẫu đường bộ giảm nhẹ chưa cho thấy nhịp thu mua đã đổi. Nếu tồn giảm và giá bán cùng quy cách giữ được sau lễ, vựa Việt có thể tăng gom.",
+      "editorNote": "Mẫu đường bộ phản ánh số container qua cửa khẩu trong phạm vi ghi nhận.",
+      "limits": "Ấn bản 31/12, chỉ mục 01/01. Chưa có bảng thu mua A/B nhất quán, số thông quan chính thức, kiểm dịch hoặc số mới Cao Bi Điếm.",
+      "videoStatus": "Feigua khớp shuiguoliere41; Douyin không trả nội dung đọc được ngày 01/01; chưa xác minh video mới hoặc ID 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Bảng đường bộ ấn bản 31/12",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-evening",
       "date": "2026-12-31",
