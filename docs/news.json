@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:59:00+07:00",
+  "updatedAt": "2027-01-01T17:00:00+07:00",
   "stories": [
     {
       "id": "2027-01-01-afternoon",
@@ -8,10 +8,17 @@
       "publishedAt": "2027-01-01T13:59:00+07:00",
       "label": "Chiều",
       "tag": "THỊ TRƯỜNG · 01/01",
-      "headline": "Giá thu mua Monthong loại A tại miền Tây hạ nhiệt",
-      "summary": "Khảo sát công bố ngày 01/01 ghi nhận giá tham khảo Monthong loại A tại Đồng bằng sông Cửu Long còn 118.000–120.000 đồng/kg, thấp hơn kỳ trước 5.000–7.000 đồng/kg. Ri6 loại A giảm khoảng 1.000 đồng/kg.",
-      "priceHeading": "Giá tham khảo",
+      "headline": "Quảng Châu mở bán 37 container, giá sầu riêng nhìn chung giữ ổn định",
+      "summary": "Ngày 01/01, Quảng Châu mở bán 21 container Thái Lan và 16 container Việt Nam, đã bán khoảng 60–70% tại thời điểm ghi nhận. Tỷ lệ bán cả phiên dự kiến 70–80%.",
+      "priceHeading": "Giá chào, thực bán và thu mua",
       "rows": [
+        {
+          "market": "Quảng Châu",
+          "asOf": "01/01/2027",
+          "volume": "37 container mở bán. Monthong Thái mở mới khoảng 17 container, chưa rõ lượng hàng cũ.",
+          "price": "Monthong Thái A6/19 kg chào 830–880 NDT/thùng, thùng 19 kg thực bán 820–830 NDT, chưa rõ hạng. Monthong Việt thực bán 350–380 NDT/thùng, chưa rõ quy cách. Ri6 Việt thực bán 240–260 NDT/thùng 8,5 kg và 250–260 NDT/thùng 9 kg, chưa rõ hạng.",
+          "sales": "Monthong Thái bán khoảng 70–80% vào 9 giờ. Monthong Việt bán chậm hơn, chất lượng nhìn chung hơi kém. Ri6 mới ít, bán khá."
+        },
         {
           "market": "Thu mua tại Đồng bằng sông Cửu Long",
           "asOf": "Công bố 01/01/2027",
@@ -20,9 +27,9 @@
           "sales": "Chưa có giá chốt từng lô."
         }
       ],
-      "takeaway": "Nguồn hàng nghịch vụ còn hạn chế nhưng hàng tuyển đã hạ giá. Nếu giá thực bán cùng quy cách ở Quảng Châu yếu đi hoặc tồn chợ tăng, các vựa miền Tây có thể gom chọn lọc hơn.",
+      "takeaway": "Nếu Ri6 mới tiếp tục ít và bán khá, giá có thể giữ; Monthong Việt cần theo dõi chất lượng lô và lượng tồn chuyển phiên.",
       "editorNote": "Bảng giá công bố ngày 01/01 chưa nêu giờ khảo sát tại miền Tây.",
-      "limits": "Chưa có số phiên 01/01 tại Giang Nam và Cao Bi Điếm, tồn kho hay thông quan chính thức mới.",
+      "limits": "Ghi nhận Quảng Châu do người dùng cung cấp, chưa có liên kết công khai. Chưa có số Cao Bi Điếm hoặc thông quan chính thức mới.",
       "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID Douyin của 小宝哥/刘宝峰.",
       "sources": [
         {
