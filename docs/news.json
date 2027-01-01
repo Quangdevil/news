@@ -1,7 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:03:00+07:00",
+  "updatedAt": "2027-01-01T13:59:00+07:00",
   "stories": [
+    {
+      "id": "2027-01-01-afternoon",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T13:59:00+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 01/01",
+      "headline": "Giá thu mua Monthong loại A tại miền Tây hạ nhiệt",
+      "summary": "Khảo sát công bố ngày 01/01 ghi nhận giá tham khảo Monthong loại A tại Đồng bằng sông Cửu Long còn 118.000–120.000 đồng/kg, thấp hơn kỳ trước 5.000–7.000 đồng/kg. Ri6 loại A giảm khoảng 1.000 đồng/kg.",
+      "priceHeading": "Giá tham khảo",
+      "rows": [
+        {
+          "market": "Thu mua tại Đồng bằng sông Cửu Long",
+          "asOf": "Công bố 01/01/2027",
+          "volume": "Chưa rõ lượng gom.",
+          "price": "Đồng/kg. Monthong A 118.000–120.000, B 98.000–100.000. Ri6 A 81.000–84.000, B 66.000–69.000.",
+          "sales": "Chưa có giá chốt từng lô."
+        }
+      ],
+      "takeaway": "Nguồn hàng nghịch vụ còn hạn chế nhưng hàng tuyển đã hạ giá. Nếu giá thực bán cùng quy cách ở Quảng Châu yếu đi hoặc tồn chợ tăng, các vựa miền Tây có thể gom chọn lọc hơn.",
+      "editorNote": "Bảng giá công bố ngày 01/01 chưa nêu giờ khảo sát tại miền Tây.",
+      "limits": "Chưa có số phiên 01/01 tại Giang Nam và Cao Bi Điếm, tồn kho hay thông quan chính thức mới.",
+      "videoStatus": "Chưa xác minh video mới của shuiguoliere41 hoặc ID Douyin của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Khảo sát giá miền Tây công bố 01/01",
+          "url": "https://doanhnghiepkinhtexanh.vn/gia-sau-rieng-hom-nay-112027-sau-thai-con-120000-dongkg-a58545.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-morning",
       "date": "2027-01-01",
