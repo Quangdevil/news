@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:04:00+07:00",
+  "updatedAt": "2027-01-02T12:30:00+07:00",
   "stories": [
+    {
+      "id": "2027-01-02-afternoon",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T12:30:00+07:00",
+      "label": "Chiều",
+      "tag": "THỊ TRƯỜNG · 02/01",
+      "headline": "Quảng Châu giảm nguồn cung, Ri6 tăng giá",
+      "summary": "Quảng Châu mở bán 29 container, giảm 8 so với hôm trước, gồm 17 container Thái Lan và 12 container Việt Nam. Sức bán đạt khoảng 70%, dự kiến cả ngày 80% dù khách không đông.",
+      "priceHeading": "Giá bán",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "02/01/2027",
+          "volume": "29 container; Monthong Thái mới 11 container.",
+          "price": "Thái: A6 18,5–19,5kg chào 850–880; B6 18–20kg chào 630–680 NDT/thùng; thực bán khoảng 49–50 NDT/kg quả tịnh. Việt: Monthong A3/9kg chào 420; Ri6 8,5kg bán 260–270, 9kg bán 270–280 NDT/thùng.",
+          "sales": "Monthong Thái bán khoảng 80% lúc 9h giờ Trung Quốc; toàn chợ khoảng 70%, dự kiến 80%."
+        },
+        {
+          "market": "Thu mua Việt Nam",
+          "asOf": "02/01/2027",
+          "volume": "Chưa có lượng thu mua.",
+          "price": "Monthong A 113.000; Ri6 A 81.000 đồng/kg; giá B chưa xác nhận.",
+          "sales": "Giá thu mua ghi nhận, chưa có số giao dịch từng lô."
+        }
+      ],
+      "takeaway": "Ri6 được hỗ trợ bởi lượng hàng mới ít. Nếu sức bán duy trì và tồn giảm, giá thu mua có thể ổn định; lượng khách chưa đông vẫn là yếu tố cần theo dõi.",
+      "editorNote": "Chưa có số tồn cuối phiên và giá thu mua loại B.",
+      "limits": "Dữ liệu phiên chợ và giá thu mua do người dùng cung cấp; chưa xác minh độc lập. Ri5 được hiểu là Ri6; địa phương thu mua chưa nêu.",
+      "videoStatus": "Chưa xác minh video gốc cho số liệu người dùng cung cấp.",
+      "sources": [
+        {
+          "label": "Hồ sơ Douyin theo dõi, chưa xác minh video phiên này",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-morning",
       "date": "2027-01-02",
