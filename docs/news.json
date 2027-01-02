@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:57:00+07:00",
+  "updatedAt": "2027-01-02T08:04:00+07:00",
   "stories": [
+    {
+      "id": "2027-01-02-morning",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T08:04:00+07:00",
+      "label": "Sáng",
+      "tag": "THỊ TRƯỜNG · 02/01",
+      "headline": "Mẫu đường bộ cuối năm tăng 13 container, chủ yếu từ Thái Lan",
+      "summary": "Ngày 31/12, mẫu vận chuyển sầu riêng đường bộ qua cửa khẩu ghi nhận 118 container, gồm 81 từ Thái Lan và 37 từ Việt Nam. So với 30/12, hàng Thái tăng 14 container còn hàng Việt giảm 1.",
+      "rows": [
+        {
+          "market": "Giang Nam, Quảng Châu",
+          "asOf": "02/01/2027",
+          "volume": "Chưa có số hàng mới và cũ.",
+          "price": "Chưa có giá chào hoặc giá thực bán mới.",
+          "sales": "Chưa xác định sức bán và lượng tồn chuyển phiên."
+        }
+      ],
+      "takeaway": "Nếu lượng hàng Thái mở bán tại chợ tăng và hàng Việt tiêu thụ chậm, vựa Việt có thể gom chọn lọc hơn. Giá chốt cùng quy cách và lượng tồn chuyển phiên sẽ giúp đánh giá sức mua sau lễ.",
+      "editorNote": "Mẫu đường bộ phản ánh số container qua cửa khẩu trong phạm vi ghi nhận.",
+      "limits": "Mẫu 31/12, ấn bản 01/01, lập chỉ mục 02/01. Chưa có số chính thức về thông quan, kiểm dịch và cước; nguồn giá A/B trả ngày không nhất quán.",
+      "videoStatus": "Feigua khớp shuiguoliere41; hồ sơ Douyin không trả nội dung đọc được ngày 02/01. Chưa xác minh video mới hoặc ID của 小宝哥/刘宝峰.",
+      "sources": [
+        {
+          "label": "Mẫu đường bộ cập nhật",
+          "url": "https://www.xiaoju365.net/daily/index.html"
+        },
+        {
+          "label": "Hồ sơ Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Đối chiếu ID",
+          "url": "https://dy3.feigua.cn/bloggeropen/EEFF1BEB4D0D42E58014B6016690BAA1"
+        },
+        {
+          "label": "Đối chiếu thương hiệu Cao Bi Điếm",
+          "url": "https://www.sunhola.cn/newsd-109276.html"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-evening",
       "date": "2027-01-01",
