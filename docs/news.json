@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:30:00+07:00",
+  "updatedAt": "2027-01-02T19:57:00+07:00",
   "stories": [
     {
       "id": "2027-01-02-afternoon",
@@ -29,12 +29,16 @@
       ],
       "takeaway": "Ri6 được hỗ trợ bởi lượng hàng mới ít. Nếu sức bán duy trì và tồn giảm, giá thu mua có thể ổn định; lượng khách chưa đông vẫn là yếu tố cần theo dõi.",
       "editorNote": "Chưa có số tồn cuối phiên và giá thu mua loại B.",
-      "limits": "Dữ liệu phiên chợ và giá thu mua do người dùng cung cấp; chưa xác minh độc lập. Ri5 được hiểu là Ri6; địa phương thu mua chưa nêu.",
-      "videoStatus": "Chưa xác minh video gốc cho số liệu người dùng cung cấp.",
+      "limits": "Dữ liệu phiên chợ và giá thu mua do người dùng cung cấp; chưa xác minh độc lập. Ri5 được hiểu là Ri6; địa phương thu mua chưa nêu. Nguồn DIN ngày 02/01 được thêm để đối chiếu tham khảo; trang này nêu rõ giá là mẫu tham khảo/mô hình, không thay thế giá chào hoặc giao dịch thực tế. Chưa có xác nhận độc lập về tồn cuối phiên, thông quan hay kiểm dịch mới.",
+      "videoStatus": "Kiểm tra tối 02/01/2027: hồ sơ Feigua khớp 水果猎人-----金童, ID shuiguoliere41; trang Douyin gốc chưa đọc được danh sách video và chưa xác minh được video mới trong phiên này. Không kết luận tài khoản không đăng.",
       "sources": [
         {
           "label": "Hồ sơ Douyin theo dõi, chưa xác minh video phiên này",
           "url": "https://www.douyin.com/user/MS4wLjABAAAAAjRARMQkH8l3pvr6FZeQdvFEfa4zmcWF5qNf6BJHMwwxMolm4krtI-RvJlP0OomX"
+        },
+        {
+          "label": "Bản tham khảo DIN · dữ liệu ngày 02/01/2027",
+          "url": "https://www.xiaoju365.net/durian-daily.php?date=2027-01-02&view=all"
         }
       ]
     },
